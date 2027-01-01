@@ -1,0 +1,242 @@
+[
+ {
+  "chapter": "ledges",
+  "variant": "stock",
+  "index": 1,
+  "parameters": [
+   0,
+   6.0
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 3.0,
+  "outcome": "guide",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 0,
+  "max_mm": 0.4408227717964106,
+  "trigger_s": -1.0,
+  "force_ok": 0.0,
+  "file": "ledges_01_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": 0,
+   "edge_mm": 6.0
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ },
+ {
+  "chapter": "ledges",
+  "variant": "tall",
+  "index": 2,
+  "parameters": [
+   1,
+   6.0
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 2.527,
+  "outcome": "strict",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 1,
+  "max_mm": 0.16265082809054443,
+  "trigger_s": 1.37725,
+  "force_ok": 1.0,
+  "file": "ledges_02_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": 1,
+   "edge_mm": 6.0
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ },
+ {
+  "chapter": "ledges",
+  "variant": "lip",
+  "index": 3,
+  "parameters": [
+   1,
+   3.5
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 3.0,
+  "outcome": "upstream",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 0,
+  "max_mm": 0.08519011022607498,
+  "trigger_s": -1.0,
+  "force_ok": 0.0,
+  "file": "ledges_03_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": 1,
+   "edge_mm": 3.5
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ },
+ {
+  "chapter": "ledges",
+  "variant": "mirror",
+  "index": 4,
+  "parameters": [
+   -1,
+   3.5
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 4.035,
+  "outcome": "warning",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 1,
+  "max_mm": 0.5690893039359917,
+  "trigger_s": 2.88525,
+  "force_ok": 0.0,
+  "file": "ledges_04_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": -1,
+   "edge_mm": 3.5
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ },
+ {
+  "chapter": "ledges",
+  "variant": "deep",
+  "index": 5,
+  "parameters": [
+   1,
+   1.5
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 3.0,
+  "outcome": "upstream",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 0,
+  "max_mm": 0.10775307435929762,
+  "trigger_s": -1.0,
+  "force_ok": 0.0,
+  "file": "ledges_05_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": 1,
+   "edge_mm": 1.5
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ },
+ {
+  "chapter": "ledges",
+  "variant": "opposite",
+  "index": 6,
+  "parameters": [
+   -1,
+   1.5
+  ],
+  "source_tag": "x12564_pile_96",
+  "seed": 74256786,
+  "case": 12564,
+  "shape": "cylinder",
+  "load": "pile",
+  "step_us": 125,
+  "solver": "4.2.0",
+  "duration_s": 3.0,
+  "outcome": "upstream",
+  "matched": [
+   "code",
+   "through",
+   "max_mm",
+   "trigger_s",
+   "force_ok"
+  ],
+  "code": 0.0,
+  "through": 0,
+  "max_mm": 0.08524100658042233,
+  "trigger_s": -1.0,
+  "force_ok": 0.0,
+  "file": "ledges_06_270101_1148.mp4",
+  "settings": {
+   "raised_side_sign": -1,
+   "edge_mm": 1.5
+  },
+  "repeat": 96,
+  "archive": "shelves_261231_2231.csv.gz",
+  "sample_ms": 10,
+  "protocol": "rest",
+  "evidence": "Matched rerun of one selected start. Qualification is specific to this historical test."
+ }
+]

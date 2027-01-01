@@ -1,0 +1,905 @@
+[
+  {
+    "number": 1,
+    "title": "Late hold   /   sliding floor   /   fixed guides",
+    "video": "release01_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 414.5,
+        "poses": "poses01_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 418.25,
+        "poses": "poses01_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 407.0,
+        "poses": "poses01_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Late hold   /   sliding floor   /   one moving guide",
+    "video": "release02_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 416.25,
+        "poses": "poses02_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 418.25,
+        "poses": "poses02_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 407.0,
+        "poses": "poses02_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Late hold   /   sliding floor   /   two moving guides",
+    "video": "release03_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 2,
+        "passed": false,
+        "exit_ms": null,
+        "poses": "poses03_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 418.0,
+        "poses": "poses03_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 407.0,
+        "poses": "poses03_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Late hold   /   hinged floor   /   fixed guides",
+    "video": "release04_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 375.0,
+        "poses": "poses04_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 379.5,
+        "poses": "poses04_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses04_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Late hold   /   hinged floor   /   one moving guide",
+    "video": "release05_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 374.75,
+        "poses": "poses05_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 379.5,
+        "poses": "poses05_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses05_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Late hold   /   hinged floor   /   two moving guides",
+    "video": "release06_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "census_261231_1937/block_0103.npz",
+        "row": 218,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 374.75,
+        "poses": "poses06_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "census_261231_1937/block_0004.npz",
+        "row": 375,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 379.5,
+        "poses": "poses06_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "census_261231_1937/block_0000.npz",
+        "row": 165,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses06_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Early hold   /   sliding floor   /   fixed guides",
+    "video": "release07_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 412.5,
+        "poses": "poses07_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 414.25,
+        "poses": "poses07_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 407.25,
+        "poses": "poses07_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Early hold   /   sliding floor   /   one moving guide",
+    "video": "release08_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 415.5,
+        "poses": "poses08_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 414.25,
+        "poses": "poses08_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 407.25,
+        "poses": "poses08_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Early hold   /   sliding floor   /   two moving guides",
+    "video": "release09_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 2,
+        "passed": false,
+        "exit_ms": null,
+        "poses": "poses09_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 412.75,
+        "poses": "poses09_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 407.25,
+        "poses": "poses09_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Early hold   /   hinged floor   /   fixed guides",
+    "video": "release10_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 375.25,
+        "poses": "poses10_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 376.5,
+        "poses": "poses10_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses10_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Early hold   /   hinged floor   /   one moving guide",
+    "video": "release11_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 375.0,
+        "poses": "poses11_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 376.5,
+        "poses": "poses11_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 4,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses11_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Early hold   /   hinged floor   /   two moving guides",
+    "video": "release12_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "advance_261231_1939/block_0103.npz",
+        "row": 218,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 375.0,
+        "poses": "poses12_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "advance_261231_1939/block_0004.npz",
+        "row": 375,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 376.5,
+        "poses": "poses12_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "advance_261231_1939/block_0000.npz",
+        "row": 165,
+        "arm": 5,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses12_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Early hold   /   sliding floor   /   tapered guides",
+    "video": "release13_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "passive_261231_1942/block_0103.npz",
+        "row": 218,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 417.25,
+        "poses": "poses13_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "passive_261231_1942/block_0004.npz",
+        "row": 375,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 412.75,
+        "poses": "poses13_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "passive_261231_1942/block_0000.npz",
+        "row": 165,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 407.25,
+        "poses": "poses13_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Early hold   /   hinged floor   /   tapered guides",
+    "video": "release14_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "passive_261231_1942/block_0103.npz",
+        "row": 218,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 375.75,
+        "poses": "poses14_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "passive_261231_1942/block_0004.npz",
+        "row": 375,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 376.5,
+        "poses": "poses14_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "passive_261231_1942/block_0000.npz",
+        "row": 165,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 377.5,
+        "poses": "poses14_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Early hold   /   sliding floor   /   guides + stop",
+    "video": "release15_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "stop_261231_1953/block_0103.npz",
+        "row": 218,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 436.25,
+        "poses": "poses15_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "stop_261231_1953/block_0004.npz",
+        "row": 375,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 415.5,
+        "poses": "poses15_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "stop_261231_1953/block_0000.npz",
+        "row": 165,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 408.75,
+        "poses": "poses15_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Early hold   /   split floor   /   fixed guides",
+    "video": "release16_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "split_261231_1958/block_0103.npz",
+        "row": 218,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 410.75,
+        "poses": "poses16_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "split_261231_1958/block_0004.npz",
+        "row": 375,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 408.75,
+        "poses": "poses16_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "split_261231_1958/block_0000.npz",
+        "row": 165,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 395.0,
+        "poses": "poses16_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "title": "Early hold   /   split floor   /   attached guides",
+    "video": "release17_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 6659,
+        "round": 5,
+        "seed": 1606659005,
+        "archive": "split_261231_1958/block_0103.npz",
+        "row": 218,
+        "arm": 2,
+        "passed": false,
+        "exit_ms": null,
+        "poses": "poses17_6659_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1600188000,
+        "archive": "split_261231_1958/block_0004.npz",
+        "row": 375,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 408.75,
+        "poses": "poses17_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1612718000,
+        "archive": "split_261231_1958/block_0000.npz",
+        "row": 165,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 393.5,
+        "poses": "poses17_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "title": "Sliding floor   /   0.60 mm per guide   /   fixed stop",
+    "video": "release18_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 9013,
+        "round": 16,
+        "seed": 1909013016,
+        "archive": "extension_261231_2010/block_0004.npz",
+        "row": 241,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 417.0,
+        "poses": "poses18_9013b_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1900188000,
+        "archive": "confirm_261231_2001/block_0004.npz",
+        "row": 375,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 417.75,
+        "poses": "poses18_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1912718000,
+        "archive": "confirm_261231_2001/block_0000.npz",
+        "row": 165,
+        "arm": 0,
+        "passed": true,
+        "exit_ms": 406.5,
+        "poses": "poses18_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "title": "Sliding floor   /   1.05 mm per guide   /   fixed stop",
+    "video": "release19_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 9013,
+        "round": 16,
+        "seed": 1909013016,
+        "archive": "extension_261231_2010/block_0004.npz",
+        "row": 241,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 420.25,
+        "poses": "poses19_9013b_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1900188000,
+        "archive": "confirm_261231_2001/block_0004.npz",
+        "row": 375,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 418.25,
+        "poses": "poses19_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1912718000,
+        "archive": "confirm_261231_2001/block_0000.npz",
+        "row": 165,
+        "arm": 1,
+        "passed": true,
+        "exit_ms": 406.5,
+        "poses": "poses19_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "title": "Sliding floor   /   0.60 mm per guide   /   moving stop",
+    "video": "release20_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 9013,
+        "round": 16,
+        "seed": 1909013016,
+        "archive": "extension_261231_2010/block_0004.npz",
+        "row": 241,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 421.5,
+        "poses": "poses20_9013b_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1900188000,
+        "archive": "confirm_261231_2001/block_0004.npz",
+        "row": 375,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 418.0,
+        "poses": "poses20_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1912718000,
+        "archive": "confirm_261231_2001/block_0000.npz",
+        "row": 165,
+        "arm": 2,
+        "passed": true,
+        "exit_ms": 408.5,
+        "poses": "poses20_12718_270101_1142.npz"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "title": "Sliding floor   /   1.05 mm per guide   /   moving stop",
+    "video": "release21_270101_1143.mp4",
+    "starts": [
+      {
+        "shape": "Triangle",
+        "case": 9013,
+        "round": 16,
+        "seed": 1909013016,
+        "archive": "extension_261231_2010/block_0004.npz",
+        "row": 241,
+        "arm": 3,
+        "passed": false,
+        "exit_ms": null,
+        "poses": "poses21_9013b_270101_1142.npz"
+      },
+      {
+        "shape": "Diamond",
+        "case": 188,
+        "round": 0,
+        "seed": 1900188000,
+        "archive": "confirm_261231_2001/block_0004.npz",
+        "row": 375,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 419.75,
+        "poses": "poses21_188_270101_1142.npz"
+      },
+      {
+        "shape": "Teardrop*",
+        "case": 12718,
+        "round": 0,
+        "seed": 1912718000,
+        "archive": "confirm_261231_2001/block_0000.npz",
+        "row": 165,
+        "arm": 3,
+        "passed": true,
+        "exit_ms": 408.5,
+        "poses": "poses21_12718_270101_1142.npz"
+      }
+    ]
+  }
+]

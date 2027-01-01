@@ -1,0 +1,238 @@
+[
+ {
+  "key": "current",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_current_270101_1148.mp4"
+ },
+ {
+  "key": "later",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_later_270101_1148.mp4"
+ },
+ {
+  "key": "late",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2233,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_late_270101_1148.mp4"
+ },
+ {
+  "key": "closed",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2311,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_closed_270101_1148.mp4"
+ },
+ {
+  "key": "pause",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2311,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_pause_270101_1148.mp4"
+ },
+ {
+  "key": "lift",
+  "chapter": "triangles",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2311,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "triangles_lift_270101_1148.mp4"
+ },
+ {
+  "key": "current",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "pull_tri_current_270101_1148.mp4"
+ },
+ {
+  "key": "short",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "pull_tri_short_270101_1148.mp4"
+ },
+ {
+  "key": "mid",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "pull_tri_mid_270101_1148.mp4"
+ },
+ {
+  "key": "long",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2651,
+  "outcomes": [
+   "strict",
+   "strict",
+   "guide"
+  ],
+  "checked": true,
+  "path": "pull_tri_long_270101_1148.mp4"
+ },
+ {
+  "key": "tilt",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2651,
+  "outcomes": [
+   "strict",
+   "strict",
+   "strict"
+  ],
+  "checked": true,
+  "path": "pull_tri_tilt_270101_1148.mp4"
+ },
+ {
+  "key": "wide",
+  "chapter": "pull_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "pull_tri_wide_270101_1148.mp4"
+ },
+ {
+  "key": "current",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2161,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_current_270101_1148.mp4"
+ },
+ {
+  "key": "closed",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2311,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_closed_270101_1148.mp4"
+ },
+ {
+  "key": "hold",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2586,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_hold_270101_1148.mp4"
+ },
+ {
+  "key": "soft",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2584,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_soft_270101_1148.mp4"
+ },
+ {
+  "key": "short",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2474,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_short_270101_1148.mp4"
+ },
+ {
+  "key": "early",
+  "chapter": "clamp_tri",
+  "pose": "1760301fe814",
+  "second": 1500,
+  "duration": 2481,
+  "outcomes": [
+   "strict",
+   "optical"
+  ],
+  "checked": true,
+  "path": "clamp_tri_early_270101_1148.mp4"
+ }
+]

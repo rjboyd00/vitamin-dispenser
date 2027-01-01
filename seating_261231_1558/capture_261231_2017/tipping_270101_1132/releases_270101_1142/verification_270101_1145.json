@@ -1,0 +1,153 @@
+{
+  "frames": 2520,
+  "same_frames": true,
+  "records": [
+    {
+      "video": "release01_270101_1143.mp4",
+      "sha256": "16c9ee61f7ac29f0dca4c300d83d8eb0dda110a6145536764eeb1361cd1a383a",
+      "decoded_frames": 120,
+      "distinct": 109,
+      "matched_trials": 3
+    },
+    {
+      "video": "release02_270101_1143.mp4",
+      "sha256": "4cd2c99875d0e61bad900dd7db151a17a5d96a150fda6b6d99591e3ddbd2e0f6",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release03_270101_1143.mp4",
+      "sha256": "9ffbb129d2797659c20b7591a79a552eed5fa77e4deb2e1188a6cf04a3e7ca56",
+      "decoded_frames": 120,
+      "distinct": 116,
+      "matched_trials": 3
+    },
+    {
+      "video": "release04_270101_1143.mp4",
+      "sha256": "a5e3f2dacce8d0cd2987f74d8bf9001264339908881be0d6cd540d8e2953e811",
+      "decoded_frames": 120,
+      "distinct": 108,
+      "matched_trials": 3
+    },
+    {
+      "video": "release05_270101_1143.mp4",
+      "sha256": "c6bd92e03f5494f16f500980211e25554859cc2f377b0e98f83dc2d94da8487c",
+      "decoded_frames": 120,
+      "distinct": 108,
+      "matched_trials": 3
+    },
+    {
+      "video": "release06_270101_1143.mp4",
+      "sha256": "6d6de6b55bd100853a725b89f312ab7d8a30c62d63b9335faf942f9aa64c1886",
+      "decoded_frames": 120,
+      "distinct": 108,
+      "matched_trials": 3
+    },
+    {
+      "video": "release07_270101_1143.mp4",
+      "sha256": "0c603b697ddde005c5623c331d087a8f6db49d1f8b3fe0cb3e4cb579aeaa8953",
+      "decoded_frames": 120,
+      "distinct": 109,
+      "matched_trials": 3
+    },
+    {
+      "video": "release08_270101_1143.mp4",
+      "sha256": "02efdac7811cfd6f4e9c58922c18ad81eae3dfe5f87b76f622adadf57025fc0f",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release09_270101_1143.mp4",
+      "sha256": "caaa795274b89a7c650de0817e81556495e68f1eb9e54b46ceed28c01bcaf0d1",
+      "decoded_frames": 120,
+      "distinct": 111,
+      "matched_trials": 3
+    },
+    {
+      "video": "release10_270101_1143.mp4",
+      "sha256": "e97959f536e84f98436d24555d6bfdbab15347d31352306ed1d70b8cf7601ae4",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release11_270101_1143.mp4",
+      "sha256": "89c96c3eea6ee1b6594b0142cc5e8cd1bbfde4b23c25b21040357048be78cd8f",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release12_270101_1143.mp4",
+      "sha256": "aa325baa24bb49187a95d1e72401fe72788d629e71709aeccf3edb9bfdd9eded",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release13_270101_1143.mp4",
+      "sha256": "0d3456e236e0fb2ea35b4e7a7d28402c6218ce2d6bffac809b2ec9e05bacf4c0",
+      "decoded_frames": 120,
+      "distinct": 111,
+      "matched_trials": 3
+    },
+    {
+      "video": "release14_270101_1143.mp4",
+      "sha256": "81124902c44ba7ebf682b8961b4a62ac6846f1b197fd0ce25e586269d71a7be7",
+      "decoded_frames": 120,
+      "distinct": 110,
+      "matched_trials": 3
+    },
+    {
+      "video": "release15_270101_1143.mp4",
+      "sha256": "302eb3790dd51be624019f2802ec87781474370f5d9ce98c50f00bbaa795dd59",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release16_270101_1143.mp4",
+      "sha256": "752a9abdf6145fb5aeb20d8d728975871d886e9b9f302cdd90b5c02a542a5687",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release17_270101_1143.mp4",
+      "sha256": "bb2946da7200091f28ff1429f2ae2a62d03c3555d9496c725646f82f59386d46",
+      "decoded_frames": 120,
+      "distinct": 111,
+      "matched_trials": 3
+    },
+    {
+      "video": "release18_270101_1143.mp4",
+      "sha256": "c5b9a0f6355ade665f92623d36c2d1994b2d6d28db6796843fcc0296ecf5cb56",
+      "decoded_frames": 120,
+      "distinct": 111,
+      "matched_trials": 3
+    },
+    {
+      "video": "release19_270101_1143.mp4",
+      "sha256": "8817b790f9e8ee6602d367fb4ec41b2f0aed1595ca4ba0513e384737636f23b2",
+      "decoded_frames": 120,
+      "distinct": 120,
+      "matched_trials": 3
+    },
+    {
+      "video": "release20_270101_1143.mp4",
+      "sha256": "5adc8a81647a20b138c9549c37fd237034fd124da4c686cc0184faf6d10af32b",
+      "decoded_frames": 120,
+      "distinct": 107,
+      "matched_trials": 3
+    },
+    {
+      "video": "release21_270101_1143.mp4",
+      "sha256": "45faf79a648d072df85b9234d3c6b0a4014696fcbd25841876827dd0c849b13a",
+      "decoded_frames": 120,
+      "distinct": 108,
+      "matched_trials": 3
+    }
+  ]
+}

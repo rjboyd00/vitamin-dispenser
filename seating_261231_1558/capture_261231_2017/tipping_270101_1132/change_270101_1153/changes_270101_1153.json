@@ -1,0 +1,82 @@
+[
+  {
+    "action": "unchanged",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "unchanged_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "no_roller",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "no_roller_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "no_pad",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "no_pad_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "omit_left",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "omit_left_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "omit_right",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "pocket_without_trigger",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "omit_right_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "slick_floor",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "slick_floor_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "slick_walls",
+    "through": 0,
+    "confirmed": 0,
+    "outcome": "guide",
+    "duration": 351,
+    "tag": "x9013_pile_521",
+    "file": "slick_walls_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  },
+  {
+    "action": "slick_both",
+    "through": 1,
+    "confirmed": 1,
+    "outcome": "strict",
+    "duration": 1310,
+    "tag": "x9013_pile_521",
+    "file": "slick_both_270101_1153.mp4",
+    "prefix": "1115d792dbac25d91707702caf0178e8fc840185777ae9a16df57098a8c9973a"
+  }
+]
