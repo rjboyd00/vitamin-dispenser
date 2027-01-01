@@ -1,0 +1,25 @@
+subsystem,part,qty_per_rig,one_set_unit_usd,one_set_ext_usd,volume_price_tier_qty,volume_unit_usd,per_rig_at_100_sets_usd,price_link
+Logic,Pico SC0915,1,4.59,4.59,1,4.59000,4.59000,https://www.digikey.com/en/products/detail/raspberry-pi/SC0915/13624793
+Drive,5155 stair gearmotor with encoder,1,29.95,29.95,100,23.32000,23.32000,https://www.pololu.com/product/5155/specs
+Drive,4763 motor and encoder cable 30 cm,1,3.00,3.00,100,2.34000,2.34000,https://www.pololu.com/product/4763
+Drive,992 drum gearmotor,1,23.95,23.95,100,18.65000,18.65000,https://www.pololu.com/product/992/specs
+Drive,2130 DRV8833 dual bridge,1,10.95,10.95,100,8.53000,8.53000,https://www.pololu.com/product/2130
+Jaws,SG92R micro servo,1,5.95,5.95,100,4.76000,4.76000,https://www.adafruit.com/product/169
+Jaws,DRV5055A1QLPGM position sensor,2,1.12,2.24,100,0.80400,1.60800,https://www.digikey.com/en/products/detail/texas-instruments/DRV5055A1QLPGM/8347155
+Drum,AS5600 breakout 6357,1,5.95,5.95,1,5.95000,5.95000,https://www.digikey.com/en/products/detail/adafruit-industries-llc/6357/26832926
+Position,9050 diametric magnet 8 mm,3,0.89,2.67,100,0.62850,1.88550,https://www.digikey.com/en/products/detail/radial-magnets-inc/9050/6030787
+Optics,VSMY2850G emitter,7,1.03,7.21,100,0.53020,3.71140,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMY2850G/2615290
+Optics,VEMT2020X01 receiver,7,0.88,6.16,100,0.44740,3.13180,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VEMT2020X01/2713162
+Optics,MMBT3904LT1G emitter driver,7,0.14,0.98,100,0.05270,0.36890,https://www.digikey.com/en/products/detail/onsemi/MMBT3904LT1G/919601
+Logic,MCP6544-I/SL quad comparator,3,1.31,3.93,100,0.99000,2.97000,https://www.digikey.com/en/products/detail/microchip-technology/MCP6544-I-SL/458368
+Logic,SN74HC08N quad AND,4,0.79,3.16,100,0.44300,1.77200,https://www.digikey.com/en/products/detail/texas-instruments/SN74HC08N/277216
+Logic,SN74HC74N dual flip-flop,1,1.13,1.13,100,0.65070,0.65070,https://www.digikey.com/en/products/detail/texas-instruments/SN74HC74N/277248
+Logic,SN74AHCT125N servo buffer,1,0.95,0.95,100,0.53850,0.53850,https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125N/375798
+Logic,TPS3431SDRBR watchdog,1,2.08,2.08,100,1.24700,1.24700,https://www.digikey.com/en/products/detail/texas-instruments/TPS3431SDRBR/9597847
+Logic,TPS22975DSGR servo switch,1,0.43,0.43,100,0.23300,0.23300,https://www.digikey.com/en/products/detail/texas-instruments/TPS22975DSGR/6137293
+Power,GST25U05-P1J supply 5 V 4 A,1,14.30,14.30,25,12.60000,12.60000,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25U05-P1J/7703672
+Power,PJ-010AH barrel jack 5 A,1,0.95,0.95,100,0.68590,0.68590,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-010AH/1644503
+Logic,Momentary hold button,1,0.95,0.95,100,0.76000,0.76000,https://www.adafruit.com/product/1504
+Logic,Guard lever switch,1,1.95,1.95,100,1.56000,1.56000,https://www.adafruit.com/product/819
+Option,TAL221 100 g SEN-14727,1,14.50,14.50,100,13.05000,13.05000,https://www.sparkfun.com/mini-load-cell-100g-straight-bar-tal221.html
+Option,HX711 module SEN-13879,1,4.95,4.95,100,4.21000,4.21000,https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html

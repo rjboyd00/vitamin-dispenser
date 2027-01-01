@@ -1,0 +1,190 @@
+{
+  "slim708": {
+    "section_right_xz": [
+      [
+        3.385,
+        16.103460535539504
+      ],
+      [
+        4.58,
+        16.103460535539504
+      ],
+      [
+        4.58,
+        21.28
+      ],
+      [
+        3.54,
+        21.28
+      ],
+      [
+        3.54,
+        17.703460535539506
+      ]
+    ],
+    "removed_mm3": 20.76471031610663,
+    "fit_mm": {
+      "rotor_insert": 0.0,
+      "rotor_upper": 3.45,
+      "rotor_bolt": 0.0,
+      "rotor_nut": 0.0,
+      "rotor_shaft": 0.15,
+      "insert_upper": 3.65,
+      "insert_bolt": 0.1,
+      "insert_nut": 1.5,
+      "insert_shaft": 1.7,
+      "upper_bolt": 15.25,
+      "upper_nut": 14.0,
+      "upper_shaft": 21.25,
+      "bolt_nut": 0.0,
+      "bolt_shaft": 1.75,
+      "nut_shaft": 1.75
+    },
+    "bench_access": {
+      "thread_tip_recess_mm": 0.6000000000000014,
+      "head_recess_mm": 1.0,
+      "nut_recess_mm": 1.6000000000000014,
+      "nominal_thread_extension_mm": 1.0,
+      "bore_radial_mm": 0.10000000000000009,
+      "socket_driver_flat_gap_mm": 0.05,
+      "tongue_side_end_mm": 0.2,
+      "tongue_bottom_mm": 0.25,
+      "key_well_to_shaft_bore_mm": 1.3000000000000007,
+      "head_to_shaft_bore_web_mm": 1.2999999999999998,
+      "head_to_tablet_floor_web_mm": 1.2000000000000002,
+      "nut_to_shaft_bore_web_mm": 1.3999999999999995,
+      "nut_to_tablet_floor_web_mm": 1.2999999999999998,
+      "nut_corners_mm": 6.350852961085883,
+      "nut_pocket_across_flats_mm": 5.9,
+      "tongue_side_web_mm": 1.1,
+      "tongue_lower_web_mm": 1.1999999999999993
+    },
+    "overlap_on_lift_mm3": 0.10617329573350592,
+    "pair_4765_floor": {
+      "-1": {
+        "outer_horizontal_gap_mm": -0.06999990463256811,
+        "radial_protrusion_mm": 0.42892128118741724,
+        "rib_overlap_mm3": 0.35250415347209646
+      },
+      "1": {
+        "outer_horizontal_gap_mm": -0.06999990463256811,
+        "radial_protrusion_mm": 0.42892128118741724,
+        "rib_overlap_mm3": 0.35250415347212627
+      }
+    },
+    "mesh": {
+      "cad_volume_mm3": 1637.1622427365269,
+      "stl_volume_mm3": 1637.1703973527158,
+      "stl_faces": 1216,
+      "bounds_mm": [
+        [
+          -4.579999923706055,
+          -12.199999809265137,
+          5.900000095367432
+        ],
+        [
+          4.579999923706055,
+          12.175000190734863,
+          21.799999237060547
+        ]
+      ],
+      "watertight": true,
+      "single_solid": true
+    },
+    "max_signed_yaw_gap_difference_mm": 0.0
+  },
+  "open732": {
+    "section_right_xz": [
+      [
+        3.385,
+        16.103460535539504
+      ],
+      [
+        4.58,
+        16.103460535539504
+      ],
+      [
+        4.58,
+        21.28
+      ],
+      [
+        3.66,
+        21.28
+      ],
+      [
+        3.66,
+        17.703460535539506
+      ]
+    ],
+    "removed_mm3": 36.84061507696242,
+    "fit_mm": {
+      "rotor_insert": 0.0,
+      "rotor_upper": 3.45,
+      "rotor_bolt": 0.0,
+      "rotor_nut": 0.0,
+      "rotor_shaft": 0.15,
+      "insert_upper": 3.65,
+      "insert_bolt": 0.1,
+      "insert_nut": 1.5,
+      "insert_shaft": 1.7,
+      "upper_bolt": 15.25,
+      "upper_nut": 14.0,
+      "upper_shaft": 21.25,
+      "bolt_nut": 0.0,
+      "bolt_shaft": 1.75,
+      "nut_shaft": 1.75
+    },
+    "bench_access": {
+      "thread_tip_recess_mm": 0.6000000000000014,
+      "head_recess_mm": 1.0,
+      "nut_recess_mm": 1.6000000000000014,
+      "nominal_thread_extension_mm": 1.0,
+      "bore_radial_mm": 0.10000000000000009,
+      "socket_driver_flat_gap_mm": 0.05,
+      "tongue_side_end_mm": 0.2,
+      "tongue_bottom_mm": 0.25,
+      "key_well_to_shaft_bore_mm": 1.3000000000000007,
+      "head_to_shaft_bore_web_mm": 1.2999999999999998,
+      "head_to_tablet_floor_web_mm": 1.2000000000000002,
+      "nut_to_shaft_bore_web_mm": 1.3999999999999995,
+      "nut_to_tablet_floor_web_mm": 1.2999999999999998,
+      "nut_corners_mm": 6.350852961085883,
+      "nut_pocket_across_flats_mm": 5.9,
+      "tongue_side_web_mm": 1.1,
+      "tongue_lower_web_mm": 1.1999999999999993
+    },
+    "overlap_on_lift_mm3": 0.10617329573350592,
+    "pair_4765_floor": {
+      "-1": {
+        "outer_horizontal_gap_mm": 0.050000095367431996,
+        "radial_protrusion_mm": 0.42892128118741724,
+        "rib_overlap_mm3": 0.0
+      },
+      "1": {
+        "outer_horizontal_gap_mm": 0.050000095367431996,
+        "radial_protrusion_mm": 0.42892128118741724,
+        "rib_overlap_mm3": 0.0
+      }
+    },
+    "mesh": {
+      "cad_volume_mm3": 1621.0863379756806,
+      "stl_volume_mm3": 1621.0944735202993,
+      "stl_faces": 1216,
+      "bounds_mm": [
+        [
+          -4.579999923706055,
+          -12.199999809265137,
+          5.900000095367432
+        ],
+        [
+          4.579999923706055,
+          12.175000190734863,
+          21.799999237060547
+        ]
+      ],
+      "watertight": true,
+      "single_solid": true
+    },
+    "max_signed_yaw_gap_difference_mm": 0.0
+  }
+}

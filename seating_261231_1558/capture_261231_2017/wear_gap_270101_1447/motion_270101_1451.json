@@ -1,0 +1,10 @@
+{
+  "freq_Hz": 18.0,
+  "curved_path_mm": 12.176928055288252,
+  "nominal_mean_speed_mm_s": 219.18470499518855,
+  "nominal_peak_speed_mm_s": 331.9823434516453,
+  "nominal_peak_acceleration_m_s2": 37.54631848713165,
+  "inertia_force_12g_N": 0.4505558218455798,
+  "rail_yaw_lever_mm": 30.578558393434555,
+  "shaft_gap_after_Y_mm": 0.30258110012724093
+}
