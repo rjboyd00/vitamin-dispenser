@@ -1,0 +1,9 @@
+case,rep,seed,full_span_ms,full_runs,phase,span_ms,observed_runs,gate
+8178,2,470785138,32.5,2,0.0,32.5,2,multiple
+8178,2,470785138,32.5,2,0.25,32.5,2,multiple
+8178,0,470785136,23.75,1,0.0,23.5,2,multiple
+8178,0,470785136,23.75,1,0.25,23.5,2,multiple
+8178,1,470785137,23.5,1,0.0,23.5,1,long interruption
+8178,1,470785137,23.5,1,0.25,23.5,1,long interruption
+10429,1,471001209,25.5,1,0.0,24.5,1,long interruption
+10429,1,471001209,25.5,1,0.25,25.0,1,long interruption

@@ -1,0 +1,28 @@
+8178 205785137 6ff13c3f57828fe0 303 26 (9201, 42) turn 124 jaw 3.2999999999999994 pocket (15.48, 3.385, 16.103460535539504)
+max normalized pose difference 9.992007221626409e-16
+step 6.25e-05 nq (36801, 42)
+body 0 plane on,off 1992.0625 2001.25 first inlet 728.375 first in 756.4375
+body 3 plane on,off 1979.3125 1992.6875 first inlet 843.25 first in 922.5625
+check_ms 1100 sensor_ms 1080 blocked_body_ray [] beam,jaws 0 1
+check_ms 1100 sensor_ms 1090 blocked_body_ray [] beam,jaws 0 1
+check_ms 1100 sensor_ms 1100 blocked_body_ray [] beam,jaws 0 1
+check_ms 1240 sensor_ms 1220 blocked_body_ray [] beam,jaws 0 1
+check_ms 1240 sensor_ms 1230 blocked_body_ray [] beam,jaws 0 1
+check_ms 1240 sensor_ms 1240 blocked_body_ray [] beam,jaws 0 1
+1984 279190514 0ffe9e4d435b30b5 303 26 (12241, 42) turn 200 jaw 3.2999999999999994 pocket (15.48, 3.385, 16.103460535539504)
+max normalized pose difference 1.1102230246251565e-15
+step 6.25e-05 nq (48961, 42)
+body 2 plane on,off 2748.4375 2756.0625 first inlet 399.125 first in 1528.5
+body 4 plane on,off 2720.875 2733.875 first inlet 382.5625 first in 408.6875
+check_ms 1100 sensor_ms 1070 blocked_body_ray [(2, 0)] beam,jaws 1 1
+check_ms 1100 sensor_ms 1080 blocked_body_ray [(2, 0)] beam,jaws 1 1
+check_ms 1100 sensor_ms 1090 blocked_body_ray [(2, 0)] beam,jaws 1 1
+check_ms 1480 sensor_ms 1450 blocked_body_ray [(2, 0)] beam,jaws 1 0
+check_ms 1480 sensor_ms 1460 blocked_body_ray [(2, 0)] beam,jaws 1 0
+check_ms 1480 sensor_ms 1470 blocked_body_ray [(2, 0)] beam,jaws 1 0
+check_ms 1860 sensor_ms 1830 blocked_body_ray [] beam,jaws 0 1
+check_ms 1860 sensor_ms 1840 blocked_body_ray [] beam,jaws 0 1
+check_ms 1860 sensor_ms 1850 blocked_body_ray [] beam,jaws 0 1
+check_ms 2000 sensor_ms 1970 blocked_body_ray [] beam,jaws 0 1
+check_ms 2000 sensor_ms 1980 blocked_body_ray [] beam,jaws 0 1
+check_ms 2000 sensor_ms 1990 blocked_body_ray [] beam,jaws 0 1
