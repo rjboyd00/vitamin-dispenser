@@ -1,0 +1,37 @@
+{
+  "gap_mm": 0.2,
+  "registry": {
+    "total": 12502,
+    "axial_room": 12177,
+    "stock_aligned": 10101,
+    "stock_single": 10385,
+    "short_aligned": 10035,
+    "short_single": 10310,
+    "short_double": 4348,
+    "short_long_pair": 4261,
+    "short_stack": 3891
+  },
+  "registry_ids": {
+    "total": 12505,
+    "axial_room": 12180,
+    "stock_aligned": 10103,
+    "stock_single": 10387,
+    "short_aligned": 10037,
+    "short_single": 10312,
+    "short_double": 4349,
+    "short_long_pair": 4262,
+    "short_stack": 3892
+  },
+  "all": {
+    "total": 12684,
+    "axial_room": 12343,
+    "stock_aligned": 10267,
+    "stock_single": 10557,
+    "short_aligned": 10187,
+    "short_single": 10467,
+    "short_double": 4371,
+    "short_long_pair": 4284,
+    "short_stack": 3911
+  },
+  "area_overestimate": 88.76051499999998
+}

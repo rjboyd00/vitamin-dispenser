@@ -1,0 +1,413 @@
+{
+  "primary": {
+    "long": {
+      "count": 280,
+      "passed": 63,
+      "first": 94,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 3,
+      "missed": 0,
+      "spin": 5,
+      "lean": 15,
+      "over": 1,
+      "total": 132,
+      "wins": 0,
+      "losses": 0,
+      "clusters": 22,
+      "delta": 0.0,
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "min_clearance": 0.24662,
+      "stops": {
+        "passed": 63,
+        "screen": 7,
+        "guide": 21,
+        "optical": 8,
+        "upstream": 11,
+        "entrance": 6,
+        "veto": 6,
+        "solver": 3,
+        "seat": 1,
+        "pocket_without_trigger": 2,
+        "warning": 3,
+        "stall": 1
+      },
+      "byshape": {
+        "round": 3,
+        "capsule": 1,
+        "softgel": 2,
+        "caplet": 4,
+        "bevel": 4,
+        "triangle": 4,
+        "cylinder": 3,
+        "diamond": 3,
+        "ellipsoid": 3,
+        "flat": 2,
+        "flat_oval": 0,
+        "hexagon": 2,
+        "octagon": 3,
+        "oval": 5,
+        "pentagon": 3,
+        "square": 2,
+        "teardrop": 5,
+        "kite": 4,
+        "trapezoid": 1,
+        "shield": 3,
+        "pear": 3,
+        "lozenge": 3
+      },
+      "byload": {
+        "last2": 36,
+        "pile": 27
+      }
+    },
+    "soft": {
+      "count": 262,
+      "passed": 49,
+      "first": 84,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 4,
+      "missed": 0,
+      "spin": 16,
+      "lean": 24,
+      "over": 1,
+      "total": 132,
+      "wins": 16,
+      "losses": 30,
+      "clusters": 22,
+      "delta": -10.61,
+      "bounds": [
+        -22.7,
+        0.8
+      ],
+      "min_clearance": 0.176608,
+      "stops": {
+        "passed": 49,
+        "guide": 44,
+        "screen": 7,
+        "optical": 6,
+        "entrance": 1,
+        "upstream": 11,
+        "solver": 4,
+        "veto": 5,
+        "pocket_without_trigger": 2,
+        "warning": 2,
+        "stall": 1
+      },
+      "byshape": {
+        "round": 3,
+        "capsule": 2,
+        "softgel": 3,
+        "caplet": 2,
+        "bevel": 2,
+        "triangle": 0,
+        "cylinder": 1,
+        "diamond": 4,
+        "ellipsoid": 3,
+        "flat": 1,
+        "flat_oval": 0,
+        "hexagon": 4,
+        "octagon": 1,
+        "oval": 3,
+        "pentagon": 1,
+        "square": 4,
+        "teardrop": 1,
+        "kite": 4,
+        "trapezoid": 3,
+        "shield": 2,
+        "pear": 2,
+        "lozenge": 3
+      },
+      "byload": {
+        "last2": 32,
+        "pile": 17
+      }
+    },
+    "offset_knees": {
+      "count": 275,
+      "passed": 55,
+      "first": 87,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 3,
+      "missed": 0,
+      "spin": 12,
+      "lean": 19,
+      "over": 1,
+      "total": 132,
+      "wins": 16,
+      "losses": 24,
+      "clusters": 22,
+      "delta": -6.06,
+      "bounds": [
+        -16.7,
+        4.5
+      ],
+      "min_clearance": 0.24662,
+      "stops": {
+        "passed": 55,
+        "screen": 9,
+        "guide": 31,
+        "optical": 9,
+        "upstream": 10,
+        "veto": 7,
+        "solver": 3,
+        "entrance": 3,
+        "warning": 2,
+        "stall": 1,
+        "pocket_without_trigger": 2
+      },
+      "byshape": {
+        "round": 4,
+        "capsule": 1,
+        "softgel": 2,
+        "caplet": 6,
+        "bevel": 1,
+        "triangle": 2,
+        "cylinder": 0,
+        "diamond": 4,
+        "ellipsoid": 2,
+        "flat": 2,
+        "flat_oval": 0,
+        "hexagon": 3,
+        "octagon": 3,
+        "oval": 4,
+        "pentagon": 1,
+        "square": 4,
+        "teardrop": 2,
+        "kite": 4,
+        "trapezoid": 3,
+        "shield": 2,
+        "pear": 3,
+        "lozenge": 2
+      },
+      "byload": {
+        "last2": 34,
+        "pile": 21
+      }
+    }
+  },
+  "fine": {
+    "long": {
+      "count": 86,
+      "passed": 21,
+      "first": 24,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 3,
+      "missed": 0,
+      "spin": 2,
+      "lean": 6,
+      "over": 0,
+      "total": 44,
+      "wins": 0,
+      "losses": 0,
+      "clusters": 22,
+      "delta": 0.0,
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "min_clearance": 0.270867,
+      "stops": {
+        "passed": 21,
+        "guide": 8,
+        "screen": 4,
+        "solver": 3,
+        "upstream": 5,
+        "veto": 3
+      },
+      "byshape": {
+        "round": 1,
+        "capsule": 0,
+        "softgel": 0,
+        "caplet": 1,
+        "bevel": 2,
+        "triangle": 1,
+        "cylinder": 1,
+        "diamond": 1,
+        "ellipsoid": 2,
+        "flat": 1,
+        "flat_oval": 0,
+        "hexagon": 1,
+        "octagon": 2,
+        "oval": 1,
+        "pentagon": 0,
+        "square": 2,
+        "teardrop": 2,
+        "kite": 1,
+        "trapezoid": 0,
+        "shield": 0,
+        "pear": 0,
+        "lozenge": 2
+      },
+      "byload": {
+        "last2": 13,
+        "pile": 8
+      }
+    },
+    "soft": {
+      "count": 86,
+      "passed": 19,
+      "first": 25,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 3,
+      "missed": 0,
+      "spin": 2,
+      "lean": 9,
+      "over": 0,
+      "total": 44,
+      "wins": 2,
+      "losses": 4,
+      "clusters": 22,
+      "delta": -4.55,
+      "bounds": [
+        -13.6,
+        4.5
+      ],
+      "min_clearance": 0.261542,
+      "stops": {
+        "passed": 19,
+        "guide": 12,
+        "screen": 4,
+        "solver": 3,
+        "upstream": 3,
+        "veto": 3
+      },
+      "byshape": {
+        "round": 1,
+        "capsule": 0,
+        "softgel": 0,
+        "caplet": 1,
+        "bevel": 1,
+        "triangle": 1,
+        "cylinder": 1,
+        "diamond": 2,
+        "ellipsoid": 2,
+        "flat": 1,
+        "flat_oval": 0,
+        "hexagon": 1,
+        "octagon": 1,
+        "oval": 1,
+        "pentagon": 0,
+        "square": 1,
+        "teardrop": 2,
+        "kite": 1,
+        "trapezoid": 0,
+        "shield": 0,
+        "pear": 0,
+        "lozenge": 2
+      },
+      "byload": {
+        "last2": 12,
+        "pile": 7
+      }
+    },
+    "offset_knees": {
+      "count": 89,
+      "passed": 17,
+      "first": 26,
+      "extra": 0,
+      "single_false": 0,
+      "warned": 3,
+      "missed": 0,
+      "spin": 3,
+      "lean": 8,
+      "over": 0,
+      "total": 44,
+      "wins": 3,
+      "losses": 7,
+      "clusters": 22,
+      "delta": -9.09,
+      "bounds": [
+        -20.5,
+        2.3
+      ],
+      "min_clearance": 0.228104,
+      "stops": {
+        "passed": 17,
+        "guide": 12,
+        "screen": 5,
+        "solver": 3,
+        "warning": 1,
+        "upstream": 4,
+        "veto": 2
+      },
+      "byshape": {
+        "round": 1,
+        "capsule": 0,
+        "softgel": 0,
+        "caplet": 1,
+        "bevel": 2,
+        "triangle": 1,
+        "cylinder": 0,
+        "diamond": 2,
+        "ellipsoid": 2,
+        "flat": 0,
+        "flat_oval": 0,
+        "hexagon": 0,
+        "octagon": 2,
+        "oval": 2,
+        "pentagon": 0,
+        "square": 1,
+        "teardrop": 1,
+        "kite": 0,
+        "trapezoid": 0,
+        "shield": 0,
+        "pear": 0,
+        "lozenge": 2
+      },
+      "byload": {
+        "last2": 9,
+        "pile": 8
+      }
+    }
+  },
+  "diagnosis": {
+    "long": {
+      "total": 21,
+      "largest_resistance": {
+        "wall": 10,
+        "pad": 6,
+        "roller": 4,
+        "track": 1
+      },
+      "upright": 16,
+      "still": 16,
+      "dual": 1,
+      "max_force_error": 2.91038304567337e-17
+    },
+    "soft": {
+      "total": 44,
+      "largest_resistance": {
+        "pad": 15,
+        "wall": 24,
+        "roller": 1,
+        "gate": 1,
+        "track": 3
+      },
+      "upright": 23,
+      "still": 37,
+      "dual": 11,
+      "max_force_error": 1.9099388737231492e-17
+    },
+    "offset_knees": {
+      "total": 31,
+      "largest_resistance": {
+        "wall": 21,
+        "roller": 1,
+        "pad": 8,
+        "track": 1
+      },
+      "upright": 17,
+      "still": 25,
+      "dual": 8,
+      "max_force_error": 1.455191522836685e-17
+    }
+  }
+}

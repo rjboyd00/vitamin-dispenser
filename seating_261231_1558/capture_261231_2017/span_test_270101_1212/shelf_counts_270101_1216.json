@@ -1,0 +1,92 @@
+{
+  "all": {
+    "total": 12684,
+    "valid": 12343,
+    "raised": 9555,
+    "guides": 3283,
+    "axial": {
+      "single": 10467,
+      "aligned": 10187,
+      "pair": 4371,
+      "volume_excludes_two": 688,
+      "single_and_excluded": 157,
+      "unresolved_pair": 5939
+    },
+    "shelf": {
+      "single": 10259,
+      "aligned": 10187,
+      "pair": 309,
+      "volume_excludes_two": 969,
+      "single_and_excluded": 232,
+      "unresolved_pair": 9718
+    },
+    "guided": {
+      "single": 10259,
+      "aligned": 10187,
+      "pair": 0,
+      "volume_excludes_two": 969,
+      "single_and_excluded": 232,
+      "unresolved_pair": 10027
+    }
+  },
+  "registry": {
+    "total": 12502,
+    "valid": 12177,
+    "raised": 9513,
+    "guides": 3261,
+    "axial": {
+      "single": 10310,
+      "aligned": 10035,
+      "pair": 4348,
+      "volume_excludes_two": 624,
+      "single_and_excluded": 97,
+      "unresolved_pair": 5865
+    },
+    "shelf": {
+      "single": 10102,
+      "aligned": 10035,
+      "pair": 301,
+      "volume_excludes_two": 902,
+      "single_and_excluded": 172,
+      "unresolved_pair": 9629
+    },
+    "guided": {
+      "single": 10102,
+      "aligned": 10035,
+      "pair": 0,
+      "volume_excludes_two": 902,
+      "single_and_excluded": 172,
+      "unresolved_pair": 9930
+    }
+  },
+  "registry_ids": {
+    "total": 12505,
+    "valid": 12180,
+    "raised": 9516,
+    "guides": 3261,
+    "axial": {
+      "single": 10312,
+      "aligned": 10037,
+      "pair": 4349,
+      "volume_excludes_two": 624,
+      "single_and_excluded": 97,
+      "unresolved_pair": 5866
+    },
+    "shelf": {
+      "single": 10104,
+      "aligned": 10037,
+      "pair": 301,
+      "volume_excludes_two": 902,
+      "single_and_excluded": 172,
+      "unresolved_pair": 9631
+    },
+    "guided": {
+      "single": 10104,
+      "aligned": 10037,
+      "pair": 0,
+      "volume_excludes_two": 902,
+      "single_and_excluded": 172,
+      "unresolved_pair": 9932
+    }
+  }
+}

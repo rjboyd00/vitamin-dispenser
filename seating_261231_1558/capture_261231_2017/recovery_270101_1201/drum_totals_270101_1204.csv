@@ -1,0 +1,13 @@
+load,arm,attempts,numerical,zero,one,multiple,strict,multi_no_warning
+solo,line-wing,904,35,266,603,0,210,0
+solo,line-stock-bare,904,31,233,640,0,228,0
+solo,line-matched,904,31,312,561,0,360,0
+last2,line-wing,904,66,191,465,182,102,151
+last2,line-stock-bare,904,60,182,452,210,35,170
+last2,line-matched,904,55,233,616,0,84,0
+pile,line-wing,904,137,226,327,214,13,93
+pile,line-stock-bare,904,143,258,320,183,1,83
+pile,line-matched,904,139,213,552,0,3,0
+mixed,line-wing,904,429,316,130,29,8,13
+mixed,line-stock-bare,904,424,309,140,31,0,12
+mixed,line-matched,904,453,303,135,13,4,6
