@@ -1,0 +1,194 @@
+{
+  "dims_mm": [
+    14.28,
+    5.72,
+    4.66
+  ],
+  "face_mm": 3.1049999999999995,
+  "shelf_mm": 16.103460535539504,
+  "rib_height_mm": 5.176539464460497,
+  "rib_width_mm": 1.1950000000000003,
+  "rib_length_mm": 15.305,
+  "clear_width_mm": 6.77,
+  "swept": {
+    "max_radius_mm": 21.8,
+    "minimum_gap_bounds_mm": {
+      "fixed": 0.4750000000000014,
+      "ly": 9.82500030461502,
+      "ry": 9.825000357157872,
+      "gl": 1.050000327088501,
+      "gr": 1.050000327088501
+    },
+    "checked_non_rotor_solids": 106,
+    "closest_non_rotor_geom": {
+      "fixed": 77,
+      "ly": 94,
+      "ry": 103,
+      "gl": 113,
+      "gr": 114
+    }
+  },
+  "upper_insertion": {
+    "scene_geoms": 115,
+    "stationary_geoms": 87,
+    "vertical_insertion_mm": 100,
+    "shared_inradius_mm": 0.0,
+    "intended_saddle_contacts": [
+      [
+        "left",
+        26
+      ],
+      [
+        "right",
+        52
+      ]
+    ],
+    "minimum_motion_gap_bounds_mm": {
+      "ly": 25.13000030461502,
+      "ry": 25.130000357157872,
+      "drum": 3.4499986910491884,
+      "gl": 0.5999996272632693,
+      "gr": 0.5999996272632693
+    },
+    "side_clearance_horizontal_mm": 0.3,
+    "side_clearance_normal_at_flare_mm": 0.2409604008727657,
+    "hook_wall_play_total_mm": 0.6,
+    "hook_top_clearance_mm": 0.25
+  },
+  "full_rotor": {
+    "envelope_min_mm": {
+      "fixed": 0.3999999999999986,
+      "ly": 7.225000304615018,
+      "ry": 7.22500035715787,
+      "gl": 0.8500003270885017,
+      "gr": 0.8500003270885017
+    },
+    "stationary_without_endplates_mm": 0.4566739888779807,
+    "required_rail_reliefs": [
+      {
+        "stock_id": 68,
+        "raw_overlap_mm3": 114.59973873375753,
+        "modified_gap_mm": 0.5999999999999979,
+        "remove_y": [
+          -15.4,
+          -12.675
+        ],
+        "remove_z": [
+          -1,
+          17
+        ]
+      },
+      {
+        "stock_id": 94,
+        "raw_overlap_mm3": 114.59973873375765,
+        "modified_gap_mm": 0.5999999999999979,
+        "remove_y": [
+          -15.4,
+          -12.675
+        ],
+        "remove_z": [
+          -1,
+          17
+        ]
+      }
+    ],
+    "endplate_proxy_indices": [
+      18,
+      19
+    ],
+    "journal_cutout_diameter_required_mm": 8.2,
+    "journal_radial_mm": 0.1,
+    "shaft_shoulder_to_plate_mm": 0.2
+  },
+  "access": {
+    "thread_tip_recess_mm": 0.6000000000000014,
+    "head_recess_mm": 1.0,
+    "nut_recess_mm": 1.6000000000000014,
+    "nominal_thread_extension_mm": 1.0,
+    "bore_radial_mm": 0.10000000000000009,
+    "socket_driver_flat_gap_mm": 0.05,
+    "tongue_side_end_mm": 0.2,
+    "tongue_bottom_mm": 0.25,
+    "key_well_to_shaft_bore_mm": 1.3000000000000007,
+    "head_to_shaft_bore_web_mm": 1.2999999999999998,
+    "head_to_tablet_floor_web_mm": 1.2000000000000002,
+    "nut_to_shaft_bore_web_mm": 1.3999999999999995,
+    "nut_to_tablet_floor_web_mm": 1.2999999999999998,
+    "nut_corners_mm": 6.350852961085883,
+    "nut_pocket_across_flats_mm": 5.9,
+    "tongue_side_web_mm": 1.1,
+    "tongue_lower_web_mm": 1.1999999999999993
+  },
+  "fit_mm": {
+    "rotor_insert": 0.0,
+    "rotor_upper": 3.45,
+    "rotor_bolt": 0.0,
+    "rotor_nut": 0.0,
+    "rotor_shaft": 0.15,
+    "insert_upper": 3.65,
+    "insert_bolt": 0.1,
+    "insert_nut": 1.5,
+    "insert_shaft": 1.7,
+    "upper_bolt": 15.25,
+    "upper_nut": 14.0,
+    "upper_shaft": 21.25,
+    "bolt_nut": 0.0,
+    "bolt_shaft": 1.75,
+    "nut_shaft": 1.75
+  },
+  "straight_lift_021_overlap_mm3": 0.10617329573350592,
+  "catalog_proxy": {
+    "flat": {
+      "side_mm": 0.5250001049041746,
+      "radius_mm": 20.763460382951614,
+      "spare_radius_mm": 1.2365396170483862,
+      "spare_radius_with_0295_offset_mm": 0.9415396170483863,
+      "shelf_contact_mm": 3.552713678800501e-15
+    },
+    "on_edge": {
+      "side_mm": 1.055000076293945,
+      "radius_mm": 21.861053560895016,
+      "spare_radius_mm": 0.13894643910498417,
+      "spare_radius_with_0295_offset_mm": -0.15605356089501582,
+      "shelf_contact_mm": 3.552713678800501e-15
+    }
+  },
+  "insert_mesh": {
+    "cad_volume_mm3": 1657.9269530526294,
+    "stl_volume_mm3": 1657.9351070171197,
+    "stl_faces": 1208,
+    "bounds_mm": [
+      [
+        -4.579999923706055,
+        -12.199999809265137,
+        5.900000095367432
+      ],
+      [
+        4.579999923706055,
+        12.175000190734863,
+        21.799999237060547
+      ]
+    ],
+    "watertight": true,
+    "single_solid": true
+  },
+  "upper_mesh": {
+    "cad_volume_mm3": 5732.307524999668,
+    "stl_volume_mm3": 5732.307488985486,
+    "stl_faces": 88,
+    "bounds_mm": [
+      [
+        -21.0,
+        3.1050000190734863,
+        25.450000762939453
+      ],
+      [
+        21.0,
+        19.375,
+        90.6500015258789
+      ]
+    ],
+    "watertight": true,
+    "single_solid": true
+  }
+}

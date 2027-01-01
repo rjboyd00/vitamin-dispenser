@@ -1,0 +1,35 @@
+[
+  {
+    "x": 0,
+    "z": 22.4,
+    "diameter_mm": 0.6,
+    "beam_diameter_assumed_mm": 0.3,
+    "other_parts_gap_lower_bound_mm": 0.24999999999999858,
+    "revised_housing_gap_mm": 0.1499999999997332,
+    "nominal_rotor_gap_mm": 0.24999999999999858,
+    "ideal_journal_and_key_offset_bound_mm": 0.2945989578117366,
+    "worst_gap_after_fit_allowances_mm": -0.04459895781173803
+  },
+  {
+    "x": -3.5,
+    "z": 22.25,
+    "diameter_mm": 0.6,
+    "beam_diameter_assumed_mm": 0.3,
+    "other_parts_gap_lower_bound_mm": 0.37359873554845746,
+    "revised_housing_gap_mm": 0.14999999999999744,
+    "nominal_rotor_gap_mm": 0.37359873554845746,
+    "ideal_journal_and_key_offset_bound_mm": 0.2945989578117366,
+    "worst_gap_after_fit_allowances_mm": 0.07899977773672084
+  },
+  {
+    "x": 3.5,
+    "z": 22.25,
+    "diameter_mm": 0.6,
+    "beam_diameter_assumed_mm": 0.3,
+    "other_parts_gap_lower_bound_mm": 0.37359873554845746,
+    "revised_housing_gap_mm": 0.14999999999999744,
+    "nominal_rotor_gap_mm": 0.37359873554845746,
+    "ideal_journal_and_key_offset_bound_mm": 0.2945989578117366,
+    "worst_gap_after_fit_allowances_mm": 0.07899977773672084
+  }
+]

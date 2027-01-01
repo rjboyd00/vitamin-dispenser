@@ -1,0 +1,7 @@
+panel,reference,option,n,models,wins,losses,delta_pp,low,high
+new same shape,center,raised,276,23,0,1,-0.36,-1.09,0.0
+new same shape,raised,Combined,276,23,3,5,-0.72,-1.81,0.0
+new same shape,center,Combined,276,23,3,6,-1.09,-2.17,0.0
+new mixed,center,raised,92,23,0,0,0.0,0.0,0.0
+new mixed,raised,Combined,92,23,1,2,-1.09,-4.35,2.17
+new mixed,center,Combined,92,23,1,2,-1.09,-4.35,2.17
