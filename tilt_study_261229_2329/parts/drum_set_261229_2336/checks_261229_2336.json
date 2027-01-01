@@ -1,0 +1,102 @@
+{
+  "solids": 8,
+  "minimum_spacing_mm": 14.0,
+  "dimensions": [
+    {
+      "drum": "R71",
+      "orientation": "Upright",
+      "span_mm": 4.25,
+      "width_mm": 8.25,
+      "depth_mm": 7.65,
+      "guide_gap_mm": 5.1,
+      "wall_to_flare_z_mm": 19.093,
+      "end_land_mm": 12.675,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41900.71351
+    },
+    {
+      "drum": "U051",
+      "orientation": "Upright",
+      "span_mm": 5.55,
+      "width_mm": 10.2,
+      "depth_mm": 9.65,
+      "guide_gap_mm": 6.1,
+      "wall_to_flare_z_mm": 18.333,
+      "end_land_mm": 12.025,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41625.8683
+    },
+    {
+      "drum": "A150",
+      "orientation": "Lengthwise",
+      "span_mm": 19.65,
+      "width_mm": 7.65,
+      "depth_mm": 7.25,
+      "guide_gap_mm": 20.25,
+      "wall_to_flare_z_mm": 19.245,
+      "end_land_mm": 4.975,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41071.90924
+    },
+    {
+      "drum": "U028",
+      "orientation": "Upright",
+      "span_mm": 4.5,
+      "width_mm": 9.3,
+      "depth_mm": 8.75,
+      "guide_gap_mm": 5.1,
+      "wall_to_flare_z_mm": 18.675,
+      "end_land_mm": 12.55,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41803.95232
+    },
+    {
+      "drum": "U061",
+      "orientation": "Upright",
+      "span_mm": 5.55,
+      "width_mm": 7.48,
+      "depth_mm": 12.65,
+      "guide_gap_mm": 6.1,
+      "wall_to_flare_z_mm": 17.193,
+      "end_land_mm": 12.025,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41633.34928
+    },
+    {
+      "drum": "U071",
+      "orientation": "Upright",
+      "span_mm": 6.95,
+      "width_mm": 12.2,
+      "depth_mm": 11.65,
+      "guide_gap_mm": 7.5,
+      "wall_to_flare_z_mm": 17.573,
+      "end_land_mm": 11.325,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41193.17936
+    },
+    {
+      "drum": "A114",
+      "orientation": "Lengthwise",
+      "span_mm": 16.2,
+      "width_mm": 7.65,
+      "depth_mm": 5.75,
+      "guide_gap_mm": 16.8,
+      "wall_to_flare_z_mm": 19.815,
+      "end_land_mm": 6.7,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41457.10979
+    },
+    {
+      "drum": "A138",
+      "orientation": "Lengthwise",
+      "span_mm": 18.15,
+      "width_mm": 9.6,
+      "depth_mm": 6.5,
+      "guide_gap_mm": 18.75,
+      "wall_to_flare_z_mm": 19.53,
+      "end_land_mm": 5.725,
+      "key_gap_mm": 0.15,
+      "volume_mm3": 41052.24833
+    }
+  ]
+}

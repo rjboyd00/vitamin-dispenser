@@ -1,0 +1,9 @@
+comparison,gains,losses,difference,lower,upper
+roof minus flat,14,18,-5.56,-20.83,9.72
+roof minus vertical,26,13,18.06,1.39,34.72
+taller minus vertical,25,8,23.61,9.72,37.5
+taller minus flat,15,15,0.0,-13.89,13.89
+taller minus roof,15,11,5.56,-6.94,19.44
+flat minus vertical,25,8,23.61,9.72,37.5
+flared disk minus vertical,5,3,4.17,-6.25,14.58
+covered disk minus covered drum,2,4,-8.33,-29.17,8.33

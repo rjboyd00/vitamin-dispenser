@@ -1,0 +1,498 @@
+{
+  "parts": [
+    {
+      "name": "right_frame",
+      "color": "#EAE8DD",
+      "group": "frame",
+      "motion": "fixed",
+      "explode": [
+        35,
+        0,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/right_frame_261229_1555.stl"
+    },
+    {
+      "name": "left_frame",
+      "color": "#EAE8DD",
+      "group": "frame",
+      "motion": "fixed",
+      "explode": [
+        -35,
+        0,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/left_frame_261229_1555.stl"
+    },
+    {
+      "name": "front_plate",
+      "color": "#284054",
+      "group": "cover",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -33,
+        0
+      ],
+      "bed": "rear",
+      "mesh": "checks/mesh/front_plate_261229_1555.stl"
+    },
+    {
+      "name": "rear_plate",
+      "color": "#EAE8DD",
+      "group": "cover",
+      "motion": "fixed",
+      "explode": [
+        0,
+        29,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/rear_plate_261229_1555.stl"
+    },
+    {
+      "name": "barrel",
+      "color": "#008D83",
+      "group": "drum",
+      "motion": "rotate",
+      "explode": [
+        0,
+        -12,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/barrel_261229_1555.stl"
+    },
+    {
+      "name": "thumbwheel",
+      "color": "#008D83",
+      "group": "drive",
+      "motion": "rotate",
+      "explode": [
+        0,
+        -89,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/thumbwheel_261229_1555.stl"
+    },
+    {
+      "name": "test_capsule",
+      "color": "#ED5941",
+      "group": "pill",
+      "motion": "pill",
+      "explode": [
+        0,
+        0,
+        62
+      ],
+      "bed": "dummy",
+      "mesh": "checks/mesh/test_capsule_261229_1555.stl"
+    },
+    {
+      "name": "crank",
+      "color": "#F19829",
+      "group": "drive",
+      "motion": "rotate",
+      "explode": [
+        0,
+        52,
+        0
+      ],
+      "bed": "front",
+      "mesh": "checks/mesh/crank_261229_1555.stl"
+    },
+    {
+      "name": "yoke",
+      "color": "#F19829",
+      "group": "agitator",
+      "motion": "lift",
+      "explode": [
+        -14,
+        93,
+        0
+      ],
+      "bed": "rear",
+      "mesh": "checks/mesh/yoke_261229_1555.stl"
+    },
+    {
+      "name": "socket",
+      "color": "#284054",
+      "group": "frame",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        29
+      ],
+      "bed": "bottom",
+      "mesh": "checks/mesh/socket_261229_1555.stl"
+    },
+    {
+      "name": "bottle",
+      "color": "#A5CCDD",
+      "group": "bottle",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        79
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/bottle_261229_1555.stl"
+    },
+    {
+      "name": "catch_tray",
+      "color": "#008D83",
+      "group": "tray",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -75,
+        -12
+      ],
+      "bed": "bottom",
+      "mesh": "checks/mesh/catch_tray_261229_1555.stl"
+    },
+    {
+      "name": "plinth",
+      "color": "#284054",
+      "group": "tray",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        -36
+      ],
+      "bed": "bottom",
+      "mesh": "checks/mesh/plinth_261229_1555.stl"
+    },
+    {
+      "name": "tie_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_1_261229_1555.stl"
+    },
+    {
+      "name": "nut_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_1_261229_1555.stl"
+    },
+    {
+      "name": "tie_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_2_261229_1555.stl"
+    },
+    {
+      "name": "nut_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_2_261229_1555.stl"
+    },
+    {
+      "name": "tie_3",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_3_261229_1555.stl"
+    },
+    {
+      "name": "nut_3",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_3_261229_1555.stl"
+    },
+    {
+      "name": "tie_4",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_4_261229_1555.stl"
+    },
+    {
+      "name": "nut_4",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_4_261229_1555.stl"
+    },
+    {
+      "name": "tie_5",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_5_261229_1555.stl"
+    },
+    {
+      "name": "nut_5",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_5_261229_1555.stl"
+    },
+    {
+      "name": "tie_6",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        -65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/tie_6_261229_1555.stl"
+    },
+    {
+      "name": "nut_6",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        56,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/nut_6_261229_1555.stl"
+    },
+    {
+      "name": "sleeve_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/sleeve_1_261229_1555.stl"
+    },
+    {
+      "name": "washer_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        116,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/washer_1_261229_1555.stl"
+    },
+    {
+      "name": "guide_screw_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        137,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/guide_screw_1_261229_1555.stl"
+    },
+    {
+      "name": "sleeve_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        65,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/sleeve_2_261229_1555.stl"
+    },
+    {
+      "name": "washer_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        116,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/washer_2_261229_1555.stl"
+    },
+    {
+      "name": "guide_screw_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        137,
+        0
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/guide_screw_2_261229_1555.stl"
+    },
+    {
+      "name": "set_screw",
+      "color": "#172F40",
+      "group": "hardware",
+      "motion": "rotate",
+      "explode": [
+        0,
+        52,
+        12
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/set_screw_261229_1555.stl"
+    },
+    {
+      "name": "socket_screw_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        49
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/socket_screw_1_261229_1555.stl"
+    },
+    {
+      "name": "socket_screw_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        49
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/socket_screw_2_261229_1555.stl"
+    },
+    {
+      "name": "foot_screw_1",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        -63
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/foot_screw_1_261229_1555.stl"
+    },
+    {
+      "name": "foot_screw_2",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        -63
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/foot_screw_2_261229_1555.stl"
+    },
+    {
+      "name": "foot_screw_3",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        -63
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/foot_screw_3_261229_1555.stl"
+    },
+    {
+      "name": "foot_screw_4",
+      "color": "#99A9B6",
+      "group": "hardware",
+      "motion": "fixed",
+      "explode": [
+        0,
+        0,
+        -63
+      ],
+      "bed": null,
+      "mesh": "checks/mesh/foot_screw_4_261229_1555.stl"
+    }
+  ]
+}

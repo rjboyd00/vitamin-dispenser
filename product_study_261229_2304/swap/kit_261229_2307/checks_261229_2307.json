@@ -1,0 +1,391 @@
+{
+  "turn_clearance_mm": {
+    "left": 0.5,
+    "right": 0.5,
+    "front": 0.4,
+    "rear": 0.4
+  },
+  "slide_clearance_mm": {
+    "left": 0.5,
+    "right": 0.5,
+    "rear": 0.4
+  },
+  "axial_key_gap_mm": 0.25,
+  "shoulder_stop_mm": {
+    "rear": 0.2,
+    "front": 0.2
+  },
+  "cover_pull_path_clearance_mm": 0.2,
+  "journal_radial_mm": 0.25,
+  "drums": {
+    "common": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 1.55,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_far10": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 8.75,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_far10": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 12.275,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_far5": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 10.65,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_far5": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 12.675,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_zetia": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 10.15,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_zetia": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 10.125,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_zoloft": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 9.2,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_zoloft": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 9.175,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_adderall": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 9.7,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_adderall": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 12.475,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_d3": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 8.7,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_d3": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 8.625,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_multi": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 4.7,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_multi": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 4.675,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "rotor_oil": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 1.7,
+      "pocket_probe_tolerance_mm": 0.01
+    },
+    "edge_oil": {
+      "key_clearance_mm": 0.25,
+      "end_land_mm": 1.625,
+      "pocket_probe_tolerance_mm": 0.01
+    }
+  },
+  "insert_path_mm": {
+    "guided_far10": 0.6,
+    "edge_far10": 0.6,
+    "guided_far5": 0.6,
+    "edge_far5": 0.6,
+    "guided_zetia": 0.6,
+    "edge_zetia": 0.6,
+    "guided_zoloft": 0.6,
+    "edge_zoloft": 0.6,
+    "guided_adderall": 0.6,
+    "edge_adderall": 0.6,
+    "guided_d3": 0.6,
+    "edge_d3": 0.6,
+    "guided_multi": 0.6,
+    "edge_multi": 0.6,
+    "guided_oil": 0.6,
+    "edge_oil": 0.6
+  },
+  "stl": {
+    "left": {
+      "bed_dimensions_mm": [
+        25.0,
+        83.0,
+        30.4
+      ],
+      "triangles": 3440,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "right": {
+      "bed_dimensions_mm": [
+        38.0,
+        83.0,
+        30.4
+      ],
+      "triangles": 3460,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        4.0
+      ],
+      "triangles": 3928,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "front": {
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        4.0
+      ],
+      "triangles": 3928,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "shaft": {
+      "bed_dimensions_mm": [
+        10.9999,
+        9.6993,
+        55.7
+      ],
+      "triangles": 2162,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "common": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_far10": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3016,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_far10": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_far5": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3016,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_far5": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3016,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_zetia": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3000,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_zetia": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 2992,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_zoloft": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3000,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_zoloft": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 2992,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_adderall": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_adderall": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_d3": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3000,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_d3": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3000,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_multi": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_multi": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3008,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rotor_oil": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "edge_oil": {
+      "bed_dimensions_mm": [
+        43.9942,
+        44.0,
+        29.6
+      ],
+      "triangles": 3024,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    }
+  },
+  "step_reopened_solid_counts": {
+    "assembled": 6,
+    "exploded": 6,
+    "library": 17,
+    "guided_far10": 2,
+    "edge_far10": 2,
+    "guided_far5": 2,
+    "edge_far5": 2,
+    "guided_zetia": 2,
+    "edge_zetia": 2,
+    "guided_zoloft": 2,
+    "edge_zoloft": 2,
+    "guided_adderall": 2,
+    "edge_adderall": 2,
+    "guided_d3": 2,
+    "edge_d3": 2,
+    "guided_multi": 2,
+    "edge_multi": 2,
+    "guided_oil": 2,
+    "edge_oil": 2
+  },
+  "scope": "Nominal solids only. Unattached guide surfaces. No test of printed fit, strength, fasteners, guide retention or dispensing."
+}

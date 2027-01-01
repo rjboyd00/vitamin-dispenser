@@ -1,0 +1,80 @@
+const {JSDOM,VirtualConsole}=require('../../../build/ui/node_modules/jsdom');
+const fs=require('node:fs'),path=require('node:path'),ok=require('node:assert/strict');
+const get=p=>fs.readFileSync(path.join(__dirname,p),'utf8');
+const src=get('../viewer_261231_1617.html');
+const catalog=JSON.parse(get('catalog_261231_1623.json'));
+catalog.designs.unshift('line-wing');
+const errors=[],requests=[];
+const vc=new VirtualConsole();
+vc.on('jsdomError',e=>{errors.push(e);console.error(e.message,e.cause?.stack)});
+let image,lastTimer;
+const dom=new JSDOM(src,{runScripts:'dangerously',url:'http://127.0.0.1:9876/',virtualConsole:vc,beforeParse(w){
+ Object.defineProperties(w.HTMLElement.prototype,{clientWidth:{get(){return 900}},clientHeight:{get(){return 540}}});
+ w.requestAnimationFrame=f=>{lastTimer=f;return 1};w.cancelAnimationFrame=()=>{};
+ w.HTMLCanvasElement.prototype.getContext=function(t){
+  if(t!=='2d')return null;
+  return {createImageData(x,y){return {data:new Uint8ClampedArray(x*y*4)}},putImageData(im){image=im.data},beginPath(){},lineTo(){},stroke(){}};
+ };
+ w.fetch=async req=>{
+  requests.push(req);
+  if(req==='/catalog')return {ok:true,json:async()=>catalog};
+  const q=new URL(req,'http://127.0.0.1').searchParams;
+  if(q.get('case')==='0')return {ok:false,json:async()=>({error:'Deliberate sample error'})};
+  const data=JSON.parse(get(q.get('design')+(q.get('design')==='line-wing'?'_261231_1625.json':'_261231_1623.json')));
+  data.saved=requests.length===2;
+  return {ok:true,json:async()=>data};
+ };
+}});
+const w=dom.window,d=w.document;
+const $=id=>d.getElementById(id);
+const change=(id,val,events='change')=>{$(id).value=String(val);$(id).dispatchEvent(new w.Event(events))};
+const click=id=>$(id).click();
+const angle=name=>d.querySelector('[data-angle="'+name+'"]').click();
+const dump=name=>{ok(image&&image.length===900*540*4);fs.writeFileSync(path.join(__dirname,name+'_261231_1624.rgba'),image)};
+const delay=()=>new Promise(r=>setTimeout(r,10));
+(async()=>{
+ await delay();
+ console.log('First',requests,$('error').textContent,$('title').textContent,$('status').textContent);
+ ok.equal($('error').textContent,'');
+ ok.equal(requests.at(-1),'/movie?case=12519&design=line-wing&load=pile&round=0');
+ ok.equal($('status').textContent,'Saved recording');
+ ok.equal($('scrub').max,'266');ok.equal($('play').textContent,'Pause');
+ lastTimer(10);lastTimer(410);ok.equal($('scrub').value,'10');
+ ok($('events').textContent.includes('Seat check'));
+ const buttons=[...$('events').querySelectorAll('button')];
+ buttons.find(b=>b.textContent.includes('Seat check')).click();ok.equal($('scrub').value,'160');
+ dump('seat');
+ const track=buttons.find(b=>b.textContent.includes('Track entrant'));
+ if(track){track.click();ok.equal(Number($('track').value),Number(track.textContent.split(' ').pop())-1)}
+ change('scrub',121,'input');ok.equal($('play').textContent,'Play');dump('line');
+ angle('Side');dump('side');
+ angle('Top');dump('top');
+ angle('End');dump('end');
+ angle('3D');change('focus','Launch');dump('launch');
+ change('focus','Drum');dump('pocket');
+ change('focus','Stairs');dump('stair');
+ change('shell','inspect');dump('inspect');change('shell','solid');dump('solid');
+ change('shell','glass');dump('glass');
+ change('shell','open');change('track','2');ok($('dev').textContent.includes('Item 3'));
+ click('forward');ok.equal($('scrub').value,'122');click('back');ok.equal($('scrub').value,'121');
+ click('first');ok.equal($('scrub').value,'0');
+ click('trail');change('rate','.5');click('play');lastTimer(100);lastTimer(600);ok.equal($('scrub').value,'25');click('play');
+ change('search','beetroot','input');ok($('case').options.length);
+ change('search','unknown.abc','input');ok($('run').disabled);
+ change('search','12519','input');ok.equal($('case').value,'12519');
+ change('search','','input');change('shape','softgel');ok($('card').textContent.includes('Softgel'));click('next');click('prev');
+ click('reset');
+ for(const design of ['line_alternate_stock_stock_spring','hopper_brush','stairs_reverse','drum_matched_bare']){
+  change('module',design.split('_')[0]);change('design',design);
+  click('run');await delay();
+  ok.equal($('error').textContent,'');ok.equal($('status').textContent,'Fresh simulation');
+  change('scrub',55,'input');
+  dump(design);
+ }
+ change('search','0','input');change('round','2');change('load','solo');click('run');await delay();
+ ok.equal($('error').textContent,'Deliberate sample error');
+ ok(requests.at(-1).includes('load=solo&round=2'));
+ ok.equal(errors.length,0);
+ console.log('PASS. All 12,717 case inputs loaded, selector changes, pose views, playback, software rasterizer, saved and fresh flags, and deliberate failure.');
+ dom.window.close();
+})().catch(e=>{console.error(e);process.exit(1)});

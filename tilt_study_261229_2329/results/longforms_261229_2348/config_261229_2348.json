@@ -1,0 +1,4142 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.59,
+          "diameter": 8.72,
+          "mass": 0.934892,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07042",
+          "label": "Korea T07042",
+          "thickness": 8.72,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.59,
+          "diameter": 8.72,
+          "mass": 0.934892,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07042",
+          "label": "Korea T07042",
+          "thickness": 8.72,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.97,
+          "diameter": 8.7,
+          "mass": 0.907145,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17855",
+          "label": "Korea T17855",
+          "thickness": 8.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.97,
+          "diameter": 8.7,
+          "mass": 0.907145,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17855",
+          "label": "Korea T17855",
+          "thickness": 8.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.25,
+          "diameter": 8.7,
+          "mass": 0.955586,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05219",
+          "label": "Korea T05219",
+          "thickness": 8.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.25,
+          "diameter": 8.7,
+          "mass": 0.955586,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05219",
+          "label": "Korea T05219",
+          "thickness": 8.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.5,
+          "diameter": 8.4,
+          "mass": 0.8232,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT23464",
+          "label": "Korea T23464",
+          "thickness": 8.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.5,
+          "diameter": 8.4,
+          "mass": 0.8232,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT23464",
+          "label": "Korea T23464",
+          "thickness": 8.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.2,
+          "diameter": 8.9,
+          "mass": 0.998046,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05495",
+          "label": "Korea T05495",
+          "thickness": 8.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.2,
+          "diameter": 8.9,
+          "mass": 0.998046,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05495",
+          "label": "Korea T05495",
+          "thickness": 8.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.7,
+          "diameter": 8.1,
+          "mass": 0.777478,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02539",
+          "label": "Korea T02539",
+          "thickness": 8.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.7,
+          "diameter": 8.1,
+          "mass": 0.777478,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02539",
+          "label": "Korea T02539",
+          "thickness": 8.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 9.0,
+          "mass": 1.0125,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT13606",
+          "label": "Korea T13606",
+          "thickness": 9.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 9.0,
+          "mass": 1.0125,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT13606",
+          "label": "Korea T13606",
+          "thickness": 9.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.0,
+          "diameter": 8.0,
+          "mass": 0.768,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14553",
+          "label": "Korea T14553",
+          "thickness": 8.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.0,
+          "diameter": 8.0,
+          "mass": 0.768,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14553",
+          "label": "Korea T14553",
+          "thickness": 8.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.0,
+          "diameter": 8.5,
+          "mass": 0.867,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14781",
+          "label": "Korea T14781",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.0,
+          "diameter": 8.5,
+          "mass": 0.867,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14781",
+          "label": "Korea T14781",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.4,
+          "diameter": 8.4,
+          "mass": 0.860832,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07084",
+          "label": "Korea T07084",
+          "thickness": 8.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.4,
+          "diameter": 8.4,
+          "mass": 0.860832,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07084",
+          "label": "Korea T07084",
+          "thickness": 8.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.74,
+          "diameter": 7.58,
+          "mass": 0.682007,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16404",
+          "label": "Korea T16404",
+          "thickness": 7.58,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 23.74,
+          "diameter": 7.58,
+          "mass": 0.682007,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16404",
+          "label": "Korea T16404",
+          "thickness": 7.58,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.7,
+          "diameter": 8.3,
+          "mass": 0.850792,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT08490",
+          "label": "Korea T08490",
+          "thickness": 8.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 24.7,
+          "diameter": 8.3,
+          "mass": 0.850792,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT08490",
+          "label": "Korea T08490",
+          "thickness": 8.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.4,
+          "diameter": 6.01,
+          "mass": 0.329931,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT00306",
+          "label": "Korea T00306",
+          "thickness": 6.31,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.4,
+          "diameter": 6.01,
+          "mass": 0.329931,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT00306",
+          "label": "Korea T00306",
+          "thickness": 6.31,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 19.0,
+          "diameter": 6.4,
+          "mass": 0.40736,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20279",
+          "label": "Korea T20279",
+          "thickness": 6.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 19.0,
+          "diameter": 6.4,
+          "mass": 0.40736,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20279",
+          "label": "Korea T20279",
+          "thickness": 6.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.8,
+          "mass": 0.309575,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21241",
+          "label": "Korea T21241",
+          "thickness": 6.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.8,
+          "mass": 0.309575,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21241",
+          "label": "Korea T21241",
+          "thickness": 6.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.7,
+          "diameter": 6.0,
+          "mass": 0.33453,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19700",
+          "label": "Korea T19700",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.7,
+          "diameter": 6.0,
+          "mass": 0.33453,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19700",
+          "label": "Korea T19700",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.0,
+          "diameter": 5.8,
+          "mass": 0.3132,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19589",
+          "label": "Korea T19589",
+          "thickness": 6.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.0,
+          "diameter": 5.8,
+          "mass": 0.3132,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19589",
+          "label": "Korea T19589",
+          "thickness": 6.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.8,
+          "diameter": 6.3,
+          "mass": 0.408618,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT22635",
+          "label": "Korea T22635",
+          "thickness": 6.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.8,
+          "diameter": 6.3,
+          "mass": 0.408618,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT22635",
+          "label": "Korea T22635",
+          "thickness": 6.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.9,
+          "diameter": 6.4,
+          "mass": 0.411264,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21000",
+          "label": "Korea T21000",
+          "thickness": 6.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.9,
+          "diameter": 6.4,
+          "mass": 0.411264,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21000",
+          "label": "Korea T21000",
+          "thickness": 6.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.7,
+          "diameter": 5.9,
+          "mass": 0.323733,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20691",
+          "label": "Korea T20691",
+          "thickness": 6.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.7,
+          "diameter": 5.9,
+          "mass": 0.323733,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20691",
+          "label": "Korea T20691",
+          "thickness": 6.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.8,
+          "mass": 0.319725,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT24501",
+          "label": "Korea T24501",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.8,
+          "mass": 0.319725,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT24501",
+          "label": "Korea T24501",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.1,
+          "diameter": 6.0,
+          "mass": 0.37467,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04199",
+          "label": "Korea T04199",
+          "thickness": 6.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.1,
+          "diameter": 6.0,
+          "mass": 0.37467,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04199",
+          "label": "Korea T04199",
+          "thickness": 6.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.4,
+          "diameter": 5.7,
+          "mass": 0.307458,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05149",
+          "label": "Korea T05149",
+          "thickness": 6.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.4,
+          "diameter": 5.7,
+          "mass": 0.307458,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05149",
+          "label": "Korea T05149",
+          "thickness": 6.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.9,
+          "mass": 0.325238,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21204",
+          "label": "Korea T21204",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.5,
+          "diameter": 5.9,
+          "mass": 0.325238,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21204",
+          "label": "Korea T21204",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5301,
+        5302
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "A222.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 8.5,
+          "mass": 1.32,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "oil",
+          "label": "Fish oil",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "A222.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 12.8,
+          "flare_z": 18.504,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 8.5,
+          "mass": 1.32,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "oil",
+          "label": "Fish oil",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 26.3,
+          "guide": true,
+          "lane": 26.9,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A222",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        4511,
+        4512,
+        4513,
+        4514,
+        4515,
+        4516,
+        4517,
+        4518
+      ],
+      "turns": 2
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

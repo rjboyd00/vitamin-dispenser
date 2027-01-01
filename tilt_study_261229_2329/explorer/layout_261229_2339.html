@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket explorer · Mechanical design study</title>
+<style>
+:root{--n:#113447;--m:#4e6a76;--e:#d6e4e4;--t:#00695f;--p:#def2ed;--a:#94431f;--bg:#f1f5f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--n);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main,.wrap{max-width:1130px;margin:auto;padding:0 24px}header{background:var(--n);color:white;border-bottom:4px solid #31b1a0;padding:31px 0 26px}.eyebrow{font-weight:750;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--t)}header .eyebrow{color:#8adacf}
+h1{font-size:clamp(28px,4vw,40px);margin:4px 0;line-height:1.2;letter-spacing:-.035em}h2{font-size:20px;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}p{margin:4px 0;color:var(--m)}header p{color:#dcebed;max-width:66ch}button,input,select{font:inherit;border-radius:8px;border:1px solid #bdcecf;padding:9px 11px;background:white;color:var(--n);min-width:0}button{cursor:pointer;font-weight:650}button:hover,button.active{color:var(--t);background:#e3f6f1;border-color:#58ac9d}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e9a848;outline-offset:2px}
+button.primary{background:var(--t);color:white;border:1px solid var(--t)}button.primary:hover{background:#004f48}
+.panel{background:white;box-shadow:0 2px 5px #10334504;border-radius:15px;border:1px solid var(--e);padding:22px;min-width:0}
+main{padding-bottom:35px}.grid{display:grid;grid-template-columns:1fr 1.7fr;gap:16px;margin:17px 0}
+.kits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.kit{text-align:left;padding:15px 19px;border-radius:13px;background:white;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 9px}.kit span{display:block}.kit strong{font-size:23px}.kit.active{box-shadow:inset 0 0 0 1px var(--t)}.meter{background:#d1e3e0;height:6px;border-radius:6px;width:100%;margin-top:5px;overflow:hidden}.meter i{background:var(--t);height:100%;display:block}
+small,.small{font-size:13px;color:var(--m);font-weight:450}.hrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.dims{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0 6px}.dims input{width:100%;margin-top:5px;font-size:18px;font-weight:600;padding:9px}.dims label,form label{font-size:13px;color:var(--m);font-weight:600}.examples button{font-size:12px;padding:6px 9px;margin-top:3px}hr{border:0;border-top:1px solid var(--e);margin:17px 0}.status{font-size:14px;margin:11px 0 3px;color:var(--t);font-weight:650}.bad{color:var(--a)!important}.pill{display:inline-block;background:var(--p);color:var(--t);border-radius:6px;font-size:13px;font-weight:700;padding:3px 8px}#head{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}#id{flex:1;width:110px}#sketch{margin:10px 0 6px;background:#f4f8f8;border-radius:10px}svg{width:100%;height:auto;display:block}svg text{fill:var(--n);font-size:12px;font-weight:600}.notice{border-left:3px solid var(--t);padding:8px 12px;background:#f2f9f7;font-size:13px;color:var(--n);margin-top:13px}.notice.warn{background:#fff5ed;border-color:#c35e2b}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}th,td{border-bottom:1px solid var(--e);padding:9px 10px}th{color:var(--m);font-size:12px;background:#f6f9f9;text-align:right}td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}tr.best td{background:var(--p);color:#00584e;font-weight:650}td button{font-size:13px;padding:4px 9px}.filters{margin:14px 0 10px;display:flex;gap:8px;flex-wrap:wrap}.filters select{font-size:13px;padding:7px 9px}.space{justify-content:space-between}.rule{margin-top:16px}.rule summary{cursor:pointer;font-weight:700}a{color:var(--t)}.foot{margin-top:14px}.pad{margin-top:10px}.hint{color:var(--m);font-size:13px;margin-top:10px}
+@media(max-width:840px){.grid{grid-template-columns:1fr}main,.wrap{padding-left:14px;padding-right:14px}.panel{padding:15px}.kit{padding:12px}.kits{gap:9px}.kit strong{font-size:21px}header{padding:20px 0}.grid{margin-top:13px;gap:12px}.kit small{font-size:12px}.filters select{max-width:100%}}@media(max-width:430px){.kit{font-size:13px}th,td{padding:8px 7px}}
+</style>
+<header><div class="wrap"><div class="eyebrow">Single-pocket drum &nbsp; / &nbsp; Design study</div><h1>Pocket explorer</h1><p>Check a pill’s dimensions against two drum sets. The screen estimates static clearance only. It cannot predict feeding, jams, pinching, or dose accuracy.</p></div></header>
+<main>
+<div class="kits" aria-label="Choose a drum set">
+<button class="kit" id="core" aria-pressed="false"><span>3 core drums<small id="coreCount"></small></span><strong id="corePct"></strong><span class="meter"><i id="coreBar"></i></span></button>
+<button class="kit active" id="expanded" aria-pressed="true"><span>8 drums including core<small id="expandedCount"></small></span><strong id="expandedPct"></strong><span class="meter"><i id="expandedBar"></i></span></button>
+</div>
+<div class="hint">The bars show the share of 24,091 screened Korean registry entries with at least one candidate. The larger set adds 5,267 entries. Counts refer to records, not usage or measured success.</div>
+<div class="grid">
+<section class="panel"><h2>Inspect a shape</h2>
+<form id="lookup"><label for="id">Registry or trial ID</label><div class="hrow" style="margin-top:5px"><input id="id" placeholder="e.g. krT13902" autocomplete="off" maxlength="18"><button class="primary">Find</button></div></form>
+<div id="lookStatus" class="status" role="status"></div><div class="small" id="meta"></div>
+<div class="hrow examples" style="margin-top:8px"><button data-id="T13902">Round</button><button data-id="T03299">Capsule</button><button data-id="T08138">Oblong</button><button data-id="T12741">Diamond</button></div>
+<hr><strong>Custom dimensions in mm</strong>
+<div class="dims"><label>Length<input type="number" step="any" min="0" id="length"></label><label>Width<input type="number" step="any" min="0" id="width"></label><label>Thickness<input type="number" step="any" min="0" id="thickness"></label></div>
+<p class="small">Enter the longer and shorter face dimensions, then the thickness across the faces. All three fields update the result immediately.</p><div class="notice">For mechanical trials, use inert test pieces. Similar dimensions can conceal different coatings, curvature, seams, and friction.</div>
+</section>
+<section class="panel" id="detail" aria-live="polite"></section></div>
+<section class="panel"><h2 id="pTitle">Pocket comparison</h2><p class="small">Every dimension is in millimeters. Select a drum to inspect its clearances. The guide gap is fixed for each design.</p>
+<div class="scroll pad"><table><thead><tr><th>Drum</th><th>Posture</th><th>Axial span</th><th>Width</th><th>Depth</th><th>Guide gap</th><th>Screen result</th></tr></thead><tbody id="pockets"></tbody></table></div>
+</section>
+<section class="panel rule"><h2>Browse the screened library</h2><p class="small">Search by part, form, outline, or sample group. A trial ID marks a selected input shape and gives no performance score.</p>
+<div class="filters"><select aria-label="Outline" id="shape"></select><select aria-label="Dosage form" id="form"></select><select aria-label="Assigned drum" id="part"></select><select aria-label="Sample group" id="stage"><option value="">All records</option><option value="1">Design sample · 32</option><option value="2">Evaluation sample · 64</option><option value="0">Outside both samples</option></select><button id="reset">Clear filters</button></div>
+<div class="scroll"><table><thead><tr><th>Trial ID</th><th>Outline</th><th>Form</th><th>Length</th><th>Width</th><th>Thickness</th><th>Assigned drum</th></tr></thead><tbody id="browse"></tbody></table></div>
+<div class="hrow space pad"><span id="found" class="small" role="status"></span><div class="hrow"><button id="prev">Previous</button><button id="next">Next</button></div></div>
+</section>
+<details class="panel rule"><summary>What the screen checks and where the data came from</summary>
+<p class="pad">The <a href="https://www.data.go.kr/data/15057639/openapi.do">Korean identification registry</a> is represented by a <a href="https://github.com/SWproject-syu/capstone-2023-medication-grain-identification-data/blob/ad5d87d2fdeccda23d25c66a86ba9d5c4be053b4/docs/OpenData_PotOpenTabletIdntfc20230319.xls">March 2023 archived export</a>. The file holds 25,041 original rows. Initial checks retained 24,689. Removing unsupported outlines, extreme aspect ratios, and repeated identifiers left 24,091 entries. The first accepted row per identifier is retained. Local measurements can differ.</p>
+<p class="pad">The shape proxy is a rectangular box. For upright pockets, thickness lies along the shaft and the long axis is radial. For flat pockets, length lies along the shaft and thickness is radial. Width always runs across the slot. The screen subtracts each corresponding box dimension from the pocket dimension to obtain total slack.</p>
+<p class="pad">Minimum slack is 0.40 mm along and across the shaft and 0.15 mm in depth. Maximum slack in the same order is the smaller of 3.00 mm or 60%, 2.75 mm or 55%, and 1.75 mm or 33% of the corresponding box dimension. The top outside corner must fall within 22.30 mm of the shaft. Thresholds are design assumptions.</p>
+<p class="pad">The screen also rejects a candidate when two identical boxes can fit in an axis-aligned orientation inside the straight pocket and 22.50 mm bore radius. This test considers six permutations and three stacking directions. Tilted or interlocking pairs may still fit. The check has no moving surfaces, gravity, vibration, or deformation.</p>
+<p class="pad">Among passing designs the smallest weighted squared distance from target slack wins. Axial, transverse, and depth targets are 1.10, 1.05, and 0.55 mm, with scales of 1.25, 1.15, and 0.80 mm. A core match always takes precedence. The selected drum and fixed guide pair are a starting point for experiments.</p>
+</details>
+<p class="foot small">Offline geometry screen · All calculations run locally · Experimental fixture only</p></main>
+<script>
+'use strict';
+const model=/*EMBED*/null;
+const KEYS=model.keys, CORE=model.core, DRUMS=model.drums;
+function recordSet(raw){
+ const seen=new Set();
+ return raw.map(([id,shape,form,l,w,t,initial,stage],index)=>{
+   let flag=initial;
+   if(flag==='ok'){
+     if(seen.has(id))flag='repeat_id';
+     else if(['other','semicircle'].includes(shape))flag='unknown_outline';
+     else if(t/w>1.3||l/w>4.5||w/t>5)flag='extreme_ratio';
+     else seen.add(id);
+   }
+   return {id,shape,form,d:[l,w,t],stage,row:index+2,flag};
+ });
+}
+const orders=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+function inspect(d,k){
+ const [span,width,depth,gap]=DRUMS[k], upright=/^[URS]/.test(k);
+ const [l,w,t]=d, y=upright?t:l, x=w, z=upright?l:t;
+ const dy=span-y, dx=width-x, dz=depth-z, radial=Math.hypot(22-depth+z,x/2);
+ const rank=((dy-1.1)/1.25)**2+((dx-1.05)/1.15)**2+((dz-.55)/.8)**2;
+ let reason='';
+ if(dy<.40)reason='Axial span too tight';
+ else if(dx<.40)reason='Width too tight';
+ else if(dz<.15)reason='Too shallow';
+ else if(radial>22.30)reason='Bore clearance';
+ else if(dy>Math.min(3,y*.60))reason='Excess axial space';
+ else if(dx>Math.min(2.75,x*.55))reason='Excess width';
+ else if(dz>Math.min(1.75,z*.33))reason='Excess depth';
+ else for(const [a,b,c] of orders)for(let j=0;j<3;j++){
+   const v=d[a]*(j===0?2:1),u=d[b]*(j===1?2:1),h=d[c]*(j===2?2:1);
+   if(v<=span&&u<=width&&Math.hypot(22-depth+h,u/2)<=22.5)reason='Room for a pair';
+ }
+ return {k,span,width,depth,gap,upright,x,y,z,dx,dy,dz,radial,rank,reason};
+}
+function match(d){
+ const details=KEYS.map(k=>inspect(d,k)); let core='',extra='',a=Infinity,b=Infinity,mask=0;
+ details.forEach(({k,reason,rank},i)=>{
+  if(reason)return; mask|=1<<i;
+  if(CORE.includes(k)){ if(rank<a){core=k;a=rank;} }
+  else if(rank<b){extra=k;b=rank;}
+ });
+ return {core,expanded:core||extra,mask,details};
+}
+const records=recordSet(model.raw), catalog=records.filter(r=>r.flag==='ok');
+for(const r of catalog){const {core,expanded,mask}=match(r.d);Object.assign(r,{core,expanded,mask});}
+/* VIEW */
+const el=id=>document.getElementById(id), fields=['length','width','thickness'];
+const num=n=>n.toLocaleString('en-US'), mm=n=>n.toFixed(2), title=s=>s.charAt(0).toUpperCase()+s.slice(1).replaceAll('_',' ');
+const pretty=x=>x==='capsule'?'Capsule, unspecified':title(x);
+const state={kit:'expanded',preview:'',page:0,selected:null};
+const ids=new Map(catalog.map(r=>[r.id,r]));
+const stages=['Outside trial samples','Design sample','Evaluation sample'];
+const keys=()=>state.kit==='core'?CORE:KEYS;
+const slacks=[['dy','Axial'],['dx','Across'],['dz','Depth']];
+function diagram(p){
+ const {span,width,depth,y,x,z}=p;
+ const scale=Math.min(212/Math.max(span,width,y,x),119/Math.max(depth,z));
+ function section(mid,label,capacity,piece){
+  const seat=capacity*scale, box=piece*scale, bottom=149, left=mid-seat/2, top=bottom-depth*scale;
+  return '<text x="'+mid+'" y="20" text-anchor="middle">'+label+'</text>'+
+   '<path d="M '+(left-9)+' '+top+' v '+(depth*scale+9)+' h '+(seat+18)+' V '+top+' h -9 V '+bottom+' H '+left+' V '+top+' Z" fill="#17485a"/>'+
+   '<rect x="'+(mid-box/2)+'" y="'+(bottom-z*scale)+'" width="'+box+'" height="'+(z*scale)+'" fill="#f0b655" fill-opacity=".75" stroke="#b7710a" stroke-width="1.2"/>'+
+   '<path d="M '+left+' '+top+' h '+seat+'" stroke="#00776a" stroke-dasharray="4 3"/>'+
+   '<text x="'+mid+'" y="181" text-anchor="middle">'+mm(capacity)+' mm pocket</text>';
+ }
+ return '<div id="sketch"><svg role="img" viewBox="0 0 520 193" aria-label="Two scale views of the pill bounding box seated in a straight pocket">'+section(130,'Along shaft',span,y)+section(390,'Across shaft',width,x)+'</svg></div>';
+}
+function redraw(){
+ const d=fields.map(k=>el(k).valueAsNumber), [l,w,t]=d;
+ if(!d.every(Number.isFinite)||l<3||l>32||w<2||w>22||t<1||t>15||w>l||t>l||t/w>1.3||l/w>4.5||w/t>5){
+  el('detail').innerHTML='<h2>Outside the dimension screen</h2><p>Enter a length from 3 to 32 mm, a width from 2 to 22 mm, and a thickness from 1 to 15 mm. Length must be the largest value.</p><p class="pad">Maximum ratios are 1.30 for thickness to width, 4.50 for length to width, and 5.00 for width to thickness.</p>';
+  el('pockets').innerHTML='';return;
+ }
+ const selection=match(d), winner=selection[state.kit], active=selection.details.filter(p=>keys().includes(p.k));
+ const key=state.preview||winner;
+ const p=active.find(p=>p.k===key)||active.reduce((a,b)=>a.rank<=b.rank?a:b);
+ const base=winner?'Assigned drum '+winner:'No match in this set';
+ const description=winner? (CORE.includes(winner)?'Core set':'Expanded set only') : (selection.expanded?'Try the 8-drum set':'Outside the screen');
+ const message=p.reason?'First failed check for '+p.k+' · '+p.reason:p.k===winner?'The amber box represents the outer dimensions. Slack is total pocket space minus the box, before print tolerances.':'Another passing option. The assignment favors a core match and then the lowest clearance score.';
+ el('detail').innerHTML='<div id="head"><h2>'+base+'</h2><span class="pill">'+description+'</span></div>'+
+  '<p class="small">Inspecting '+p.k+' · '+(p.upright?'Upright, thickness along shaft':'Flat, length along shaft')+' · '+mm(p.gap)+' mm guide gap</p>'+
+  diagram(p)+'<div class="hrow space">'+slacks.map(([k,label])=>'<span><small>'+label+' slack</small><br><strong>'+mm(p[k])+' mm</strong></span>').join('')+
+  '<span><small>Corner radius</small><br><strong>'+mm(p.radial)+' mm</strong></span></div>'+
+  '<div class="notice '+(p.reason?'warn':'')+'">'+message+'</div>';
+ el('pockets').innerHTML=active.map(r=>'<tr class="'+(r.k===winner?'best':'')+'"><td><button data-preview="'+r.k+'" aria-pressed="'+(p.k===r.k)+'" class="'+(p.k===r.k?'active':'')+'">'+r.k+'</button></td><td>'+(r.upright?'Upright':'Flat')+'</td>'+[r.span,r.width,r.depth,r.gap].map(v=>'<td>'+mm(v)+'</td>').join('')+'<td>'+(r.reason|| (r.k===winner?'Assigned':'Also passes'))+'</td></tr>').join('');
+}
+function lookup(value){
+ const id=value.trim().replace(/^kr[\s-]*/i,'');
+ const r=ids.get(id);state.preview='';state.selected=r||null;
+ el('lookStatus').classList.toggle('bad',!r);
+ if(!r){
+ const row=records.find(item=>item.id===id);
+ el('lookStatus').textContent=row?'Screen excluded this ID · '+row.flag.replaceAll('_',' '):'Enter an ID from the screened library.';
+ el('meta').textContent='The previous dimensions have been cleared.';fields.forEach(k=>el(k).value='');
+ }else{
+ el('id').value='kr'+r.id;
+ fields.forEach((key,i)=>el(key).value=r.d[i]);
+ el('lookStatus').textContent=pretty(r.shape)+' · '+pretty(r.form);
+ el('meta').textContent='Row '+num(r.row)+' · '+stages[r.stage];
+ }
+ redraw();
+}
+function fillOptions(id,placeholder,values){
+ el(id).innerHTML='<option value="">'+placeholder+'</option>'+values.map(([v,name])=>'<option value="'+v+'">'+name+'</option>').join('');
+}
+for(const field of ['shape','form'])fillOptions(field,field==='shape'?'Any outline':'Any form',[...new Set(catalog.map(r=>r[field]))].sort().map(v=>[v,pretty(v)]));
+function browse(){
+ const shape=el('shape').value,form=el('form').value,part=el('part').value,stage=el('stage').value;
+ const matches=catalog.filter(r=>(!shape||r.shape===shape)&&(!form||r.form===form)&&(!part||(part==='none'?!r[state.kit]:r[state.kit]===part))&&(!stage||String(r.stage)===stage));
+ const i=state.page*8, rows=matches.slice(i,i+8);
+ el('browse').innerHTML=rows.map(r=>'<tr><td><button data-id="'+r.id+'">kr'+r.id+'</button></td><td>'+pretty(r.shape)+'</td><td>'+pretty(r.form)+'</td>'+r.d.map(v=>'<td>'+v+'</td>').join('')+'<td>'+(r[state.kit]||'—')+'</td></tr>').join('');
+ el('found').textContent=matches.length?num(i+1)+'–'+num(i+rows.length)+' of '+num(matches.length)+' records':'No results for these filters.';
+ el('prev').disabled=i===0;el('next').disabled=i+8>=matches.length;
+}
+function switchSet(name){
+ state.kit=name; state.preview='';state.page=0;
+ for(const s of ['core','expanded']){
+  el(s).classList.toggle('active',s===name);el(s).setAttribute('aria-pressed',String(s===name));
+ }
+ const counts=keys().map(k=>[k,k+' · '+num(catalog.filter(r=>r[name]===k).length)]);
+ fillOptions('part','All assignments',[...counts,['none','No match']]);
+ el('pTitle').textContent='Pocket comparison · '+keys().length+' drums';
+ browse();redraw();
+}
+for(const s of ['core','expanded']){
+ const n=catalog.filter(r=>r[s]).length,pct=(n*100/catalog.length).toFixed(1)+'%';
+ el(s+'Pct').textContent=pct;el(s+'Bar').style.width=pct;
+ el(s+'Count').textContent=' · '+num(n)+' matches';
+ el(s).onclick=()=>switchSet(s);
+}
+for(const key of fields)el(key).oninput=()=>{
+ state.preview='';state.selected=null;el('id').value='';
+ el('lookStatus').classList.remove('bad');el('lookStatus').textContent='Custom dimensions';
+ el('meta').textContent='Only the outer box is screened.'; redraw();
+};
+el('lookup').onsubmit=e=>{e.preventDefault();lookup(el('id').value)};
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('button');if(!btn)return;
+ const {id,preview}=btn.dataset;
+ if(id){lookup(id);if(btn.closest('#browse'))el('lookup').scrollIntoView({block:'start'});}
+ if(preview){state.preview=preview;redraw();if(window.innerWidth<840)el('detail').scrollIntoView({block:'start'});}
+});
+for(const k of ['shape','form','part','stage'])el(k).onchange=()=>{state.page=0;browse()};
+el('prev').onclick=()=>{state.page--;browse()};el('next').onclick=()=>{state.page++;browse()};
+el('reset').onclick=()=>{for(const k of ['shape','form','part','stage'])el(k).value='';state.page=0;browse()};
+lookup('T13902');switchSet('expanded');
+</script></html>

@@ -1,0 +1,9 @@
+# Pocket explorer
+
+Open [the standalone inspector](pocket_explorer_261229_2341.html) directly in a web browser. It works offline. Choose between three core drums and eight drums, enter an identifier such as `kr200710633`, or type three dimensions in millimeters. Selecting a row in the comparison reveals its clearances. To browse the trial inputs use the sample filter near the bottom.
+
+The amber shape is the rectangular envelope used by the static screen. The preview shows two perpendicular sections at one scale. It omits the curved bore and mouth flare. The code separately checks that the upper corner is within 22.30 mm of the shaft axis. When there is no match, the preview shows the smallest clearance score for diagnosis. That candidate still fails the screen. The guide gap is shown as a fixed design dimension. The screen does not model the approach path, drum angle, or repeated release.
+
+The 25,041 embedded rows are reduced to the 24,091 retained by the study. The 32 design and 64 evaluation tags identify inputs, without claiming successful trials. The browser computes the second-stage exclusions, static tests, and assignments locally. There is no remote lookup, account, or stored user input.
+
+The [Node check](node_check_261229_2341.json) compares the JavaScript running outside a browser with the Python reference. It checks every filter status, 192,728 individual pocket decisions, and 48,182 assignments. The browser layout has not been visually tested. To regenerate the HTML in the original folder structure, run `python build_explorer_261229_2339.py` in the simulation environment with Node on the system path. The generator reads the layout template, the Python scripts in the adjacent source directory, and the extracted registry in the adjacent library directory. A rerun in a new minute creates a separate timestamped file.

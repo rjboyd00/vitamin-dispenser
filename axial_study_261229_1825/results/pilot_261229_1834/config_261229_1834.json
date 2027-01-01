@@ -1,0 +1,1092 @@
+{
+  "configs": [
+    {
+      "name": "fixed",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true
+    },
+    {
+      "name": "left0",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": -4,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "left1",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "left2",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 3.8,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "left_light",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "left_late",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.21,
+        "dur": 0.135,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "left_high",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -15.546666666666669,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 24.5
+      }
+    },
+    {
+      "name": "right0",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "right1",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "right2",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": -5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "right_light",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "right_late",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 0,
+        "start": 0.21,
+        "dur": 0.135,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "right_high",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 24.5
+      }
+    }
+  ],
+  "seeds": [
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720,
+    721,
+    722,
+    723,
+    724
+  ],
+  "cycles": 1,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "replay": false
+}

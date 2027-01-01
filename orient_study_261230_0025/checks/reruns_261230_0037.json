@@ -1,0 +1,77 @@
+{
+  "center_at_degrees": [
+    {
+      "angle": 0,
+      "x": [
+        0.0,
+        0.2,
+        -0.2
+      ]
+    },
+    {
+      "angle": 90,
+      "x": [
+        0.0,
+        0.2,
+        -0.2
+      ]
+    },
+    {
+      "angle": 180,
+      "x": [
+        0.0,
+        0.2,
+        -0.2
+      ]
+    },
+    {
+      "angle": 270,
+      "x": [
+        0.0,
+        0.2,
+        -0.2
+      ]
+    }
+  ],
+  "angles_checked": [
+    0,
+    10,
+    15,
+    45,
+    90
+  ],
+  "reruns": [
+    {
+      "batch": "screen",
+      "design": "direct.standard.fixed",
+      "pill": "BE1",
+      "seed": 6101,
+      "turns": 1,
+      "fields": 50
+    },
+    {
+      "batch": "matches",
+      "design": "track.standard.fixed",
+      "pill": "BG1",
+      "seed": 6201,
+      "turns": 2,
+      "fields": 50
+    },
+    {
+      "batch": "compare",
+      "design": "track.cradle.YZ",
+      "pill": "size00",
+      "seed": 6205,
+      "turns": 2,
+      "fields": 50
+    },
+    {
+      "batch": "confirm",
+      "design": "nominal_wide",
+      "pill": "BJ1",
+      "seed": 6403,
+      "turns": 2,
+      "fields": 50
+    }
+  ]
+}

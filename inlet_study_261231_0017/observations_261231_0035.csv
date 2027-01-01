@@ -1,0 +1,1 @@
+fill_id,order,fixture_id,inlet,blank_lot,blank_diameter_mm,blank_length_mm,blank_mass_g,fill_count,actual_rail_radius_mm,actual_frequency_hz,actual_shaker_g,actual_hood_opening_mm,actual_ramp_fall_mm,command,attempted,lead_id,nose_to_lip_signed_mm,yaw_deg,tilt_deg,fully_seated,exit_count,late_exit,stop,mark_or_damage,recovery,video,notes

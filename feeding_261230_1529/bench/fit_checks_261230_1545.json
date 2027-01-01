@@ -1,0 +1,66 @@
+[
+  {
+    "file": "v_fit_h22_261230_1545.stl",
+    "marks": 1,
+    "nominal_diameter_mm": 7.6,
+    "channels": [
+      {
+        "mouth_mm": 7.9,
+        "center_x_mm": 9.95,
+        "seated_blank_floor_clearance_mm": 2.174
+      },
+      {
+        "mouth_mm": 8.4,
+        "center_x_mm": 20.9,
+        "seated_blank_floor_clearance_mm": 2.174
+      },
+      {
+        "mouth_mm": 9.1,
+        "center_x_mm": 32.45,
+        "seated_blank_floor_clearance_mm": 2.174
+      }
+    ],
+    "bounds_mm": [
+      40.0,
+      36.0,
+      9.15
+    ],
+    "volume_mm3": 8623.26,
+    "triangles": 120,
+    "manifold": true,
+    "closed_solid_count": 1,
+    "max_corner_error_mm": 1.528856228108494e-06
+  },
+  {
+    "file": "v_fit_h24_261230_1545.stl",
+    "marks": 2,
+    "nominal_diameter_mm": 8.56,
+    "channels": [
+      {
+        "mouth_mm": 8.86,
+        "center_x_mm": 10.43,
+        "seated_blank_floor_clearance_mm": 2.3728
+      },
+      {
+        "mouth_mm": 9.36,
+        "center_x_mm": 22.34,
+        "seated_blank_floor_clearance_mm": 2.3728
+      },
+      {
+        "mouth_mm": 10.06,
+        "center_x_mm": 34.85,
+        "seated_blank_floor_clearance_mm": 2.3728
+      }
+    ],
+    "bounds_mm": [
+      42.88,
+      36.0,
+      9.63
+    ],
+    "volume_mm3": 9577.23,
+    "triangles": 132,
+    "manifold": true,
+    "closed_solid_count": 1,
+    "max_corner_error_mm": 1.0742285008163855e-06
+  }
+]

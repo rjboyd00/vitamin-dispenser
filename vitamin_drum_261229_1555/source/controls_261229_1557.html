@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Single-pocket dispenser · Mechanism study</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fcfcf9;--ink:#142f38;--dim:#526a6e;--rule:#d8e1dd;--teal:#007965;--foam:#e3f1ec;--shadow:0 1px 2px #1a3a4210}
+body{margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}button,input{font:inherit;color:inherit}button{border:0;background:transparent;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:3px solid #14837d;outline-offset:3px}
+button{transition:background .15s,color .15s,box-shadow .15s}button:hover{background:#e4ede9}
+button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1550px;margin:0 auto;padding:clamp(14px,2.2vw,34px) clamp(14px,3vw,48px)}
+header,.title,.toolbar,.tabs,.controls,.track,.values,.part,.stage-line,.key{display:flex;align-items:center}
+header,.toolbar,.values,.stage-line{justify-content:space-between}
+header{gap:16px;margin-bottom:clamp(14px,2vw,24px)}
+.title{gap:15px}h1{font-size:clamp(23px,2.3vw,34px);font-weight:645;letter-spacing:-.038em;line-height:1.15}
+.title p{font-size:14px;color:var(--dim);margin-top:4px}.mark{width:49px;height:49px;flex-shrink:0}
+.mono,.eyebrow{font-family:ui-monospace,"SF Mono",Consolas,monospace;font-variant-numeric:tabular-nums}
+.eyebrow{text-transform:uppercase;font-size:11px;letter-spacing:.12em;color:var(--dim);font-weight:600}
+.issue{line-height:1.9;text-align:right}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(265px,25vw,358px);gap:clamp(20px,3vw,48px)}
+.workspace{min-width:0}.toolbar{gap:8px;flex-wrap:wrap}
+.tabs{background:#edf1ee;padding:4px;border-radius:12px;gap:1px;flex-wrap:wrap}
+.tabs button,.reset{padding:9px clamp(10px,1.4vw,20px);font-size:14px;border-radius:8px;font-weight:550}
+.tabs button[aria-pressed=true]{background:var(--paper);box-shadow:0 1px 4px #162e381d;color:#006556}
+.reset{display:flex;align-items:center;gap:7px;color:var(--dim);padding:8px 9px}
+#scene{height:clamp(435px,calc(100dvh - 291px),920px);position:relative;isolation:isolate;overflow:hidden;margin:12px 0 15px;border:1px solid var(--rule);border-radius:18px;background:radial-gradient(ellipse at 51% 39%,#fcfcfa 0%,#eef3f1 70%,#e7eeeb 100%)}
+#scene canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#scene canvas:active{cursor:grabbing}
+#scene .tools{position:absolute;right:14px;bottom:15px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.tools button{display:grid;place-items:center;width:40px;height:40px;border-radius:10px}
+#hint{position:absolute;left:17px;bottom:14px;font-size:12px;color:#51666a;background:#edf2eef0;padding:4px 8px;border-radius:6px;pointer-events:none}
+.part{position:absolute;top:14px;left:15px;max-width:calc(100% - 30px);border-radius:8px;padding:8px 13px;gap:8px;font-size:14px;font-weight:550;box-shadow:var(--shadow);background:var(--paper);pointer-events:none}
+.part[hidden],#warning[hidden]{display:none}.part i,.key i{width:11px;height:11px;display:inline-block;border-radius:3px;flex-shrink:0}
+#warning{position:absolute;inset:20% 10%;display:grid;align-content:center;text-align:center;font-size:16px;color:var(--ink)}
+.controls{gap:12px}
+#play{background:var(--ink);color:white;border-radius:10px;display:inline-flex;height:46px;gap:9px;justify-content:center;align-items:center;font-size:14px;font-weight:600;width:112px;flex-shrink:0}
+#play:hover{background:#075449}#play svg{stroke:none;fill:currentColor}
+#play .pauseIcon,#play[data-playing=true] .playIcon{display:none}#play[data-playing=true] .pauseIcon{display:block}
+#back{width:34px;height:38px;display:grid;place-items:center;border-radius:8px}
+.track{flex:1;min-width:0;gap:16px}
+input[type=range]{appearance:none;-webkit-appearance:none;background:linear-gradient(to right,var(--teal) 0 var(--p,0%),#d8e2dd var(--p,0%) 100%);background-size:100% 6px;background-repeat:no-repeat;background-position:center;cursor:pointer;height:38px;min-width:50px;width:100%;margin:0}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:18px;height:18px;border-radius:50%;background:var(--teal);border:2px solid white;box-shadow:0 1px 3px #10383b55}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--teal);border:2px solid white;box-shadow:0 1px 3px #10383b55}
+#degrees{width:50px;text-align:right;font-size:19px;letter-spacing:-.04em;flex-shrink:0}
+aside{padding-top:9px;display:flex;flex-direction:column;gap:16px}
+h2{font-size:22px;line-height:1.24;letter-spacing:-.03em;font-weight:620}
+.stages{display:grid;gap:6px}
+.stage{width:100%;display:grid;gap:7px;text-align:left;padding:15px 16px;border-radius:13px;border:1px solid transparent}
+.stage[aria-pressed=true]{background:var(--foam);border-color:#b4d9ce}
+.stage-line strong{font-weight:620;letter-spacing:-.015em;font-size:17px}.stage-line .mono{font-size:13px;color:var(--dim)}
+.stage span.copy{font-size:14px;line-height:1.4;color:var(--dim)}
+.stage[aria-pressed=true] strong,.stage[aria-pressed=true] .mono{color:#006557}
+.readout{padding:17px 0 5px;border-top:1px solid var(--rule);display:grid;gap:11px}
+.values{gap:6px;padding:0 2px}.key{gap:9px;font-size:14px}.values output{font-size:14px}
+.note{font-size:13px;line-height:1.52;color:var(--dim)}
+.switch{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim);cursor:pointer}.switch input{accent-color:var(--teal);width:16px;height:16px;margin:0}
+@media(max-width:1060px){
+ .tabs button{font-size:13px;padding:8px 10px}.reset{font-size:13px}.stage{padding:12px 11px}
+ #hint{font-size:11px;bottom:10px;left:10px}aside{gap:13px}
+}
+@media(max-width:860px){
+ main{display:flex;flex-direction:column;gap:20px}.issue{display:none}.wrap{max-width:820px}aside{padding:0}
+ .stages{grid-template-columns:1fr 1fr}#scene{height:clamp(370px,60dvh,680px)}
+ .readout{display:flex;gap:30px;align-items:center;flex-wrap:wrap}.values{gap:14px}
+}
+@media(max-width:580px){
+ .wrap{padding:14px 11px 22px}.title{gap:10px}.title p{font-size:12px}.mark{width:36px;height:36px}h1{font-size:21px}
+ .tabs{padding:3px;display:grid;grid-template-columns:repeat(4,1fr);width:100%}
+ .tabs button{font-size:12px;padding:10px 1px;white-space:nowrap}
+ .reset{position:absolute;z-index:2;right:8px;top:65px;background:var(--paper);box-shadow:var(--shadow);padding:9px}
+ .workspace{position:relative}.reset span{display:none}#hint{max-width:calc(100% - 74px)}
+ #scene{height:clamp(320px,55dvh,555px);margin:8px 0 10px}.part{max-width:calc(100% - 66px);font-size:12px;top:10px;left:10px}#scene .tools{right:7px;bottom:10px}
+ #play{width:82px;gap:6px;height:42px}#back{width:28px}.track,.controls{gap:7px}#degrees{width:43px;font-size:16px}
+ .stage{padding:10px}.stage-line strong{font-size:15px}.stage span.copy,.stage-line .mono{font-size:12px}
+ .stage-line{gap:5px;flex-wrap:wrap}.readout{gap:10px 25px}.values{gap:8px}.values output,.key{font-size:13px}
+}
+@media(max-width:360px){.tabs button{font-size:11px}.title .mark{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="title">
+      <svg class="mark" viewBox="0 0 56 56" aria-hidden="true">
+        <rect x="1" y="1" width="54" height="54" rx="15" fill="#193e42"/>
+        <path d="M20 11a19 19 0 1 0 16 0v8a8 8 0 0 1-16 0Z" fill="#92d6bb"/>
+        <circle cx="28" cy="17" r="5.25" fill="#ffbe70"/>
+        <path d="M22 34l3-5h6l3 5-3 5h-6Z" fill="#193e42"/>
+      </svg>
+      <div><h1>Single-pocket dispenser</h1><p>Hand-driven prototype · 23.4 × 8.56 mm test capsule</p></div>
+    </div>
+    <div class="issue eyebrow">Mechanism study<br>One shaft · One pocket</div>
+  </header>
+  <main>
+    <section class="workspace" aria-label="Interactive 3D dispenser">
+      <div class="toolbar">
+        <div class="tabs" role="group" aria-label="Model view">
+          <button data-mode="cut" aria-pressed="true">Cutaway</button>
+          <button data-mode="whole" aria-pressed="false">Assembled</button>
+          <button data-mode="rear" aria-pressed="false">Rear drive</button>
+          <button data-mode="explode" aria-pressed="false">Exploded</button>
+        </div>
+        <button class="reset" id="fit" title="Restore camera" aria-label="Restore camera"><svg viewBox="0 0 24 24"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/><circle cx="12" cy="12" r="3"/></svg><span>Fit view</span></button>
+      </div>
+      <div id="scene">
+        <canvas id="viewport" aria-label="3D dispenser. Use arrow keys to orbit, plus and minus to zoom, or Home to restore the view." tabindex="0"></canvas>
+        <div id="warning" role="alert" hidden></div>
+        <div class="part" id="part" hidden><i></i><span></span></div>
+        <div id="hint">Drag to orbit · Scroll to zoom · Select a part</div>
+        <div class="tools">
+          <button id="in" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button id="out" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="play"><svg viewBox="0 0 24 24" class="playIcon"><path d="M5 4q0-2 2-1l14 8q2 1 0 2L7 21q-2 1-2-1Z"/></svg><svg viewBox="0 0 24 24" class="pauseIcon"><path d="M5 4h5v16H5Zm9 0h5v16h-5Z"/></svg><span>Play</span></button>
+        <button id="back" aria-label="Restart at zero degrees" title="Restart at zero degrees"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg></button>
+        <div class="track">
+          <input type="range" min="0" max="396" step="0.1" value="0" id="cycle" aria-label="One drum revolution with a pause at the outlet">
+          <output class="mono" for="cycle" id="degrees">0°</output>
+        </div>
+      </div>
+    </section>
+    <aside>
+      <h2>Follow one turn</h2>
+      <div class="stages" role="group" aria-label="Jump to a stage">
+        <button class="stage" data-t="0" aria-pressed="true"><span class="stage-line"><strong>Load</strong><span class="mono">0°</span></span><span class="copy">The pocket faces the bottle. One aligned capsule sits inside.</span></button>
+        <button class="stage" data-t="90" aria-pressed="false"><span class="stage-line"><strong>Isolate</strong><span class="mono">90°</span></span><span class="copy">The drum closes the inlet. The curved housing keeps the capsule in its pocket.</span></button>
+        <button class="stage" data-t="200" aria-pressed="false"><span class="stage-line"><strong>Release</strong><span class="mono">180°</span></span><span class="copy">The drum pauses over the outlet while the capsule drops into the tray.</span></button>
+        <button class="stage" data-t="336" aria-pressed="false"><span class="stage-line"><strong>Agitate</strong><span class="mono">300°</span></span><span class="copy">The off-center pin lifts the paddle near the inlet as the pocket returns.</span></button>
+      </div>
+      <div class="readout">
+        <div class="values"><span class="key"><i id="paddleSwatch"></i>Paddle lift</span><output class="mono" id="lift"></output></div>
+        <div class="values"><span class="key"><i id="pillSwatch"></i>Capsule</span><output id="where"></output></div>
+        <label class="switch"><input id="bottle" type="checkbox" checked>Show example bottle</label>
+      </div>
+      <p class="note">Lift is measured from the paddle’s lowest point. The capsule follows an illustrative path. Feeding, jams, and print fit need physical testing.</p>
+    </aside>
+  </main>
+</div>
+<!--
+@@LICENSE@@
+-->
+<script>@@THREE@@</script>
+<script id="design" type="application/json">@@PARTS@@</script>
+<script id="viewer">
+'use strict';
+// Motion is prescribed in millimeters. The middle 36 timeline units represent
+// a dwell at 180 degrees, with a separate accelerated capsule descent.
+function pose(time) {
+  const degrees = time <= 180 ? time : Math.max(180, time - 36);
+  const angle = degrees * Math.PI / 180;
+  const drop = Math.min(1, Math.max(0, (time-183)/27)) ** 2;
+  const lift = 3 * (Math.cos(angle+Math.PI/3) - 0.5);
+  const stage = time < 38 ? 0 : time < 180 ? 1 : time < 264 ? 2 : 3;
+  return {degrees,angle,drop,lift,stage};
+}
+const byId = id => document.getElementById(id);
+const readParts = () => JSON.parse(byId('design').textContent);
+const bytes = (encoded, Type) => new Type(Uint8Array.from(atob(encoded), c=>c.charCodeAt(0)).buffer);
+
+function geometry(data) {
+  const g = new THREE.BufferGeometry();
+  const p = bytes(data.position, Float32Array);
+  g.setAttribute('position',new THREE.BufferAttribute(p,3));
+  g.setAttribute('normal',new THREE.BufferAttribute(bytes(data.normal,Float32Array),3));
+  const uv = new Float32Array(p.length*2/3);
+  for(let i=0; i<p.length/3; i++){uv[2*i]=p[i*3]/4; uv[2*i+1]=p[i*3+2]/4}
+  g.setAttribute('uv',new THREE.BufferAttribute(uv,2));
+  g.setIndex(new THREE.BufferAttribute(bytes(data.index,Uint32Array),1));
+  g.addGroup(0,data.split,0);
+  if(g.index.count>data.split) g.addGroup(data.split,g.index.count-data.split,1);
+  g.computeBoundingBox();
+  return g;
+}
+function stripeTexture(){
+  const pixels = new Uint8Array(64*64*4);
+  for(let x=0; x<64; x++) for(let y=0;y<64;y++){
+    const v=(x+y)%64 < 5 ? 170 : 255;
+    pixels.set([v,v,v,255],(x+64*y)*4);
+  }
+  const map = new THREE.DataTexture(pixels,64,64);
+  map.wrapS=map.wrapT=THREE.RepeatWrapping;
+  map.magFilter=THREE.LinearFilter;
+  map.minFilter=THREE.LinearMipmapLinearFilter;
+  map.generateMipmaps=true; map.needsUpdate=true;
+  return map;
+}
+function makeMesh(data,part,hatches){
+  const geo=geometry(data);
+  const isPill=part.motion==='pill', isBottle=part.group==='bottle';
+  const material=new THREE.MeshStandardMaterial({
+    color:part.color, metalness:part.group==='hardware'?.32:.045, roughness:isPill?.36:.64,
+    polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1,
+  });
+  if(isPill){
+    material.onBeforeCompile = shader=>{
+      shader.vertexShader='varying float axial;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\naxial=position.y;');
+      shader.fragmentShader='varying float axial;\n'+shader.fragmentShader.replace('#include <color_fragment>',
+        '#include <color_fragment>\ndiffuseColor.rgb=mix(vec3(0.95,0.12,0.045),vec3(0.97,0.91,0.76),smoothstep(-0.07,0.07,axial));');
+    };
+  }
+  const cap=new THREE.MeshStandardMaterial({color:material.color.clone().lerp(new THREE.Color(0xffffff),.12),map:hatches,roughness:.76});
+  const object=new THREE.Mesh(geo,[material,cap]);
+  object.name=part.name; object.castShadow=!isBottle; object.receiveShadow=true;
+  if(!isPill){
+    const outline=new THREE.LineSegments(new THREE.EdgesGeometry(geo,32),new THREE.LineBasicMaterial({
+      color:0x14323d,opacity:isBottle?.14:.23,transparent:true,depthWrite:false
+    }));
+    object.add(outline);
+  }
+  return object;
+}
+
+function applyMotion(object, part, state, exploded){
+  object.position.set(0,0,0);
+  object.rotation.y=0;
+  if(part.motion==='rotate') object.rotation.y=state.angle;
+  if(part.motion==='lift') object.position.z=state.lift;
+  if(part.motion==='pill'){
+    object.rotation.y=Math.min(state.angle,Math.PI);
+    object.position.z=-30.4*state.drop;
+  }
+  if(exploded){
+    object.position.add(new THREE.Vector3(...part.explode));
+  }
+}
+
+class Dispenser {
+  constructor(parts) {
+    this.canvas=byId('viewport');
+    this.renderer=new THREE.WebGLRenderer({canvas:this.canvas,alpha:true,antialias:true,powerPreference:'low-power'});
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1,2));
+    this.renderer.outputColorSpace=THREE.SRGBColorSpace;
+    this.renderer.shadowMap.enabled=true;
+    this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    this.camera=new THREE.OrthographicCamera(-1,1,1,-1,.1,1800);
+    this.camera.up.set(0,0,1);
+    this.center=new THREE.Vector3();
+    this.scene=new THREE.Scene();
+    this.mode='cut';
+    this.time=0;
+    this.playing=false;
+    this.selected=null;
+    this.controls();
+    this.lighting();
+    const stripes=stripeTexture();
+    this.parts=parts.map(part=>{
+      const mesh=makeMesh(part.whole,part,stripes);
+      const cut=part.cut==='whole' ? mesh : part.cut ? makeMesh(part.cut,part,stripes) : null;
+      this.scene.add(mesh);
+      if(cut && cut!==mesh) this.scene.add(cut);
+      return {part,mesh,cut};
+    });
+    byId('paddleSwatch').style.background=parts.find(p=>p.motion==='lift').color;
+    byId('pillSwatch').style.background='#ed5941';
+    this.setView('cut');
+    this.resizer=new ResizeObserver(()=>this.resize());
+    this.resizer.observe(byId('scene'));
+  }
+  lighting(){
+    this.scene.add(new THREE.HemisphereLight(0xf6fdff,0xeeebde,1.52));
+    this.key=new THREE.DirectionalLight(0xfff8ec,2.1);
+    this.key.castShadow=true;
+    this.key.shadow.mapSize.set(2048,2048);
+    Object.assign(this.key.shadow.camera,{left:-136,right:136,bottom:-136,top:136,near:20,far:660});
+    this.key.shadow.camera.updateProjectionMatrix();
+    this.key.shadow.normalBias=.08;this.key.shadow.bias=-.00007;
+    this.scene.add(this.key);
+    const rim=new THREE.DirectionalLight(0xd9ebff,1.25);
+    rim.position.set(40,70,75);
+    this.scene.add(rim);
+    this.ground=new THREE.Mesh(new THREE.PlaneGeometry(1600,1600),new THREE.ShadowMaterial({opacity:.095,depthWrite:false,color:0x213b3c}));
+    this.ground.position.z=-61.08;this.ground.receiveShadow=true;
+    this.scene.add(this.ground);
+  }
+  setView(mode){
+    this.mode=mode;
+    this.select(null);
+    document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+    this.models=[];
+    const expanded=mode==='explode';
+    this.renderer.shadowMap.enabled=!expanded;
+    this.key.castShadow=!expanded;
+    for(const record of this.parts){
+      const {part,mesh,cut}=record;
+      mesh.visible=false;
+      if(cut) cut.visible=false;
+      const current=mode==='cut' ? cut : mesh;
+      if(!current || (part.group==='bottle' && !byId('bottle').checked))continue;
+      current.visible=true;
+      this.models.push({object:current,part});
+    }
+    this.go(this.time);
+    this.fit();
+  }
+  fit(){
+    const views={cut:[.335,.420],whole:[.67,.39],rear:[Math.PI+.36,.29],explode:[1.01,.485]};
+    [this.yaw,this.pitch]=views[this.mode];
+    this.magnification=1;
+    this.center.set(0,0,0);
+    this.orient();
+    const right=new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld,0);
+    const up=new THREE.Vector3().setFromMatrixColumn(this.camera.matrixWorld,1);
+    const bounds=new THREE.Box3(), temp=new THREE.Vector3();
+    for(const {object} of this.models){
+      object.updateMatrix();
+      const p=object.geometry.getAttribute('position');
+      for(let i=0;i<p.count;i++){
+        temp.fromBufferAttribute(p,i).applyMatrix4(object.matrix).applyMatrix4(this.camera.matrixWorldInverse);
+        bounds.expandByPoint(temp);
+      }
+    }
+    const middle=bounds.getCenter(temp);
+    this.center.addScaledVector(right,middle.x).addScaledVector(up,middle.y);
+    this.span=bounds.getSize(new THREE.Vector3());
+    this.resize();
+  }
+  orient(){
+    const c=Math.cos(this.pitch);
+    this.camera.position.set(Math.sin(this.yaw)*c,-Math.cos(this.yaw)*c,Math.sin(this.pitch)).multiplyScalar(720).add(this.center);
+    this.camera.lookAt(this.center);
+    this.camera.updateMatrixWorld();
+    this.ground.visible=this.mode!=='explode' && this.pitch>.025;
+    this.key.position.set(260*Math.sin(this.yaw-.78),-260*Math.cos(this.yaw-.78),290);
+  }
+  resize(){
+    const w=this.canvas.clientWidth, h=this.canvas.clientHeight;
+    if(!w || !h)return;
+    this.renderer.setSize(w,h,false);
+    const aspect=w/h, half=.565*Math.max(this.span.y,this.span.x/aspect);
+    Object.assign(this.camera,{left:-aspect*half,right:aspect*half,top:half,bottom:-half,zoom:this.magnification});
+    this.camera.updateProjectionMatrix();
+    this.requestDraw();
+  }
+  requestDraw(){
+    if(this.pending)return;
+    this.pending=true;
+    requestAnimationFrame(()=>{
+      this.pending=false;
+      this.orient();
+      this.renderer.render(this.scene,this.camera);
+    });
+  }
+  go(t){
+    this.time=Math.max(0,Math.min(396,t));
+    const state=pose(this.time);
+    for(const {object,part} of this.models) applyMotion(object,part,state,this.mode==='explode');
+    const text=Math.round(state.degrees)+'°';
+    byId('degrees').textContent=text;
+    byId('cycle').value=this.time;
+    byId('cycle').style.setProperty('--p',100*this.time/396+'%');
+    byId('lift').textContent=(state.lift+4.5).toFixed(1)+' mm';
+    const location=state.drop===1?'In tray':state.drop>0?'Falling':state.degrees===180?'At outlet':'In pocket';
+    byId('where').textContent=location;
+    byId('cycle').setAttribute('aria-valuetext',text+', '+location.toLowerCase());
+    document.querySelectorAll('.stage').forEach((b,i)=>b.setAttribute('aria-pressed',i===state.stage));
+    this.requestDraw();
+  }
+  play(active){
+    this.playing=active;
+    cancelAnimationFrame(this.frame);
+    if(active && this.time>=396) this.go(0);
+    byId('play').dataset.playing=String(active);
+    byId('play').querySelector('span').textContent=active?'Pause':this.time>=396?'Replay':'Play';
+    if(!active)return;
+    let last=performance.now();
+    const advance=now=>{
+      if(!this.playing)return;
+      this.go(this.time+Math.max(0,Math.min(90,now-last))*.044);
+      last=now;
+      if(this.time>=396){this.play(false);return}
+      this.frame=requestAnimationFrame(advance);
+    };
+    this.frame=requestAnimationFrame(advance);
+  }
+  jump(t){
+    this.go(t);
+    this.play(false);
+  }
+  select(object){
+    if(this.selected) this.selected.material.forEach(m=>m.emissive.setHex(0));
+    this.selected=object;
+    const label=byId('part');
+    label.hidden=!object;
+    if(!object){this.requestDraw();return}
+    const name=object.name.replaceAll('_',' ');
+    const names={barrel:'Single-pocket drum',crank:'Eccentric crank',yoke:'Agitator and yoke',socket:'Bottle socket',bottle:'Example bottle',plinth:'Base'};
+    label.querySelector('span').textContent=names[object.name]||name[0].toUpperCase()+name.slice(1);
+    label.querySelector('i').style.background='#'+object.material[0].color.getHexString();
+    object.material.forEach(m=>m.emissive.setHex(0x205348));
+    this.requestDraw();
+  }
+  pick(x,y){
+    const rect=this.canvas.getBoundingClientRect();
+    const pos=new THREE.Vector2((x-rect.left)/rect.width*2-1,1-(y-rect.top)/rect.height*2);
+    const ray=new THREE.Raycaster();
+    ray.setFromCamera(pos,this.camera);
+    const hit=ray.intersectObjects(this.models.map(m=>m.object),false)[0];
+    this.select(hit && hit.object!==this.selected ? hit.object : null);
+  }
+  zoom(factor,x=0,y=0){
+    const old=this.camera.zoom;
+    this.magnification=Math.min(5.5,Math.max(.4,old*factor));
+    const delta=1/old-1/this.magnification;
+    this.pan(x*this.camera.right*delta,y*this.camera.top*delta);
+    this.camera.zoom=this.magnification;
+    this.camera.updateProjectionMatrix();
+    this.requestDraw();
+  }
+  pan(dx,dy){
+    const dir=new THREE.Vector3();
+    this.center.addScaledVector(dir.setFromMatrixColumn(this.camera.matrixWorld,0),dx);
+    this.center.addScaledVector(dir.setFromMatrixColumn(this.camera.matrixWorld,1),dy);
+    this.requestDraw();
+  }
+  orbit(x,y){
+    this.yaw-=x*.008;
+    this.pitch=Math.min(1.52,Math.max(-1.52,this.pitch+y*.008));
+    this.requestDraw();
+  }
+  controls(){
+    document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>this.setView(b.dataset.mode));
+    document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>this.jump(Number(b.dataset.t)));
+    byId('fit').onclick=()=>this.fit();
+    byId('play').onclick=()=>this.play(!this.playing);
+    byId('back').onclick=()=>this.jump(0);
+    byId('cycle').oninput=ev=>this.jump(Number(ev.target.value));
+    byId('in').onclick=()=>this.zoom(1.22);
+    byId('out').onclick=()=>this.zoom(1/1.22);
+    byId('bottle').onchange=()=>this.setView(this.mode);
+    const canvas=this.canvas;
+    const pointers=new Map();
+    let dragged=false, start=null;
+    const distance=()=>{
+      const [a,b]=pointers.values();
+      return Math.max(1,Math.hypot(a.x-b.x,a.y-b.y));
+    };
+    canvas.addEventListener('pointerdown',ev=>{
+      canvas.setPointerCapture(ev.pointerId);
+      start={x:ev.clientX,y:ev.clientY};
+      pointers.set(ev.pointerId,start);
+      dragged=pointers.size>1;
+    });
+    canvas.addEventListener('pointermove',ev=>{
+      if(!pointers.has(ev.pointerId))return;
+      const p=pointers.get(ev.pointerId);
+      const old=pointers.size===2?distance():1;
+      const dx=ev.clientX-p.x,dy=ev.clientY-p.y;
+      pointers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+      if(pointers.size===2){this.zoom(distance()/old);return}
+      if(!dragged && Math.hypot(ev.clientX-start.x,ev.clientY-start.y)<3)return;
+      dragged=true;
+      if(ev.shiftKey || ev.buttons===2){
+        const k=2*this.camera.top/(this.camera.zoom*canvas.clientHeight);
+        this.pan(-dx*k,dy*k);
+      } else this.orbit(dx,dy);
+    });
+    canvas.addEventListener('pointerup',ev=>{
+      pointers.delete(ev.pointerId);
+      if(!dragged) this.pick(ev.clientX,ev.clientY);
+    });
+    canvas.addEventListener('pointercancel',ev=>{pointers.delete(ev.pointerId);dragged=true});
+    canvas.oncontextmenu=ev=>ev.preventDefault();
+    canvas.addEventListener('wheel',ev=>{
+      ev.preventDefault();
+      const rect=canvas.getBoundingClientRect();
+      const x=(ev.clientX-rect.left)/rect.width*2-1, y=1-(ev.clientY-rect.top)/rect.height*2;
+      this.zoom(Math.exp(-Math.max(-120,Math.min(120,ev.deltaY))*.002),x,y);
+    },{passive:false});
+    canvas.addEventListener('keydown',ev=>{
+      const actions={ArrowUp:()=>this.orbit(0,10),ArrowDown:()=>this.orbit(0,-10),ArrowLeft:()=>this.orbit(10,0),ArrowRight:()=>this.orbit(-10,0),'+':()=>this.zoom(1.22),'-':()=>this.zoom(1/1.22),Home:()=>this.fit(),' ':()=>this.play(!this.playing)};
+      if(actions[ev.key]){ev.preventDefault();actions[ev.key]()}
+    });
+    if(window.matchMedia('(pointer:coarse)').matches)byId('hint').textContent='Drag to orbit · Pinch to zoom · Tap a part';
+  }
+}
+try {
+  new Dispenser(readParts());
+} catch (error) {
+  const message=byId('warning');
+  message.hidden=false;
+  message.textContent='The 3D view could not start. Open this file in a browser with WebGL enabled. '+error.message;
+  console.error(error);
+}
+</script>
+</body>
+</html>

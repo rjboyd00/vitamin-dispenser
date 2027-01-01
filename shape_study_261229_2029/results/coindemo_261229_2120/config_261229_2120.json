@@ -1,0 +1,161 @@
+{
+  "configs": [
+    [
+      {
+        "name": "rails",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 6.12,
+        "seat": 14.35,
+        "flare_z": 19.3,
+        "flare": 1.05,
+        "shape": "round",
+        "length": 6.5,
+        "diameter": 11.2,
+        "mass": 0.75,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 47,
+        "pill": "disc",
+        "iterations": 50,
+        "span": 12.6,
+        "flat": true,
+        "guide": true,
+        "lane": 13.0,
+        "ccd": 150
+      },
+      {
+        "name": "coin_ledge",
+        "left": [
+          [
+            -9,
+            0
+          ],
+          [
+            -9,
+            22
+          ],
+          [
+            -19,
+            31
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            6.55,
+            0
+          ],
+          [
+            6.55,
+            31.5
+          ],
+          [
+            -3,
+            36
+          ],
+          [
+            -3,
+            38.5
+          ],
+          [
+            17,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 6.1,
+        "seat": 10.38,
+        "flare_z": 18.75,
+        "flare": 1.1,
+        "shape": "round",
+        "length": 6.5,
+        "diameter": 11.2,
+        "mass": 0.75,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 47,
+        "pill": "disc",
+        "iterations": 50,
+        "span": 7.65,
+        "flat": false,
+        "guide": true,
+        "lane": 8.1,
+        "ccd": 150
+      }
+    ]
+  ],
+  "seeds": [
+    1501,
+    1503
+  ],
+  "turns": 1,
+  "pack_step": 0.00025,
+  "capture": true,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8",
+  "ccd": 150
+}

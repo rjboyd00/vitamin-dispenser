@@ -1,0 +1,4 @@
+step_us,starts,native_pairs,fixed_clock_pairs,changed_by_clock,attempts,sampled_flags,dense_flags,flags_changed,max_normal_N,dense_max_normal_N
+250.0,12,7,7,0,24,1,1,0,1.3463,1.34629
+125.0,12,6,6,0,20,4,4,0,1.1469,1.14918
+62.5,12,10,10,0,24,0,0,0,0.4316,0.45681

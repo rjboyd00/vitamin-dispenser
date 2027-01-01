@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capsule feeder · Interactive model comparison</title>
+<style>
+:root{--ink:#122e41;--muted:#506979;--edge:#cedbe0;--green:#007067;--mint:#dcf4ee;--paper:#fff;--surface:#f1f5f6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1440px;margin:0 auto;padding:22px clamp(12px,3.2vw,52px) 28px}
+header,.row,.tools,.buttonset,.layers,.result,.control{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+header{justify-content:space-between;margin-bottom:15px;gap:14px}
+h1{font-size:clamp(24px,3vw,35px);letter-spacing:-.035em;line-height:1.15;margin:4px 0}
+p{margin:0}
+small,.kicker,.cap{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.kicker{color:var(--green)}
+small,.muted,.cap{color:var(--muted)}
+.muted{font-size:13px}
+.brand{border:1px solid #b0ceca;padding:7px 11px;border-radius:6px;color:#18695e;background:#e7f4f0;font-weight:650;font-size:12px}
+.tools{justify-content:space-between;margin:0 0 12px}
+.buttonset{gap:3px;background:#e4ecee;padding:3px;border-radius:8px}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{font-size:13px;font-weight:600;padding:8px 12px;border:1px solid var(--edge);border-radius:6px;background:var(--paper);white-space:nowrap}
+button:hover{background:var(--mint);color:#005a52}
+button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #4c9de4;outline-offset:3px}
+.buttonset button{border:none;background:transparent;color:var(--muted);padding:7px 11px}
+.buttonset button[aria-pressed=true]{box-shadow:0 1px 4px #1e3b471d;background:white;color:var(--green)}
+#play{background:var(--green);color:#fff;border-color:var(--green);min-width:115px}
+#play:hover{background:#06544d}
+main>section.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article,.controls{background:var(--paper);border:1px solid var(--edge);border-radius:12px;box-shadow:0 2px 5px #23435105;overflow:hidden}
+.choice{padding:13px 16px 11px;display:flex;gap:11px;align-items:center}
+.letter{display:grid;place-items:center;background:var(--ink);color:#fff;border-radius:7px;width:31px;height:31px;flex-shrink:0;font-weight:700}
+.pick{flex:1;min-width:0;border:0;background:white;font-size:clamp(15px,1.5vw,21px);font-weight:680;letter-spacing:-.025em;padding:2px 0 3px}
+.viewport{background-color:#f5f9fb;background-image:radial-gradient(#d4e2e6 .85px,transparent .85px);background-size:18px 18px;position:relative;isolation:isolate;border-block:1px solid var(--edge);overflow:hidden}
+canvas{display:block;width:100%;height:clamp(345px,53vh,650px);cursor:grab;touch-action:none}
+canvas.grabbing{cursor:grabbing}
+.path{pointer-events:none;position:absolute;left:13px;bottom:13px;display:grid;place-items:center;width:82px;padding:5px 0;background:#ffffffea;border:1px solid var(--edge);border-radius:8px}
+.path svg{width:75px;height:65px}
+.path small{font-size:9px}
+.count{position:absolute;top:10px;right:12px;background:#fffdf6eb;color:#785311;font-weight:650;border:1px solid #e3d7b2;border-radius:5px;padding:3px 7px;font-size:11px;pointer-events:none}
+[hidden]{display:none!important}
+.scale{position:absolute;bottom:11px;right:12px;color:#3a5965;font-size:11px;font-weight:650;text-align:center;pointer-events:none;background:#f5f9fbdc;padding:3px 5px;border-radius:4px}
+.scale i{display:block;border:solid #4f7281;border-width:0 1.5px 1.5px;height:6px}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 17px 10px}
+.specs small{font-size:10px;letter-spacing:.06em;margin-bottom:2px}
+.specs b{font-size:15px;white-space:nowrap;font-weight:650}
+.details{padding:0 17px 14px}
+.note{display:block;color:#405a6a;font-size:13px;margin-bottom:10px;min-height:2.9em}
+.result{background:#edf5f6;border-radius:7px;padding:8px 10px;justify-content:space-between;gap:5px;color:#395765;font-size:12px}
+.result strong{color:var(--green);font-size:14px}
+.result .r{font-weight:600;color:#73512a}
+.controls{margin-top:13px;padding:14px 16px}
+.control{gap:14px;align-items:center}
+label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}
+input{accent-color:var(--green);cursor:pointer}
+label input[type="checkbox"]{width:16px;height:16px;margin:0}
+input[type="range"]{min-width:72px;max-width:144px;vertical-align:middle}
+output{display:inline-block;min-width:57px}
+#shell{padding:5px 6px;border-radius:5px;border:1px solid var(--edge);font-size:13px;background:white}
+.layers{margin-top:12px;padding-top:11px;border-top:1px solid #dbe5e9;gap:11px 18px}
+.legend{margin-top:12px;display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;color:#425f6e;font-size:12px}
+.mark{display:inline-block;height:11px;width:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+footer{font-size:12px;line-height:1.5;color:var(--muted);margin-top:13px}
+footer p{margin-top:4px}
+@media(min-width:1400px){.note{min-height:auto}}
+@media(max-width:900px){.path{width:60px;left:8px;bottom:8px}.path svg{width:55px;height:48px}.path small{font-size:8px}.specs{padding-inline:11px;gap:4px}.specs b{font-size:13px}.details{padding-inline:11px}.specs small{font-size:9px}.letter{width:25px;height:25px}.choice{padding:10px 11px;gap:6px}.count{font-size:10px}.note{min-height:4.35em}.result{display:block}.result .r{display:block}.pair{gap:8px!important}}
+@media(max-width:680px){main>section.pair{grid-template-columns:1fr}main{padding-top:15px}.note{min-height:0}.brand{display:none}.specs b{font-size:14px}.buttonset button{padding:6px 7px}canvas{height:clamp(310px,46vh,440px)}.control{gap:8px}.pick{font-size:17px}.result{display:flex}.control input[type=range]{width:88px}.layers{gap:11px}}
+</style>
+<main>
+<header>
+ <div><div class="kicker">Open dispenser &nbsp; / &nbsp; Large capsule insert</div><h1>Staircase &amp; drum</h1>
+ <p class="muted">Choose two models. Drag to rotate both, scroll to zoom, and Shift-drag to pan.</p></div>
+ <div class="brand">Kinematic view &nbsp;·&nbsp; No separate shaker</div>
+</header>
+<div class="tools">
+ <div class="buttonset" id="views" role="group" aria-label="Camera view">
+ <button data-name="all" aria-pressed="true">Assembly</button><button data-name="throat">Neck</button><button data-name="step">Stairs</button><button data-name="groove">V profile</button><button data-name="side">Side</button><button data-name="plan">Top</button><button data-name="outlet">Drum</button>
+ </div>
+ <div class="row"><button id="reset" title="Restore the assembly camera and open drum">Reset view</button><button id="play">Play rails</button></div>
+</div>
+<div class="row comparisons" style="margin-bottom:12px;gap:7px">
+ <small>Compare</small>
+ <button data-pair="0,1">Previous designs</button>
+ <button data-pair="2,3">Fixed vs moving V</button>
+ <button data-pair="4,6">Neck taper</button>
+ <button data-pair="6,5">Wing spacing</button>
+ <button data-pair="7,4">Cam vs sensor</button>
+ <button data-pair="9,10">V vs side shelf</button>
+</div>
+<section class="pair" id="panes" aria-label="Synchronized 3D views"></section>
+<section class="controls" aria-label="Display controls">
+ <div class="control">
+  <label>Rail time <input id="time" type="range" min="0" max="2500" step="0.5" value="0"><output id="elapsed">0 ms</output></label>
+  <label>Drum <input id="drum" type="range" min="0" max="360" value="0"><output id="rotation">0°</output></label>
+  <label>Zoom <input id="zoom" type="range" min=".52" max="4.2" step=".01" value="1"></label>
+  <span class="muted">Motion at 1/36 speed · Drum set by hand</span>
+ </div>
+ <div class="layers">
+  <label>Housing <select id="shell"><option value="1">Cutaway</option><option value="2">Transparent</option><option value="0">Hidden</option></select></label>
+  <label><input type="checkbox" id="bottle" checked>Bottle</label>
+  <label><input type="checkbox" id="supports" checked>Supports</label>
+  <label><input type="checkbox" id="stage" checked>Reservoir parts</label>
+  <label><input type="checkbox" id="blanks" checked>Starting fill, fixed</label>
+ </div>
+ <div class="legend">
+  <span><i class="mark" style="background:#089e9a"></i>Left rail</span><span><i class="mark" style="background:#276bc2"></i>Right rail</span>
+  <span><i class="mark" style="background:#ad5aab"></i>Fixed shelf</span><span><i class="mark" style="background:#e3683a"></i>Driven shelf</span>
+  <span><i class="mark" style="background:#435b73"></i>Drum</span><span><i class="mark" style="background:#ffb649"></i>Pocket edges and blanks</span>
+ </div>
+</section>
+<footer>
+ <p><b>What moves</b> &nbsp;The dots trace the prescribed rail orbits in the feed and vertical directions. Rail time is shared. The physical linkage and capsule dynamics are omitted. Capsule poses show the start only and stay fixed. Turning off a part changes visibility only.</p>
+ <p><b>How to read the results</b> &nbsp;A clean fill completed five commands with one exit per command, no pending exit, and no sustained pressure warning. The two earlier designs had different starting loads. No scores are shown for the new reservoir variants. Counts come from separate simulations and cannot establish hardware reliability.</p>
+ <p><b>Reservoir timing</b> &nbsp;Each sensor demo shows two rail cycles of engagement and three cycles of rest. A real controller would trigger from a count rather than a timer. The drum cam responds to the manual angle control only. For comparisons, all variants share one illustrative starting pile, with its seven lowest capsules used for the light load.</p>
+ <p id="prints"></p>
+</footer>
+</main>
+<template id="card">
+ <article>
+  <div class="choice"><span class="letter"></span><select class="pick"></select></div>
+  <div class="viewport">
+    <canvas tabindex="0"></canvas>
+    <span class="count"></span>
+    <div class="path"><small>Rail orbit</small>
+     <svg viewBox="-38 -34 76 68" aria-hidden="true">
+      <path d="M-32 0h64m-4 -3l4 3-4 3M0 30v-60m-3 4 3-4 3 4" stroke="#b1c2c9" stroke-width="1" fill="none"/>
+      <path class="orbit" stroke="#00776d" stroke-width="2" fill="none"/>
+      <circle class="current" cx="0" cy="0" r="4" fill="#143b54" stroke="#fff" stroke-width="1.4"/>
+     </svg>
+    </div>
+    <div class="scale"><span>10 mm</span><i></i></div>
+  </div>
+  <div class="specs">
+    <div><small>Neck gap</small><b class="opening"></b></div>
+    <div><small>Drive</small><b class="rate"></b></div>
+    <div><small>Rise</small><b class="climb"></b></div>
+    <div><small>Step</small><b class="relief"></b></div>
+  </div>
+  <div class="details"><p class="note"></p><div class="result"><span class="l"></span><span class="r"></span></div></div>
+ </article>
+</template>
+<script id="viewer">
+const data=/*DATA*/;
+/*CORE*/
+/*UI*/
+const $=id=>document.getElementById(id);
+let playing=false,last=0,queued=false;
+const panels=[];
+pose.blanks=true;
+function update(){
+  if(!queued){queued=true;requestAnimationFrame(frame)}
+}
+function frame(now){
+  queued=false;
+  if(playing){
+    const dt=last?Math.min((now-last)/1000,.15):0;
+    if(dt&&dt<.033)return update();
+    pose.seconds=(pose.seconds+dt/36)%2.5;
+    last=now;
+  }
+  $('elapsed').textContent=Math.round(1000*pose.seconds)+' ms';
+  $('time').value=1000*pose.seconds;
+  $('rotation').textContent=pose.drum+'°';$('drum').value=pose.drum;
+  $('zoom').value=pose.zoom;
+  for(const panel of panels)panel.paint();
+  if(playing)update();
+}
+function setPlay(value){
+  playing=value;last=0;
+  $('play').textContent=playing?'Pause rails':'Play rails';
+  $('play').setAttribute('aria-pressed',playing);
+  update();
+}
+function selectView(name){
+  view(name);
+  for(const b of $('views').children)b.setAttribute('aria-pressed',b.dataset.name===name);
+  update();
+}
+function zoomBy(factor){
+  pose.zoom=clamp(pose.zoom*factor,.52,4.2);update();
+}
+function link(canvas){
+  let start=null;
+  canvas.onpointerdown=e=>{
+    start={x:e.clientX,y:e.clientY,angle:pose.angle,tilt:pose.tilt,dx:pose.dx,dy:pose.dy,pan:e.shiftKey||e.button===2};
+    canvas.setPointerCapture(e.pointerId);canvas.classList.add('grabbing');
+  };
+  canvas.onpointermove=e=>{
+    if(!start)return;
+    const x=e.clientX-start.x,y=e.clientY-start.y;
+    if(start.pan){
+      pose.dx=start.dx+x/canvas.clientWidth;pose.dy=start.dy+y/canvas.clientHeight;
+    }else{
+      pose.angle=start.angle-x*.48;
+      pose.tilt=clamp(start.tilt+y*.42,-87,90);
+    }
+    update();
+  };
+  canvas.onlostpointercapture=()=>{start=null;canvas.classList.remove('grabbing');update()};
+  canvas.onwheel=e=>{e.preventDefault();zoomBy(Math.exp(-e.deltaY*.00145))};
+  canvas.oncontextmenu=e=>e.preventDefault();
+  canvas.ondblclick=()=>selectView(pose.view);
+  canvas.onkeydown=e=>{
+    switch(e.key){
+      case 'ArrowLeft':pose.angle-=7;break;case 'ArrowRight':pose.angle+=7;break;
+      case 'ArrowUp':pose.tilt=clamp(pose.tilt+7,-87,90);break;
+      case 'ArrowDown':pose.tilt=clamp(pose.tilt-7,-87,90);break;
+      case '+':case '=':zoomBy(1.1);break;case '-':zoomBy(1/1.1);break;
+      case ' ':setPlay(!playing);break;case 'Home':selectView('all');break;
+      default:return;
+    }
+    e.preventDefault();update();
+  };
+}
+class Panel{
+  constructor(letter,index){
+    this.el=$('card').content.firstElementChild.cloneNode(true);
+    this.find=s=>this.el.querySelector(s);
+    this.find('.letter').textContent=letter;
+    const pick=this.find('.pick');pick.setAttribute('aria-label','Model '+letter);
+    data.models.forEach((m,i)=>pick.add(new Option(m.title,i)));
+    pick.value=index;pick.onchange=()=>this.choose(+pick.value);
+    this.canvas=this.find('canvas');
+    this.ctx=this.canvas.getContext('2d',{alpha:true});
+    link(this.canvas);
+    $('panes').appendChild(this.el);
+    this.choose(index);
+  }
+  choose(i){
+    const m=this.m=data.models[i];
+    this.drawing=new Drawing(m,data.blanks);
+    this.canvas.setAttribute('aria-label',m.title+'. Drag to rotate the model or use the arrow keys.');
+    this.find('.rate').textContent=m.hz+' Hz';
+    this.find('.opening').textContent=m.open===null?'—':m.open+' mm';
+    this.find('.climb').textContent=m.rise+' mm';
+    this.find('.relief').textContent=m.step+' mm';
+    this.find('.note').textContent=m.note;
+    this.find('.count').textContent=m.count+' at start';
+    const left=this.find('.l');
+    left.textContent='';
+    const metric=document.createElement('strong');
+    metric.textContent=m.result||(m.stage?'Reservoir concept':'Control geometry');
+    left.append(metric);
+    if(m.result)left.append(' clean fills');
+    this.find('.r').textContent=m.risk;
+    this.find('.orbit').setAttribute('d',Array.from({length:101},(_,k)=>{
+      const [y,z]=offsets(m,k/100/m.hz);
+      return (k?'L':'M')+(9*y).toFixed(2)+' '+(-9*z).toFixed(2);
+    }).join(''));
+    update();
+  }
+  paint(){
+    const {canvas,drawing,ctx}=this;
+    const ratio=playing?1:Math.min(2,Math.max(1.5,devicePixelRatio||1));
+    const w=Math.round(canvas.clientWidth*ratio),h=Math.round(canvas.clientHeight*ratio);
+    if(!w||!h)return;
+    if(!this.image||w!==canvas.width||h!==canvas.height){
+      canvas.width=w;canvas.height=h;this.image=ctx.createImageData(w,h);
+    }
+    drawing.render(w,h,this.image.data);ctx.putImageData(this.image,0,0);
+    const [y,z]=offsets(this.m,pose.seconds),dot=this.find('.current');
+    dot.setAttribute('cx',9*y);dot.setAttribute('cy',-9*z);
+    if(this.m.trigger){
+      const value=coupling(this.m,pose.seconds),pct=Math.round(value*100);
+      this.find('.r').textContent=(this.m.trigger<0?'Demo pulse':'Drum cam')+' · '+pct+'% coupled';
+    }
+    this.find('.count').hidden=!pose.blanks||!pose.bottle||pose.view==='plan'||pose.view==='side'||pose.view==='groove'||pose.view==='step'||pose.view==='outlet';
+    this.find('.scale i').style.width=drawing.scale*10/ratio+'px';
+  }
+}
+panels.push(new Panel('A',0),new Panel('B',1));
+for(const b of document.querySelectorAll('[data-pair]')){
+  const ids=b.dataset.pair.split(',').map(Number);
+  if(!ids.every(i=>i<data.models.length)){b.hidden=true;continue}
+  b.onclick=()=>{
+    ids.forEach((id,i)=>{panels[i].find('.pick').value=id;panels[i].choose(id)});
+    pose.drum=ids.includes(7)?240:0;
+    pose.seconds=0;
+    pose.stage=true;
+    $('stage').checked=true;
+    selectView(ids.includes(0)?'all':ids.includes(6)&&!ids.includes(5)?'throat':'groove');
+    setPlay(ids.some(i=>data.models[i].stage));
+  };
+}
+for(const b of $('views').children)b.onclick=()=>selectView(b.dataset.name);
+$('play').onclick=()=>setPlay(!playing);
+$('reset').onclick=()=>{setPlay(false);pose.seconds=pose.drum=0;selectView('all')};
+$('time').oninput=e=>{setPlay(false);pose.seconds=Number(e.target.value)/1000;update()};
+$('drum').oninput=e=>{pose.drum=Number(e.target.value);update()};
+$('zoom').oninput=e=>{pose.zoom=Number(e.target.value);update()};
+for(const key of ['bottle','stage','supports','blanks','shell']){
+ $(key).onchange=e=>{pose[key]=key==='shell'?Number(e.target.value):e.target.checked;update()};
+}
+$('prints').textContent='H24 geometry. Each rail has 5 teeth at 9.085 mm pitch. The V mouth is 10.06 mm wide with a 2.8 mm center gap. The displayed starting poses use '+data.blanks.name+' ('+data.blanks.length+' × '+data.blanks.diameter+' mm), seed '+data.blanks.seed+'. The bottle walls are cropped at the simulated lid. Top and V views hide obstructing parts.';
+window.addEventListener('resize',update);
+document.addEventListener('visibilitychange',()=>{last=0});
+function showComparison(){
+  const all=['previous','stroke','taper','spacing','timing','side'];
+  const idx=all.indexOf(window.location.hash.slice(1));
+  if(idx>=0)document.querySelectorAll('[data-pair]')[idx].click();
+}
+window.addEventListener('hashchange',showComparison);
+showComparison();
+update();
+</script>
+</html>

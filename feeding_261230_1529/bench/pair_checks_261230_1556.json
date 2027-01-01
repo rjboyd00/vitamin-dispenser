@@ -1,0 +1,42 @@
+[
+  {
+    "design": "vslow15",
+    "name": "step_pair_h22_261230_1556",
+    "drum": "H22",
+    "mouth_mm": 9.1,
+    "slot_mm": 2.8,
+    "extents_mm": [
+      18.899999618530273,
+      46.32500076293945,
+      24.079999923706055
+    ],
+    "shell_volumes_mm3": [
+      7015.932692285715,
+      7015.932692285714
+    ],
+    "valid_solids": 2,
+    "teeth_per_side": 5,
+    "rise_per_pitch_mm": 2.2,
+    "step_height_mm": 2.7
+  },
+  {
+    "design": "vslow15",
+    "name": "step_pair_h24_261230_1556",
+    "drum": "H24",
+    "mouth_mm": 10.06,
+    "slot_mm": 2.8,
+    "extents_mm": [
+      18.899999618530273,
+      45.42499923706055,
+      24.559999465942383
+    ],
+    "shell_volumes_mm3": [
+      6981.2339081214695,
+      6981.2339081214695
+    ],
+    "valid_solids": 2,
+    "teeth_per_side": 5,
+    "rise_per_pitch_mm": 2.2,
+    "step_height_mm": 2.7
+  }
+]

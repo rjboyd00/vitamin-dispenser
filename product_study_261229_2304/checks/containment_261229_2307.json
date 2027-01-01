@@ -1,0 +1,32 @@
+[
+  {
+    "pill": "far10",
+    "axial_shift_mm": 5.55,
+    "pair_gap_mm": 0.2,
+    "minimum_surface_clearance_mm": 0.03126
+  },
+  {
+    "pill": "far5",
+    "axial_shift_mm": 3.65,
+    "pair_gap_mm": 0.2,
+    "minimum_surface_clearance_mm": 0.47195
+  },
+  {
+    "pill": "zetia",
+    "axial_shift_mm": 4.1499999999999995,
+    "pair_gap_mm": 0.2,
+    "minimum_surface_clearance_mm": 1.79221
+  },
+  {
+    "pill": "zoloft",
+    "axial_shift_mm": 5.1,
+    "pair_gap_mm": 0.2,
+    "minimum_surface_clearance_mm": 1.07509
+  },
+  {
+    "pill": "d3",
+    "axial_shift_mm": 5.6,
+    "pair_gap_mm": 0.2,
+    "minimum_surface_clearance_mm": 0.94678
+  }
+]

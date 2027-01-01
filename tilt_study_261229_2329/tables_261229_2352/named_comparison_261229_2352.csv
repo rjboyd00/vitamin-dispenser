@@ -1,0 +1,8 @@
+menu,n_drums,drums,far10,far5,zetia,zoloft,adderall,d3,multi,oil,commands,clean,stalls,timeouts,empty,multiple,flags,both,five,all_commands,all_clean,all_stalls,all_timeouts,all_empty,all_multiple,all_flags
+five,5,B R N N B N VIT GEL,0,8,0,2,3,4,0,0,64,30,27,0,4,0,26,17,0,101,51,36,0,9,1,33
+five15,5,B R N N B N VIT GEL,0,7,0,2,3,5,0,0,64,27,29,0,5,1,26,17,0,99,47,37,0,10,1,33
+six_a,6,Aflat R71 U008 Upair Aflat Upair VIT GEL,0,8,4,0,1,4,0,0,64,29,28,2,5,0,21,17,0,98,47,37,2,12,0,27
+six_b,6,U058 Acommon U008 Upair Acommon Upair VIT GEL,0,0,4,0,0,4,0,0,64,21,33,0,9,0,29,8,0,95,30,48,0,16,0,41
+six_a_merged15,6,Aflat R71 U008 Upair Aflat Upair VIT GEL,0,8,4,1,0,0,0,0,64,25,30,0,9,0,25,13,0,98,41,39,0,18,0,31
+six_b_merged15,6,U058 Acommon U008 Upair Acommon Upair VIT GEL,0,0,4,1,1,0,0,0,64,18,38,0,8,0,32,6,0,90,26,48,0,16,0,39
+eight,8,U058 R71 U008 U036 R90 A083 VIT GEL,0,8,4,0,8,6,0,0,64,37,21,0,5,0,18,26,0,107,64,30,0,12,0,24

@@ -1,0 +1,120 @@
+{
+  "weight_check": {
+    "static_reaction_N": 0.00784800000771985,
+    "expected_N": 0.007847999999999999
+  },
+  "trials": [
+    {
+      "name": "plain",
+      "in_pocket": false,
+      "stroke_mm": 0.0,
+      "return_error": 0.0,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "plain",
+      "in_pocket": true,
+      "stroke_mm": 0.0,
+      "return_error": 0.0,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "plain_slide",
+      "in_pocket": false,
+      "stroke_mm": 0.0,
+      "return_error": 0.0,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "plain_slide",
+      "in_pocket": true,
+      "stroke_mm": 0.0,
+      "return_error": 0.0,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "nudge",
+      "in_pocket": false,
+      "stroke_mm": 2.8495588595143686,
+      "return_error": 1.3127815181602712e-09,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "nudge",
+      "in_pocket": true,
+      "stroke_mm": 2.8495588595143686,
+      "return_error": 1.3127815181602712e-09,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "nudge_slide",
+      "in_pocket": false,
+      "stroke_mm": 2.8495588595143686,
+      "return_error": 1.3127815181602712e-09,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "nudge_slide",
+      "in_pocket": true,
+      "stroke_mm": 2.8495588595143686,
+      "return_error": 1.3127815181602712e-09,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "sweep",
+      "in_pocket": false,
+      "stroke_mm": 12.604715329454207,
+      "return_error": 5.806947019511313e-09,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "sweep",
+      "in_pocket": true,
+      "stroke_mm": 12.604715329454207,
+      "return_error": 5.806947019511313e-09,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "sweep_slide",
+      "in_pocket": false,
+      "stroke_mm": 12.604715329454207,
+      "return_error": 5.806947019511313e-09,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "sweep_slide",
+      "in_pocket": true,
+      "stroke_mm": 12.604715329454207,
+      "return_error": 5.806947019511313e-09,
+      "contact_ms": 0,
+      "outlet_verified": true
+    },
+    {
+      "name": "right2",
+      "in_pocket": false,
+      "stroke_mm": 11.348243177364242,
+      "return_error": 5.228094817936543e-09,
+      "contact_ms": 0,
+      "outlet_verified": false
+    },
+    {
+      "name": "right2",
+      "in_pocket": true,
+      "stroke_mm": 11.348243177364242,
+      "return_error": 5.228094817936543e-09,
+      "contact_ms": 0,
+      "outlet_verified": true
+    }
+  ]
+}

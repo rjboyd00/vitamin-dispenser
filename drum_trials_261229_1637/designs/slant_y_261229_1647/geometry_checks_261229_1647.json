@@ -1,0 +1,102 @@
+{
+  "design": "slant_y",
+  "solid_count": 30,
+  "print_parts": {
+    "right_frame": {
+      "bed_mm": [
+        39.0,
+        108.0,
+        25.4
+      ],
+      "triangles": 3468
+    },
+    "left_frame": {
+      "bed_mm": [
+        26.0,
+        108.0,
+        25.4
+      ],
+      "triangles": 3452
+    },
+    "front_plate": {
+      "bed_mm": [
+        66.0,
+        83.0,
+        4.0
+      ],
+      "triangles": 3856
+    },
+    "rear_plate": {
+      "bed_mm": [
+        66.0,
+        83.0,
+        4.0
+      ],
+      "triangles": 3780
+    },
+    "thumbwheel": {
+      "bed_mm": [
+        35.591,
+        35.591,
+        47.5
+      ],
+      "triangles": 2416
+    },
+    "barrel": {
+      "bed_mm": [
+        43.993,
+        43.175,
+        24.6
+      ],
+      "triangles": 1188
+    },
+    "crank": {
+      "bed_mm": [
+        22.999,
+        23.0,
+        13.05
+      ],
+      "triangles": 2464
+    },
+    "socket": {
+      "bed_mm": [
+        64.0,
+        39.197,
+        19.0
+      ],
+      "triangles": 3064
+    },
+    "catch_tray": {
+      "bed_mm": [
+        42.0,
+        57.0,
+        17.0
+      ],
+      "triangles": 1344
+    },
+    "plinth": {
+      "bed_mm": [
+        86.0,
+        88.0,
+        5.0
+      ],
+      "triangles": 4828
+    }
+  },
+  "startup_angle_deg": -65.0,
+  "assembly_angle_deg": 0,
+  "min_gaps_mm": {
+    "barrel to left_frame": 0.5,
+    "barrel to right_frame": 0.5,
+    "barrel to front_plate": 0.4,
+    "barrel to rear_plate": 0.4,
+    "barrel to socket": 30.0
+  },
+  "protocol": "Exact swept barrel envelope and paddle hull against fixed housing. Rear linkage sampled every five degrees when present. All home pairs checked for overlap above 1e-5 mm\u00b3. Saved meshes and STEP solids reopened.",
+  "limitations": "Nominal fits only. No printed part, assembly procedure, or handling performance has been tested. The bottle is a reference with no positive retention.",
+  "inert_dummy_mm": [
+    23.4,
+    8.56,
+    8.56
+  ]
+}

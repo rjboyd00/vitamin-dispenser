@@ -1,0 +1,7307 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.181525,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16919",
+          "label": "Korea T16919",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.181525,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16919",
+          "label": "Korea T16919",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.234331,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20186",
+          "label": "Korea T20186",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.234331,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20186",
+          "label": "Korea T20186",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.222901,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02065",
+          "label": "Korea T02065",
+          "thickness": 3.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.222901,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02065",
+          "label": "Korea T02065",
+          "thickness": 3.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.13,
+          "diameter": 7.13,
+          "mass": 0.16766,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16520",
+          "label": "Korea T16520",
+          "thickness": 3.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.13,
+          "diameter": 7.13,
+          "mass": 0.16766,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16520",
+          "label": "Korea T16520",
+          "thickness": 3.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.13,
+          "diameter": 8.13,
+          "mass": 0.193829,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14692",
+          "label": "Korea T14692",
+          "thickness": 3.45,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.13,
+          "diameter": 8.13,
+          "mass": 0.193829,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT14692",
+          "label": "Korea T14692",
+          "thickness": 3.45,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.157781,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT00556",
+          "label": "Korea T00556",
+          "thickness": 3.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.157781,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT00556",
+          "label": "Korea T00556",
+          "thickness": 3.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.05,
+          "diameter": 7.05,
+          "mass": 0.135191,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12700",
+          "label": "Korea T12700",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.05,
+          "diameter": 7.05,
+          "mass": 0.135191,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12700",
+          "label": "Korea T12700",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.7,
+          "diameter": 7.7,
+          "mass": 0.206626,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21081",
+          "label": "Korea T21081",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.7,
+          "diameter": 7.7,
+          "mass": 0.206626,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT21081",
+          "label": "Korea T21081",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.09,
+          "diameter": 8.09,
+          "mass": 0.195821,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05316",
+          "label": "Korea T05316",
+          "thickness": 3.52,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.09,
+          "diameter": 8.09,
+          "mass": 0.195821,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05316",
+          "label": "Korea T05316",
+          "thickness": 3.52,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.143437,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17600",
+          "label": "Korea T17600",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.143437,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17600",
+          "label": "Korea T17600",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.45,
+          "diameter": 8.45,
+          "mass": 0.224561,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10457",
+          "label": "Korea T10457",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.45,
+          "diameter": 8.45,
+          "mass": 0.224561,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10457",
+          "label": "Korea T10457",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.176906,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02955",
+          "label": "Korea T02955",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.5,
+          "diameter": 7.5,
+          "mass": 0.176906,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02955",
+          "label": "Korea T02955",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.44,
+          "diameter": 8.44,
+          "mass": 0.201021,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT03431",
+          "label": "Korea T03431",
+          "thickness": 3.32,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.44,
+          "diameter": 8.44,
+          "mass": 0.201021,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT03431",
+          "label": "Korea T03431",
+          "thickness": 3.32,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.2,
+          "diameter": 7.2,
+          "mass": 0.15863,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT22116",
+          "label": "Korea T22116",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.2,
+          "diameter": 7.2,
+          "mass": 0.15863,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT22116",
+          "label": "Korea T22116",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.137544,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18393",
+          "label": "Korea T18393",
+          "thickness": 3.21,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.137544,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18393",
+          "label": "Korea T18393",
+          "thickness": 3.21,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.0,
+          "diameter": 8.0,
+          "mass": 0.17952,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04808",
+          "label": "Korea T04808",
+          "thickness": 3.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.0,
+          "diameter": 8.0,
+          "mass": 0.17952,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04808",
+          "label": "Korea T04808",
+          "thickness": 3.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.12,
+          "diameter": 8.12,
+          "mass": 0.220254,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12127",
+          "label": "Korea T12127",
+          "thickness": 3.93,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.12,
+          "diameter": 8.12,
+          "mass": 0.220254,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12127",
+          "label": "Korea T12127",
+          "thickness": 3.93,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.07,
+          "diameter": 7.07,
+          "mass": 0.146581,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12982",
+          "label": "Korea T12982",
+          "thickness": 3.45,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.07,
+          "diameter": 7.07,
+          "mass": 0.146581,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12982",
+          "label": "Korea T12982",
+          "thickness": 3.45,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.0,
+          "diameter": 7.0,
+          "mass": 0.13328,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT01155",
+          "label": "Korea T01155",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.0,
+          "diameter": 7.0,
+          "mass": 0.13328,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT01155",
+          "label": "Korea T01155",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "square",
+          "length": 8.03,
+          "diameter": 8.03,
+          "mass": 0.203341,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT09662",
+          "label": "Korea T09662",
+          "thickness": 3.71,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "square",
+          "length": 8.03,
+          "diameter": 8.03,
+          "mass": 0.203341,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT09662",
+          "label": "Korea T09662",
+          "thickness": 3.71,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "triangle",
+          "length": 8.6,
+          "diameter": 8.6,
+          "mass": 0.194885,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT13250",
+          "label": "Korea T13250",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "triangle",
+          "length": 8.6,
+          "diameter": 8.6,
+          "mass": 0.194885,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT13250",
+          "label": "Korea T13250",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.234226,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16227",
+          "label": "Korea T16227",
+          "thickness": 4.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.234226,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16227",
+          "label": "Korea T16227",
+          "thickness": 4.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.167305,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT23852",
+          "label": "Korea T23852",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.167305,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT23852",
+          "label": "Korea T23852",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U028.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.77,
+          "diameter": 7.77,
+          "mass": 0.188333,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07906",
+          "label": "Korea T07906",
+          "thickness": 3.67,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U028.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.65,
+          "seat": 13.25,
+          "flare_z": 18.675,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.77,
+          "diameter": 7.77,
+          "mass": 0.188333,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT07906",
+          "label": "Korea T07906",
+          "thickness": 3.67,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.5,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U028",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.65,
+          "diameter": 8.65,
+          "mass": 0.231501,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10491",
+          "label": "Korea T10491",
+          "thickness": 3.64,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.65,
+          "diameter": 8.65,
+          "mass": 0.231501,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10491",
+          "label": "Korea T10491",
+          "thickness": 3.64,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.295632,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04321",
+          "label": "Korea T04321",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.295632,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04321",
+          "label": "Korea T04321",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.9,
+          "diameter": 8.9,
+          "mass": 0.32991,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18706",
+          "label": "Korea T18706",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.9,
+          "diameter": 8.9,
+          "mass": 0.32991,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18706",
+          "label": "Korea T18706",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "pentagon",
+          "length": 8.68,
+          "diameter": 8.48,
+          "mass": 0.305319,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT09192",
+          "label": "Korea T09192",
+          "thickness": 4.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "pentagon",
+          "length": 8.68,
+          "diameter": 8.48,
+          "mass": 0.305319,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT09192",
+          "label": "Korea T09192",
+          "thickness": 4.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.344904,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02072",
+          "label": "Korea T02072",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.344904,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02072",
+          "label": "Korea T02072",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.352526,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16894",
+          "label": "Korea T16894",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.352526,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16894",
+          "label": "Korea T16894",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.230384,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12001",
+          "label": "Korea T12001",
+          "thickness": 3.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.230384,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT12001",
+          "label": "Korea T12001",
+          "thickness": 3.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.0,
+          "diameter": 8.0,
+          "mass": 0.22848,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05085",
+          "label": "Korea T05085",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.0,
+          "diameter": 8.0,
+          "mass": 0.22848,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05085",
+          "label": "Korea T05085",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.29497,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16353",
+          "label": "Korea T16353",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.29497,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16353",
+          "label": "Korea T16353",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.63,
+          "diameter": 8.63,
+          "mass": 0.245625,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10393",
+          "label": "Korea T10393",
+          "thickness": 3.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.63,
+          "diameter": 8.63,
+          "mass": 0.245625,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT10393",
+          "label": "Korea T10393",
+          "thickness": 3.88,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.28917,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT01498",
+          "label": "Korea T01498",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.28917,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT01498",
+          "label": "Korea T01498",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.29569,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17134",
+          "label": "Korea T17134",
+          "thickness": 4.11,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.29569,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17134",
+          "label": "Korea T17134",
+          "thickness": 4.11,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.24,
+          "diameter": 9.24,
+          "mass": 0.317861,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18120",
+          "label": "Korea T18120",
+          "thickness": 4.38,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.24,
+          "diameter": 9.24,
+          "mass": 0.317861,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18120",
+          "label": "Korea T18120",
+          "thickness": 4.38,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.4,
+          "diameter": 9.4,
+          "mass": 0.322956,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04672",
+          "label": "Korea T04672",
+          "thickness": 4.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.4,
+          "diameter": 9.4,
+          "mass": 0.322956,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT04672",
+          "label": "Korea T04672",
+          "thickness": 4.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.330826,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT08320",
+          "label": "Korea T08320",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.330826,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT08320",
+          "label": "Korea T08320",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.309373,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05504",
+          "label": "Korea T05504",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.309373,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT05504",
+          "label": "Korea T05504",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.250958,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02135",
+          "label": "Korea T02135",
+          "thickness": 4.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.250958,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT02135",
+          "label": "Korea T02135",
+          "thickness": 4.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.323595,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17661",
+          "label": "Korea T17661",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.323595,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT17661",
+          "label": "Korea T17661",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.243549,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19218",
+          "label": "Korea T19218",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.8,
+          "diameter": 8.8,
+          "mass": 0.243549,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19218",
+          "label": "Korea T19218",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.18,
+          "diameter": 9.18,
+          "mass": 0.363172,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16218",
+          "label": "Korea T16218",
+          "thickness": 5.07,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.18,
+          "diameter": 9.18,
+          "mass": 0.363172,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT16218",
+          "label": "Korea T16218",
+          "thickness": 5.07,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.7,
+          "diameter": 8.7,
+          "mass": 0.238045,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT24003",
+          "label": "Korea T24003",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.7,
+          "diameter": 8.7,
+          "mass": 0.238045,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT24003",
+          "label": "Korea T24003",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.338137,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18651",
+          "label": "Korea T18651",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.338137,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT18651",
+          "label": "Korea T18651",
+          "thickness": 4.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.251478,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19745",
+          "label": "Korea T19745",
+          "thickness": 4.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.2,
+          "diameter": 8.2,
+          "mass": 0.251478,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT19745",
+          "label": "Korea T19745",
+          "thickness": 4.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.26936,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20999",
+          "label": "Korea T20999",
+          "thickness": 4.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "U051.fine.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.3,
+          "diameter": 8.3,
+          "mass": 0.26936,
+          "mu": 0.3,
+          "step": 0.000125,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "krT20999",
+          "label": "Korea T20999",
+          "thickness": 4.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        5011
+      ],
+      "turns": 2
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

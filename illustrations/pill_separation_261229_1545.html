@@ -1,0 +1,153 @@
+<div id="vit-meter" data-phase="isolate">
+  <style>
+    #vit-meter {
+      --shell: color-mix(in srgb,var(--foreground) 7%,var(--background));
+      --outline: color-mix(in srgb,var(--foreground) 54%,var(--background));
+      --hair: color-mix(in srgb,var(--foreground) 25%,var(--background));
+      --blueprint: color-mix(in srgb,var(--viz-series-1) 21%,var(--background));
+      --part-edge: color-mix(in srgb,var(--viz-series-1) 74%,var(--foreground));
+      --target: color-mix(in srgb,var(--viz-series-2) 80%,var(--foreground));
+      container-type:inline-size;
+    }
+    #vit-meter .plates {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 8px}
+    #vit-meter figure {margin:0;min-width:0;text-align:center}
+    #vit-meter figcaption {display:grid;gap:3px}
+    #vit-meter .sketch {display:block;width:100%;max-width:240px;margin:auto}
+    #vit-meter .sketch * {stroke-linecap:round;stroke-linejoin:round}
+    #vit-meter .case {fill:var(--shell);stroke:var(--outline);stroke-width:1.3}
+    #vit-meter .part {fill:var(--blueprint);stroke:var(--part-edge);stroke-width:1.6}
+    #vit-meter .line {stroke:var(--outline);stroke-width:1.3;fill:none}
+    #vit-meter .thin {stroke:var(--hair);stroke-width:1.1;fill:none}
+    #vit-meter .path {stroke:var(--part-edge);stroke-width:1.6;fill:none}
+    #vit-meter .target {fill:var(--target);stroke:var(--target)}
+    #vit-meter .queue {fill:var(--background);stroke:var(--outline);stroke-width:1.6}
+    #vit-meter .key {display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:var(--foreground)}
+    #vit-meter .key span {display:inline-flex;gap:6px;align-items:center}
+    #vit-meter .key i {width:11px;height:11px;border-radius:50%;border:1.3px solid var(--outline)}
+    #vit-meter .key .meter {background:var(--blueprint);border-color:var(--part-edge);border-radius:2px;width:16px}
+    #vit-meter .key .chosen {background:var(--target);border-color:var(--target)}
+    #vit-meter .head {display:flex;justify-content:space-between;gap:8px 16px;align-items:center;flex-wrap:wrap;padding-right:56px}
+    #vit-meter [data-only] {display:none}
+    #vit-meter[data-phase="load"] [data-only="load"],
+    #vit-meter[data-phase="isolate"] [data-only="isolate"],
+    #vit-meter[data-phase="release"] [data-only="release"] {display:inline}
+    #vit-meter[data-phase="load"] .drum-feed {transform:translateY(4px)}
+    #vit-meter[data-phase="load"] .slide-feed {transform:translateY(1px)}
+    #vit-meter[data-phase="isolate"] .drum {transform:rotate(90deg)}
+    #vit-meter[data-phase="release"] .drum {transform:rotate(180deg)}
+    #vit-meter[data-phase="isolate"] .drawer {transform:translateX(48px)}
+    #vit-meter[data-phase="release"] .drawer {transform:translateX(96px)}
+    #vit-meter[data-phase="load"] .stop-l {transform:translateX(-14px)}
+    #vit-meter[data-phase="load"] .stop-r {transform:translateX(14px)}
+    #vit-meter[data-phase="release"] .gate {transform:translateX(41px)}
+    #vit-meter[data-phase="release"] .riding {display:none}
+    @container (max-width:520px) {
+      #vit-meter .plates {grid-template-columns:1fr;gap:8px}
+      #vit-meter figure {display:grid;grid-template-columns:min(44%,153px) 1fr;align-items:center;gap:14px;text-align:left}
+    }
+  </style>
+  <div class="head">
+    <div class="viz-controls" role="group" aria-label="Dispensing phase">
+      <button class="btn" type="button" data-step="load" aria-pressed="false">Load</button>
+      <button class="btn" type="button" data-step="isolate" aria-pressed="true">Isolate</button>
+      <button class="btn" type="button" data-step="release" aria-pressed="false">Release</button>
+    </div>
+    <div class="key text-small">
+      <span><i class="chosen"></i>Selected pill</span><span><i></i>Other pills</span><span><i class="meter"></i>Moving part</span>
+    </div>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="vit-bottle">
+        <path class="case" d="M-51 7V36Q-51 47 -42 51L-19 63V79H-14V60L-40 46Q-46 43 -46 36V7ZM51 7V36Q51 47 42 51L19 63V79H14V60L40 46Q46 43 46 36V7Z"/>
+        <path class="line" d="M-23 67H-19M19 67H23M-23 73H-19M19 73H23"/>
+        <g class="queue">
+          <circle cx="-26" cy="37" r="12"/><circle cx="26" cy="37" r="12"/>
+          <circle cx="0" cy="42" r="12"/><circle cx="-13" cy="20" r="12"/><circle cx="13" cy="20" r="12"/>
+        </g>
+      </g>
+      <g id="vit-drop">
+        <path class="case" d="M-32 203L-25 226H25L32 203H37L29 231H-29L-37 203Z"/>
+        <g data-only="release"><path class="path" d="M0 181V196M-4 191L0 196L4 191"/><use href="#vit-selected" y="214"/></g>
+      </g>
+      <g id="vit-selected">
+        <circle class="target" r="11.6"/><path d="M-6 6L6 -6" stroke="var(--background)" stroke-width="1.6" fill="none"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="plates" aria-live="polite">
+    <figure>
+      <svg class="sketch" viewBox="0 0 220 241" role="img" aria-label="A drum turns a single recessed pocket inside a close-fitting housing, blocking the remaining pills.">
+        <use href="#vit-bottle" x="110" y="10"/>
+        <circle class="queue drum-feed" cx="110" cy="77" r="12"/>
+        <path class="case" d="M96 89H55V187H96V176A45 45 0 0 1 96 90ZM124 89H165V187H124V176A45 45 0 0 0 124 90Z"/>
+        <path class="thin" d="M61 100L68 93M61 110L78 93M61 177L66 172M160 100L153 93M160 110L143 93M160 177L155 172"/>
+        <g transform="translate(110 133)">
+          <g class="drum">
+            <path class="part" d="M-14 -41.71A44 44 0 1 0 14 -41.71V-29Q14 -16 0 -16Q-14 -16 -14 -29Z"/>
+            <circle class="part" r="8"/><path class="path" d="M0 -4V4M-4 0H4"/>
+            <use class="riding" href="#vit-selected" y="-28"/>
+          </g>
+        </g>
+        <g class="path"><path d="M178 106Q193 133 178 160M177 150L178 160L187 156"/></g>
+        <use href="#vit-drop" x="110"/>
+      </svg>
+      <figcaption><h3>Single-pocket drum</h3><span class="text-small" data-only="load">Pocket faces up</span><span class="text-small" data-only="isolate">Drum closes the inlet</span><span class="text-small" data-only="release">Pocket faces down</span></figcaption>
+    </figure>
+    <figure>
+      <svg class="sketch" viewBox="0 0 220 241" role="img" aria-label="The drawer carries one pill across a fixed floor to an offset outlet. The solid part of the drawer closes the inlet.">
+        <use href="#vit-bottle" x="62" y="8"/>
+        <g class="queue"><circle cx="62" cy="76" r="12"/><circle class="slide-feed" cx="62" cy="101" r="12"/></g>
+        <path class="case" d="M9 87H48V113H9ZM76 87H211V113H76ZM9 139H144V173H138V150H9ZM172 139H211V150H178V173H172Z"/>
+        <path class="thin" d="M18 100L24 94M18 108L32 94M186 106L199 93M194 106L205 95"/>
+        <clipPath id="vit-track"><rect x="10" y="113" width="200" height="26"/></clipPath>
+        <g clip-path="url(#vit-track)">
+          <g class="drawer">
+            <path class="part" d="M-92 114H48V138H-92ZM76 114H221V138H76Z"/>
+            <path class="path" d="M24 121H37M24 126H37M24 131H37M87 121H100M87 126H100M87 131H100"/>
+            <use class="riding" href="#vit-selected" x="62" y="126"/>
+          </g>
+        </g>
+        <path class="path" d="M39 167H112M104 161L112 167L104 173"/>
+        <use href="#vit-drop" x="158"/>
+      </svg>
+      <figcaption><h3>Sliding pocket</h3><span class="text-small" data-only="load">Floor supports one pill</span><span class="text-small" data-only="isolate">Slide covers the inlet</span><span class="text-small" data-only="release">Pocket reaches the outlet</span></figcaption>
+    </figure>
+    <figure>
+      <svg class="sketch" viewBox="0 0 220 241" role="img" aria-label="Two upper stops catch the next pill before the lower gate retracts.">
+        <use href="#vit-bottle" x="110" y="11"/>
+        <g class="queue"><circle cx="110" cy="79" r="12"/><circle cx="110" cy="104" r="12"/></g>
+        <path class="case" d="M81 90H96V111H81ZM124 90H139V111H124ZM81 121H96V139H81ZM124 121H139V139H124ZM81 151H96V174H81ZM124 151H139V174H124Z"/>
+        <path class="part stop-l" d="M44 112H99L103 114V118L99 120H44Z"/>
+        <path class="part stop-r" d="M176 112H121L117 114V118L121 120H176Z"/>
+        <rect class="part gate" x="85" y="140" width="84" height="10" rx="2"/>
+        <use class="riding" href="#vit-selected" x="110" y="128"/>
+        <path class="path" d="M43 101H71M66 97L71 101L66 105M177 101H149M154 97L149 101L154 105M148 160H178M173 156L178 160L173 164"/>
+        <use href="#vit-drop" x="110"/>
+      </svg>
+      <figcaption><h3>Two-stage gate</h3><span class="text-small" data-only="load">Lower gate supports the queue</span><span class="text-small" data-only="isolate">Upper stops hold the next pill</span><span class="text-small" data-only="release">Lower gate opens</span></figcaption>
+    </figure>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('vit-meter');
+  const buttons = Array.from(root.querySelectorAll('button[data-step]'));
+  function display(phase) {
+    const active = buttons.some(b => b.dataset.step === phase) ? phase : 'isolate';
+    root.dataset.phase = active;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.step === active)));
+  }
+  function restore(value) { display(value?.privateContent?.step); }
+  restore(window.openai?.widgetState);
+  window.addEventListener('openai:set_globals', ev => {
+    const data = ev.detail?.globals;
+    if (data && 'widgetState' in data) restore(data.widgetState);
+  });
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const step = b.dataset.step;
+    display(step);
+    window.openai?.setWidgetState?.({modelContent:null, privateContent:{step}})?.catch(() => {});
+  }));
+})();
+</script>

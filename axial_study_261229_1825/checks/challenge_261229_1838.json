@@ -1,0 +1,29 @@
+[
+  {
+    "length": 23.4,
+    "n": 1,
+    "oriented": true,
+    "initial_overlap": 0.0,
+    "beam_count": 2.0,
+    "status": "complete",
+    "drops": 1
+  },
+  {
+    "length": 11.0,
+    "n": 2,
+    "oriented": true,
+    "initial_overlap": 0.0,
+    "beam_count": 2.0,
+    "status": "complete",
+    "drops": 2
+  },
+  {
+    "length": 16.0,
+    "n": 1,
+    "oriented": false,
+    "initial_overlap": 0.0,
+    "beam_count": 1.0,
+    "status": "unfilled",
+    "drops": 0
+  }
+]

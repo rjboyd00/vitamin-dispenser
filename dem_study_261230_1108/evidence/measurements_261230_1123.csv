@@ -1,0 +1,17 @@
+variable,test material,counterface or condition,low,high,sd,unit,interpretation,url
+effective internal friction angle,hard gelatine capsules C1,bulk shear,23.3,23.3,1.6,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C2,bulk shear,31.4,31.4,1.6,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C3,bulk shear,26.0,26.0,1.3,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C4,bulk shear,26.0,26.0,1.5,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C5,bulk shear,28.9,28.9,1.4,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C6,bulk shear,26.4,26.4,1.1,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C7,bulk shear,21.5,21.5,1.2,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+effective internal friction angle,hard gelatine capsules C8,bulk shear,23.8,23.8,1.0,degree,pile only. Excluded from pair fit,https://bsc.jednoduse.cz/properties-of-bulk-materials/
+kinetic friction,mixed tablets and capsules,pooled contacts,0,0.74,,ratio,pooled. No assignment to a pair,https://pubmed.ncbi.nlm.nih.gov/19782738/
+kinetic friction,one tablet type,smooth PVC at 30% relative humidity,0.43,0.43,,ratio,analogue range for wall sensitivity,https://www.iitf.lbtu.lv/sites/iitf/files/2023-09/Magistrantu_konference_2021-inzenierzinatnes%20%281%29.pdf#page=19
+kinetic friction,one tablet type,smooth PVC at 60% relative humidity,0.31,0.31,,ratio,analogue range for wall sensitivity,https://www.iitf.lbtu.lv/sites/iitf/files/2023-09/Magistrantu_konference_2021-inzenierzinatnes%20%281%29.pdf#page=19
+rolling resistance,tablets and model materials,runout after incline,0.004,0.013,,ratio,proxy for M = coefficient times load times effective radius,https://doi.org/10.1016/j.ijpharm.2010.03.039
+normal restitution,pharmaceutical compacts,drop tests,0.4,0.9,,velocity ratio,sensitivity only,https://pubmed.ncbi.nlm.nih.gov/20887778/
+film friction,hypromellose formulation 4,dry film at 10% humidity,0.72,0.72,,ratio,patent tables 4 and 5. Counterface unclear,https://patents.google.com/patent/WO2022244713A1/en
+film friction,hypromellose formulation 6,dry film at 10% humidity,0.32,0.32,,ratio,patent tables 4 and 5. Counterface unclear,https://patents.google.com/patent/WO2022244713A1/en
+film friction,hypromellose formulation reference,dry film at 10% humidity,0.6,0.6,,ratio,patent tables 4 and 5. Counterface unclear,https://patents.google.com/patent/WO2022244713A1/en

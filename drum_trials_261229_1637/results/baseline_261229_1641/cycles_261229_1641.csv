@@ -1,0 +1,9 @@
+variant,seed,cycle,start_count,stock,drops,status,empty_streak,angle,pinch25_ms,pinch50_ms,pinch100_ms,max_opposed_N,source,max_intrusion_mm,link_error_mm,low_z,low_axis_deg,start,end
+original,1,1,19,19,0,stall,0,4.594,4.0,0.0,0.0,0.4256,rotor_frame,0.0577,0.0012,28.92,89.87,0.48,0.693
+original,2,1,20,20,0,stall,0,4.079,183.0,3.0,0.0,0.606,rotor_frame,0.0617,0.0015,25.34,85.68,0.48,0.691
+original,3,1,19,19,0,stall,0,3.87,2.0,0.0,0.0,0.3672,rotor_frame,0.0488,0.0018,28.08,89.87,0.48,0.6895
+original,4,1,20,20,0,stall,0,3.989,2.0,0.0,0.0,0.4014,rotor_frame,0.0589,0.0014,24.67,79.83,0.48,0.691
+original,5,1,19,19,0,stall,0,3.995,3.0,0.0,0.0,0.3885,rotor_frame,0.0476,0.0015,24.56,76.67,0.48,0.6905
+original,6,1,18,18,0,stall,0,4.061,190.0,0.0,0.0,0.3766,rotor_frame,0.0624,0.002,28.44,51.94,0.48,0.691
+original,7,1,19,19,0,stall,0,3.983,4.0,0.0,0.0,0.3767,rotor_frame,0.0771,0.0021,24.79,89.74,0.48,0.6905
+original,8,1,17,17,0,stall,0,4.003,5.0,0.0,0.0,0.3423,rotor_frame,0.0601,0.0016,23.47,55.95,0.48,0.6905

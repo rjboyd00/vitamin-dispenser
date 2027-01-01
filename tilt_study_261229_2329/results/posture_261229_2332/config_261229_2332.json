@@ -1,0 +1,5861 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "UF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "US.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "US.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "UE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "bevel",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zetia",
+          "label": "Zetia 10 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "UF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "US.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "US.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "UE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "UF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 18.85,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "US.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "US.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "US.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 1.85,
+          "seat": 17.15,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.85,
+          "guide": true,
+          "lane": 10.45,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "US",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "UE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "UE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "UE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.6,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 3.7,
+          "guide": true,
+          "lane": 4.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "UE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VS.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VS.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VS.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VS.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VF.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VF.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VF.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 17.9,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VF",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VS.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VS.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VS.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.275,
+          "seat": 16.3,
+          "flare_z": 19.834,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 12.6,
+          "guide": true,
+          "lane": 13.3,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VS",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "VE.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.shelf.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "shelf",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "VE.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "VE.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.05,
+          "seat": 9.9,
+          "flare_z": 17.402,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.55,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "VE",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3121,
+        3122,
+        3123,
+        3124,
+        3125,
+        3126
+      ],
+      "turns": 1
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

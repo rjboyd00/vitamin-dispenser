@@ -1,0 +1,27 @@
+{
+  "input_step": "assembly_261229_1555.step",
+  "mesh_sweep": "interference_261229_1604.json",
+  "valid_named_solids": 38,
+  "glb_nodes": 38,
+  "poses": 437,
+  "overlap_at_seat_mm3": 0.0,
+  "distance_at_seat_mm": 0.0,
+  "inward_0_01_mm_overlap_mm3": 0.2074830563166084,
+  "outward_0_01_mm_gap_mm": 0.00999999999999801,
+  "raw_mesh_contact": {
+    "count": 181,
+    "peak": [
+      0,
+      0,
+      0.001997
+    ]
+  },
+  "result": "The exact drum and dummy touch at the seat. The triangulated pair shows a small overlap due to faceting. No other pair exceeded the reporting threshold in the sampled positions.",
+  "separate_two_dummy_check": {
+    "assumption": "Two parallel dummies stacked on center. At 90 degrees the second must move up or away to clear the drum. Static comparison only.",
+    "rim_lift_mm": 0.4,
+    "stationary_overlap_mm3": 15.181351322902916,
+    "raised_overlap_mm3": 0.0
+  },
+  "limits": "One aligned capsule. Positive Y rotation from 0 through 360 deg. At 180 deg, pause drum and lower capsule 30.4 mm in 0.4 mm increments. Return with capsule in tray. Nominal, ideal joints. Excludes pile, additional capsules, friction, wear, compliance and print deviations."
+}

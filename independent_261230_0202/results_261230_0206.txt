@@ -1,0 +1,16 @@
+cycles_261230_0203.csv fork 111 111 111 111 exits/block/precontact 12 0 0 max overlap/step/warnings/lag 0.19 0.171 0.0 0.0004
+cycles_261230_0203.csv none 111 111 111 111 exits/block/precontact 12 12 0 max overlap/step/warnings/lag 0.1963 0.224 0.0 0.0004
+cycles_261230_0203.csv fine 111 111 111 111 exits/block/precontact 12 0 0 max overlap/step/warnings/lag 0.1948 0.086 0.0 0.0004
+cycles_261230_0203.csv short 111 111 111 111 exits/block/precontact 12 11 12 max overlap/step/warnings/lag 0.2026 0.17 0.0 0.0004
+cycles_261230_0203.csv narrow 111 111 111 111 exits/block/precontact 12 0 3 max overlap/step/warnings/lag 0.2046 0.171 0.0 0.0004
+cycles_261230_0203.csv wide 111 111 111 111 exits/block/precontact 12 0 0 max overlap/step/warnings/lag 0.2008 0.17 0.0 0.0004
+cycles_261230_0203.csv high 111 111 111 111 exits/block/precontact 12 0 0 max overlap/step/warnings/lag 0.1657 0.167 0.0 0.0004
+cycles_261230_0203.csv retuned 111 111 111 111 exits/block/precontact 12 0 0 max overlap/step/warnings/lag 0.1922 0.17 0.0 0.0004
+cycles_261230_0205.csv soft 100 000 000 000 exits/block/precontact 1 0 0 max overlap/step/warnings/lag 0.1403 0.17 0.0 0.0004
+cycles_261230_0205.csv hard 110 110 100 100 exits/block/precontact 6 0 0 max overlap/step/warnings/lag 0.1922 0.171 0.0 0.0004
+cycles_261230_0205.csv bare 000 000 000 000 exits/block/precontact 0 0 0 max overlap/step/warnings/lag 0.0331 0.053 0.0 0.0004
+cycles_261230_0205.csv guide 000 000 000 000 exits/block/precontact 0 0 0 max overlap/step/warnings/lag 0.0001 0.0 0.0 0.0004
+cycles_261230_0206.csv fresh 000 000 110 100 100 100 exits/block/precontact 5 0 0 max overlap/step/warnings/lag 0.1655 0.171 0.0 0.0004
+cycles_261230_0206.csv fine 110 000 000 000 exits/block/precontact 2 0 0 max overlap/step/warnings/lag 0.1826 0.085 0.0 0.0004
+cycles_261230_0206.csv rough 000 000 100 000 exits/block/precontact 1 0 0 max overlap/step/warnings/lag 0.0968 0.153 0.0 0.0004
+agitate_cycles_261230_0206.csv hard 111 110 101 111 011 001 110 111 100 111 exits/block/precontact 22 0 0 max overlap/step/warnings/lag 0.2076 0.172 0.0 0.0004

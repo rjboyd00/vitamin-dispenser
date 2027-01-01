@@ -1,0 +1,114 @@
+{
+  "hardware": [
+    {
+      "hardware": "H22",
+      "name": "disk.flare",
+      "spindle_y": 25.0,
+      "slot_span": 22.95,
+      "slot_width": 8.7,
+      "slot_mouth": 11.1,
+      "floor": 13.85,
+      "disk_thickness": 7.8,
+      "nominal_vertical_inertia": 44100.0,
+      "compiled_rays": true
+    },
+    {
+      "hardware": "H24",
+      "name": "disk.flare",
+      "spindle_y": 25.0,
+      "slot_span": 24.75,
+      "slot_width": 9.6,
+      "slot_mouth": 12.0,
+      "floor": 12.95,
+      "disk_thickness": 8.7,
+      "nominal_vertical_inertia": 44100.0,
+      "compiled_rays": true
+    },
+    {
+      "hardware": "H22",
+      "name": "disk.straight",
+      "spindle_y": 25.0,
+      "slot_span": 22.95,
+      "slot_width": 8.7,
+      "slot_mouth": 8.7,
+      "floor": 13.85,
+      "disk_thickness": 7.8,
+      "nominal_vertical_inertia": 44100.0,
+      "compiled_rays": true
+    },
+    {
+      "hardware": "H24",
+      "name": "disk.straight",
+      "spindle_y": 25.0,
+      "slot_span": 24.75,
+      "slot_width": 9.6,
+      "slot_mouth": 9.6,
+      "floor": 12.95,
+      "disk_thickness": 8.7,
+      "nominal_vertical_inertia": 44100.0,
+      "compiled_rays": true
+    }
+  ],
+  "paired_initial_states": 96,
+  "discharges_in_tunnel": 106,
+  "maximum_deviation_from_outlet_center_mm": [
+    4.20543,
+    1.2469999999999999
+  ],
+  "all": [
+    {
+      "pill": "all",
+      "design": "disk.flare",
+      "piles": 48,
+      "first": 33,
+      "two": 20,
+      "attempts": 94,
+      "clean": 54,
+      "empty": 37,
+      "stops": 3,
+      "pinch": 0,
+      "multi": 0,
+      "drops": 54,
+      "high": 37,
+      "max_overlap_mm": 0.6121,
+      "gains": 5,
+      "losses": 3
+    },
+    {
+      "pill": "all",
+      "design": "disk.straight",
+      "piles": 48,
+      "first": 33,
+      "two": 18,
+      "attempts": 94,
+      "clean": 52,
+      "empty": 37,
+      "stops": 5,
+      "pinch": 1,
+      "multi": 0,
+      "drops": 52,
+      "high": 37,
+      "max_overlap_mm": 0.5975,
+      "gains": 4,
+      "losses": 4
+    },
+    {
+      "pill": "all",
+      "design": "still.free",
+      "piles": 48,
+      "first": 30,
+      "two": 18,
+      "attempts": 92,
+      "clean": 52,
+      "empty": 35,
+      "stops": 5,
+      "pinch": 5,
+      "multi": 0,
+      "drops": 52,
+      "high": 34,
+      "max_overlap_mm": 0.4115,
+      "gains": 0,
+      "losses": 0
+    }
+  ]
+}

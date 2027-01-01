@@ -1,0 +1,30 @@
+{
+  "turns": 3967,
+  "replays_excluded": 92,
+  "distinct_fills": 120,
+  "by_batch": {
+    "challenge": 177,
+    "flat": 82,
+    "floating": 298,
+    "fresh": 525,
+    "grip": 82,
+    "hoist": 118,
+    "hood": 92,
+    "long": 209,
+    "pulse": 36,
+    "rail": 165,
+    "refine": 90,
+    "resolution": 136,
+    "retry": 125,
+    "screen": 235,
+    "stops": 470,
+    "taller": 92,
+    "transfer": 176,
+    "tube": 270,
+    "disk": 188,
+    "diskroof": 44,
+    "rotary": 183,
+    "groove": 266
+  },
+  "multiples": 0
+}

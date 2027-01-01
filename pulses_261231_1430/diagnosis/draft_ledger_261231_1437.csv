@@ -1,0 +1,29 @@
+profile,seed,group,contributing_modes,first_issue,failed_turns,observed_commands,unrun_after_stall,clean_commands,exits,shelf_bridge_turns,late_arrival_turns,unseated_tip_turns,feeder_warning_turns,drum_stall_turns,observations
+BE1,155501,Feeder warning,Feeder warning,1,1,8,0,7,8,,,,1,,Turn 1 · Capsule #3 between stairs and parked V for 24.7 ms.
+BG1,155501,Shelf bridge,Shelf bridge,3,3 4 5 6 7 8,8,0,2,2,3 4 5 6 7 8,,,,,Turns 3 4 5 6 7 8 · One capsule commonly spanned both wings (#2).
+BK1,155501,Unseated tip,Unseated tip,4,4,8,0,7,7,,,4,,,Turn 4 · Capsule #2 extended 5.1 mm past the lip and exited on turn 5.
+size00,155501,Feeder warning,Feeder warning,6,6,8,0,7,8,,,,6,,Turn 6 · Capsule #6 between stairs and parked V for 10.4 ms.
+BE1,155502,Late arrival,Late arrival,2,2,8,0,7,7,,2,,,,Turn 2 · Capsule #7 reached stairs 368 ms before closure and remained 19.3 mm short.
+BI1,155502,Mixed,Shelf bridge + Late arrival,2,2 3 4 5 6 7 8,8,0,1,1,2 3 4 5 6 7,8,,,,Turns 2 3 4 5 6 7 · One capsule commonly spanned both wings (#5). Turn 8 · Capsule #5 reached stairs 256 ms before closure and remained 30.6 mm short.
+BJ1,155502,Drum stall,Drum stall,3,3,3,5,2,2,,,,,3,"Turn 3 · Capsules #3, #4 both entered at about 53°."
+BE1,155503,Feeder warning,Feeder warning,2,2 8,8,0,6,8,,,,2 8,,Turn 2 · Capsule #3 between stairs and cover for 18.7 ms. Turn 8 · Capsules #5 and #7 between stairs and cover for 13.1 ms.
+BG1,155503,Unseated tip,Unseated tip,4,4,8,0,7,7,,,4,,,Turn 4 · Capsule #4 extended 6.2 mm past the lip and exited on turn 5.
+size00,155503,Feeder warning,Feeder warning,8,8,8,0,7,8,,,,8,,Turn 8 · Capsules #7 and #13 between stairs and cover for 21.7 ms.
+BJ1,155504,Shelf bridge,Shelf bridge,6,6 7 8,8,0,5,5,6 7 8,,,,,Turns 6 7 8 · Two capsules linked the wings (#6 and #2 or #6 and #7).
+size00,155504,Mixed,Shelf bridge + Late arrival + Unseated tip,1,1 2 7,8,0,5,5,1,2,7,,,Turn 1 · One capsule commonly spanned both wings (#0). Turn 2 · Capsule #0 reached stairs 95 ms before closure and remained 31.7 mm short. Turn 7 · Capsule #5 extended 4.4 mm past the lip and exited on turn 8.
+BE1,155505,Feeder warning,Feeder warning,1,1,8,0,7,8,,,,1,,Turn 1 · Capsule #3 between stairs and parked V for 30.8 ms.
+BG1,155505,Mixed,Late arrival + Feeder warning,3,3 7,8,0,6,7,,3,,7,,Turn 3 · Capsule #2 reached stairs 288 ms before closure and remained 6.6 mm short. Turn 7 · Capsules #9 and #14 between stairs and parked V for 12.6 ms.
+BJ1,155505,Feeder warning,Feeder warning,4,4 5,8,0,6,8,,,,4 5,,Turn 4 · Capsules #12 and #6 between stairs and parked V for 14.0 ms. Turn 5 · Capsules #12 and #6 between stairs and parked V for 15.0 ms.
+size00,155505,Shelf bridge,Shelf bridge,1,1 2 3 4 5 6 7 8,8,0,0,0,1 2 3 4 5 6 7 8,,,,,"Turns 1 2 3 4 5 6 7 8 · One capsule commonly spanned both wings (#0, #2)."
+BE1,155506,Mixed,Shelf bridge + Drum stall,7,7 8,8,0,6,6,7,,,,8,Turn 7 · One capsule commonly spanned both wings (#7). Turn 8 · Capsule #9 straddled the lip at 25° and triggered a drum warning.
+BG1,155506,Feeder warning,Feeder warning,3,3,8,0,7,8,,,,3,,Turn 3 · Capsules #10 and #5 between stairs and cover for 11.7 ms.
+BI1,155506,Unseated tip,Unseated tip,5,5 6,8,0,6,6,,,5 6,,,Turn 5 · Capsule #6 extended 4.9 mm past the lip and exited on turn 7. Turn 6 · Capsule #6 extended 5.7 mm past the lip and exited on turn 7.
+size00,155506,Feeder warning,Feeder warning,5,5,8,0,7,8,,,,5,,Turn 5 · Capsule #12 between stairs and parked V for 12.8 ms.
+BE1,155507,Shelf bridge,Shelf bridge,7,7 8,8,0,6,6,7 8,,,,,Turns 7 8 · One capsule commonly spanned both wings (#12).
+BG1,155507,Shelf bridge,Shelf bridge,2,2 4,8,0,6,6,2 4,,,,,"Turns 2 4 · One capsule commonly spanned both wings (#1, #11)."
+BJ1,155507,Drum stall,Drum stall,6,6,6,2,5,5,,,,,6,"Turn 6 · Capsules #7, #10 both entered at about 53°."
+size00,155507,Shelf bridge,Shelf bridge,3,3,8,0,7,7,3,,,,,Turn 3 · One capsule commonly spanned both wings (#1).
+BG1,155508,Unseated tip,Unseated tip,4,4,8,0,7,7,,,4,,,Turn 4 · Capsule #5 extended 8.8 mm past the lip and exited on turn 5.
+BI1,155508,Drum stall,Drum stall,6,6,6,2,5,5,,,,,6,"Turn 6 · Capsules #4, #10 both entered at about 53°."
+BJ1,155508,Feeder warning,Feeder warning,7,7,8,0,7,8,,,,7,,Turn 7 · Capsule #15 between stairs and parked V for 11.0 ms.
+size00,155508,Feeder warning,Feeder warning,6,6,8,0,7,8,,,,6,,Turn 6 · Capsules #5 and #13 between stairs and parked V for 14.6 ms.

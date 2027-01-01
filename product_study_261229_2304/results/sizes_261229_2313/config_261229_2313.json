@@ -1,0 +1,955 @@
+{
+  "configs": [
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.55,
+        "seat": 18.92,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "bevel",
+        "length": 8.1,
+        "diameter": 4.1,
+        "mass": 0.1,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "zetia_low",
+        "label": "Zetia 10 mg",
+        "thickness": 2.4,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 9.3,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.55,
+        "seat": 18.92,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "bevel",
+        "length": 8.25,
+        "diameter": 4.65,
+        "mass": 0.1,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "zetia_high",
+        "label": "Zetia 10 mg",
+        "thickness": 2.6,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 9.3,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.6,
+        "seat": 18.12,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "caplet",
+        "length": 10.0,
+        "diameter": 4.2,
+        "mass": 0.15,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "zoloft_low",
+        "label": "Zoloft 50 mg",
+        "thickness": 2.9,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 11.2,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.6,
+        "seat": 18.12,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "caplet",
+        "length": 10.3,
+        "diameter": 4.6,
+        "mass": 0.15,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "zoloft_high",
+        "label": "Zoloft 50 mg",
+        "thickness": 3.9,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 11.2,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "edge",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.075,
+        "seat": 12.45,
+        "flare_z": 18.371,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 9.0,
+        "diameter": 9.0,
+        "mass": 0.22,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "adderall_low",
+        "label": "Adderall 10 mg IR",
+        "thickness": 3.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.65,
+        "guide": true,
+        "lane": 5.1,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "edge",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.075,
+        "seat": 12.45,
+        "flare_z": 18.371,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 9.0,
+        "diameter": 9.0,
+        "mass": 0.22,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "adderall_high",
+        "label": "Adderall 10 mg IR",
+        "thickness": 4.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.65,
+        "guide": true,
+        "lane": 5.1,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "guided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.75,
+        "seat": 17.02,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "softgel",
+        "length": 10.0,
+        "diameter": 4.0,
+        "mass": 0.16,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "d3_low",
+        "label": "Vitamin D3",
+        "thickness": 4.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 12.2,
+        "guide": true,
+        "lane": 12.65,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "guided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 2.75,
+        "seat": 17.02,
+        "flare_z": 20.05,
+        "flare": 0.85,
+        "shape": "softgel",
+        "length": 12.0,
+        "diameter": 5.0,
+        "mass": 0.16,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "d3_high",
+        "label": "Vitamin D3",
+        "thickness": 5.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 12.2,
+        "guide": true,
+        "lane": 12.65,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "guided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.5,
+        "seat": 15.52,
+        "flare_z": 19.5376,
+        "flare": 0.85,
+        "shape": "caplet",
+        "length": 17.0,
+        "diameter": 7.0,
+        "mass": 0.95,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "multi_low",
+        "label": "Men\u2019s multi proxy",
+        "thickness": 5.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 20.2,
+        "guide": true,
+        "lane": 20.65,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "guided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.5,
+        "seat": 15.52,
+        "flare_z": 19.5376,
+        "flare": 0.85,
+        "shape": "caplet",
+        "length": 22.0,
+        "diameter": 9.0,
+        "mass": 0.95,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "multi_high",
+        "label": "Men\u2019s multi proxy",
+        "thickness": 7.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 20.2,
+        "guide": true,
+        "lane": 20.65,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.75,
+        "seat": 13.02,
+        "flare_z": 18.5876,
+        "flare": 0.85,
+        "shape": "softgel",
+        "length": 25.0,
+        "diameter": 8.0,
+        "mass": 1.32,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "oil_low",
+        "label": "Fish oil",
+        "thickness": 8.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 26.2,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ],
+    [
+      {
+        "name": "rotor",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.75,
+        "seat": 13.02,
+        "flare_z": 18.5876,
+        "flare": 0.85,
+        "shape": "softgel",
+        "length": 25.0,
+        "diameter": 9.0,
+        "mass": 1.32,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "oil_high",
+        "label": "Fish oil",
+        "thickness": 9.0,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 26.2,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ]
+  ],
+  "seeds": [
+    2601,
+    2602,
+    2603,
+    2604,
+    2605,
+    2606
+  ],
+  "turns": 1,
+  "pack_step": 0.00025,
+  "capture": false,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8",
+  "ccd": 150
+}

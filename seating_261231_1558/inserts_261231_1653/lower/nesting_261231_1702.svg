@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 538" width="840" height="538" role="img" aria-labelledby="title desc">
+<title id="title">Two triangular tablets fit a pocket sized for one round tablet</title>
+<desc id="desc">Top views of a 15.5 millimeter square pocket. One round tablet occupies the left pocket. Two identical triangles in the right pocket sit at opposite corners and point in opposite directions.</desc>
+<rect width="840" height="538" fill="#fbfaf6"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#142f38">
+<text x="420" y="37" font-size="24" font-weight="bold" text-anchor="middle">Two triangles can fit a pocket sized for one round tablet</text>
+<text x="420" y="66" font-size="16" text-anchor="middle">The same 15.5 × 15.5 × 3.5 mm pocket, viewed from above</text>
+<text x="223" y="103" font-size="19" font-weight="bold" text-anchor="middle">One round tablet</text>
+<rect x="75.75" y="118.75" width="294.5" height="294.5" stroke="#243f4c" fill="white" stroke-width="2"/>
+<text x="223" y="442" font-size="16" text-anchor="middle">ID 24  ·  15 × 15 × 3 mm</text>
+<text x="617" y="103" font-size="19" font-weight="bold" text-anchor="middle">Two triangular tablets</text>
+<rect x="469.75" y="118.75" width="294.5" height="294.5" stroke="#243f4c" fill="white" stroke-width="2"/>
+<text x="617" y="442" font-size="16" text-anchor="middle">ID 6665  ·  10.9 × 10.5 × 3 mm each</text>
+<polygon fill="#376885" points="87.4744,221.9651 80.5000,266.0000 87.4744,310.0349 107.7151,349.7594 139.2406,381.2849 178.9651,401.5256 223.0000,408.5000 267.0349,401.5256 306.7594,381.2849 338.2849,349.7594 358.5256,310.0349 365.5000,266.0000 358.5256,221.9651 338.2849,182.2406 306.7594,150.7151 267.0349,130.4744 223.0000,123.5000 178.9651,130.4744 139.2406,150.7151 107.7151,182.2406"/>
+<polygon fill="#177265" points="759.5005,123.4995 552.4005,123.4995 655.9505,322.9995"/>
+<polygon fill="#c05c2d" points="474.4995,408.5005 681.5995,408.5005 578.0495,209.0005"/>
+<line x1="540.5702407700669" x2="693.4297592299331" y1="118.75" y2="413.25" stroke="#243f4c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M64 463H776" stroke="#ccd4d2"/>
+<text x="420" y="490" text-anchor="middle" font-size="17">The triangles have a 0.87 mm gap perpendicular to the dashed line.</text>
+<text x="420" y="516" text-anchor="middle" font-size="15">Minimum wall gap ≈ 0.25 mm. These are rigid model placements. Loading paths were not tested.</text>
+</g></svg>

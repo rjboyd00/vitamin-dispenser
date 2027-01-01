@@ -1,0 +1,33 @@
+product,pill,mode,drum,insert,gap_y,span,width_x,depth,r,seat,flare_z,flare,end_land
+Farxiga 10 mg,far10,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Farxiga 10 mg,far10,rotor,rotor_far10,,30.4,12.1,8.9,4.48,4.45,17.52,20.05,0.85,8.75
+Farxiga 10 mg,far10,guided,rotor_far10,guided_far10,12.55,12.1,8.9,4.48,4.45,17.52,20.05,0.85,8.75
+Farxiga 10 mg,far10,edge,edge_far10,edge_far10,5.5,5.05,9.05,11.45,4.525,10.55,17.649,0.85,12.275
+Farxiga 5 mg,far5,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Farxiga 5 mg,far5,rotor,rotor_far5,,30.4,8.3,8.1,3.68,4.05,18.32,20.05,0.85,10.65
+Farxiga 5 mg,far5,guided,rotor_far5,guided_far5,8.75,8.3,8.1,3.68,4.05,18.32,20.05,0.85,10.65
+Farxiga 5 mg,far5,edge,edge_far5,edge_far5,4.7,4.25,8.25,7.65,4.125,14.35,19.093,0.85,12.675
+Zetia 10 mg,zetia,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Zetia 10 mg,zetia,rotor,rotor_zetia,,30.4,9.3,5.1,3.08,2.55,18.92,20.05,0.85,10.15
+Zetia 10 mg,zetia,guided,rotor_zetia,guided_zetia,9.75,9.3,5.1,3.08,2.55,18.92,20.05,0.85,10.15
+Zetia 10 mg,zetia,edge,edge_zetia,edge_zetia,9.8,9.35,3.65,4.65,1.825,17.35,20.05,0.85,10.125
+Zoloft 50 mg,zoloft,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Zoloft 50 mg,zoloft,rotor,rotor_zoloft,,30.4,11.2,5.2,3.88,2.6,18.12,20.05,0.85,9.2
+Zoloft 50 mg,zoloft,guided,rotor_zoloft,guided_zoloft,11.65,11.2,5.2,3.88,2.6,18.12,20.05,0.85,9.2
+Zoloft 50 mg,zoloft,edge,edge_zoloft,edge_zoloft,11.7,11.25,4.45,4.75,2.225,17.25,20.05,0.85,9.175
+Adderall 10 mg IR,adderall,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Adderall 10 mg IR,adderall,rotor,rotor_adderall,,30.4,10.2,10.0,4.08,5.0,17.92,20.05,0.85,9.7
+Adderall 10 mg IR,adderall,guided,rotor_adderall,guided_adderall,10.65,10.2,10.0,4.08,5.0,17.92,20.05,0.85,9.7
+Adderall 10 mg IR,adderall,edge,edge_adderall,edge_adderall,5.1,4.65,10.15,9.55,5.075,12.45,18.371,0.85,12.475
+Vitamin D3,d3,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Vitamin D3,d3,rotor,rotor_d3,,30.4,12.2,5.5,4.98,2.75,17.02,20.05,0.85,8.7
+Vitamin D3,d3,guided,rotor_d3,guided_d3,12.65,12.2,5.5,4.98,2.75,17.02,20.05,0.85,8.7
+Vitamin D3,d3,edge,edge_d3,edge_d3,12.8,12.35,6.1,5.3,3.05,16.7,19.986,0.85,8.625
+Men’s multi proxy,multi,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Men’s multi proxy,multi,rotor,rotor_multi,,30.4,20.2,9.0,6.48,4.5,15.52,19.5376,0.85,4.7
+Men’s multi proxy,multi,guided,rotor_multi,guided_multi,20.65,20.2,9.0,6.48,4.5,15.52,19.5376,0.85,4.7
+Men’s multi proxy,multi,edge,edge_multi,edge_multi,20.7,20.25,7.05,8.55,3.525,13.45,18.751,0.85,4.675
+Fish oil,oil,common,common,,30.4,26.5,10.0,9.25,5.0,12.75,18.485,0.85,1.55
+Fish oil,oil,rotor,rotor_oil,,30.4,26.2,9.5,8.98,4.75,13.02,18.5876,0.85,1.7
+Fish oil,oil,guided,rotor_oil,guided_oil,26.65,26.2,9.5,8.98,4.75,13.02,18.5876,0.85,1.7
+Fish oil,oil,edge,edge_oil,edge_oil,26.8,26.35,10.1,9.3,5.05,12.7,18.466,0.85,1.625

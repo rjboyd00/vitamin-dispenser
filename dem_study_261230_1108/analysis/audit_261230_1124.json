@@ -1,0 +1,29 @@
+{
+  "dem": {
+    "starts": 3864,
+    "pairs": 1686,
+    "first": 2479,
+    "ordered": 1501,
+    "turns": 6970,
+    "singles": 4315,
+    "empty": 1534,
+    "stalls": 1115,
+    "multiple": 0,
+    "flags": 619,
+    "other": 6,
+    "max_overlap": 0.25828,
+    "max_rotor": 0.25828
+  },
+  "dem_different_packs": 204,
+  "any_step_switches": {
+    "G140-L04": 164,
+    "G140": 160
+  },
+  "initial_overlap_fresh": 0.0,
+  "patch_replays": 456,
+  "patch_exact": 456,
+  "patch_changes": 0,
+  "control_identical_turns": 178,
+  "control_turns": 178,
+  "expected_turns": 178
+}

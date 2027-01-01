@@ -1,0 +1,11 @@
+case,pill,seed,turn,status,drops,exited,first_lip,pinch_ms,clean
+all_smooth,BC1,120603,1,complete,0,-1,-1,0,0
+all_smooth,BC1,120603,2,complete,0,-1,-1,0,0
+all_smooth,BC1,120603,3,complete,0,-1,-1,0,0
+all_smooth,BC1,120603,4,complete,0,-1,-1,0,0
+all_smooth,BC1,120603,5,complete,0,-1,-1,0,0
+repartitioned,BC1,120603,1,complete,0,-1,-1,0,0
+repartitioned,BC1,120603,2,complete,0,-1,-1,0,0
+repartitioned,BC1,120603,3,complete,0,-1,-1,0,0
+repartitioned,BC1,120603,4,complete,0,-1,-1,0,0
+repartitioned,BC1,120603,5,complete,0,-1,-1,0,0

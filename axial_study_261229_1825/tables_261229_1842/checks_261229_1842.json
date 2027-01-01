@@ -1,0 +1,42 @@
+{
+  "screen": {
+    "groups": 120,
+    "first_turns": 800
+  },
+  "holdout": {
+    "groups": 192,
+    "first_turns": 512
+  },
+  "pilot": {
+    "groups": 24,
+    "first_turns": 312
+  },
+  "comparison": {
+    "groups": 64,
+    "first_turns": 384
+  },
+  "confirm": {
+    "groups": 80,
+    "first_turns": 320
+  },
+  "sensitivity": {
+    "groups": 180,
+    "first_turns": 1080
+  },
+  "retry": {
+    "groups": 64,
+    "first_turns": 192
+  },
+  "occupancy": {
+    "groups": 80,
+    "first_turns": 320
+  },
+  "refine": {
+    "groups": 60,
+    "first_turns": 200
+  },
+  "solver": {
+    "groups": 60,
+    "first_turns": 120
+  }
+}

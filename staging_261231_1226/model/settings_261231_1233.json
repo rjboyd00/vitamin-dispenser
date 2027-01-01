@@ -1,0 +1,74 @@
+[
+ [
+  "still13",
+  "Fixed V · 13.5 mm gap",
+  "Stationary wings hold part of the pile above the inclined stairs. Compare with the full-stroke version.",
+  "",
+  "Fixed shelf",
+  16
+ ],
+ [
+  "full13",
+  "Moving V · 13.5 mm gap",
+  "Both wings follow the rails continuously, maintaining a 13.5 mm gap between them.",
+  "",
+  "100% of stair travel",
+  16
+ ],
+ [
+  "vee13.5_low2_r80_z45",
+  "Sensor V · 13.5 mm gap",
+  "A sensor would engage a clutch when two or fewer capsules are available. The timing shown is illustrative.",
+  "",
+  "Peak coupling 80%",
+  16
+ ],
+ [
+  "vee12_low2_r80_z45_cone",
+  "Sensor V · 12 mm gap · taper",
+  "A gradual 40 to 30 mm neck and a 12 mm shelf opening. The sensor and clutch use illustrative timing.",
+  "",
+  "Peak coupling 80%",
+  16
+ ],
+ [
+  "vee13.5_low2_r80_z45_cone",
+  "Sensor V · 13.5 mm gap · taper",
+  "Compare the straight and tapered outlets with the same 13.5 mm gap. Sensor timing is illustrative.",
+  "",
+  "Peak coupling 80%",
+  16
+ ],
+ [
+  "vee13.5_g80_h16_z45_s67_t30",
+  "Cam V · 13.5 mm gap",
+  "Turn the drum slider to 240° to couple the shelf to the rails. A 32° cam window controls the motion.",
+  "",
+  "Peak coupling 80%",
+  16
+ ],
+ [
+  "inclined30",
+  "Wide neck · inclined drive",
+  "A 30 mm opening and an inclined orbit with a full starting pile. No added shelf.",
+  "",
+  "Full-load control",
+  16
+ ],
+ [
+  "vee12_low2_r80_z45",
+  "Sensor V · 12 mm gap",
+  "The original 30 mm cylindrical neck feeds a 12 mm central gap. The illustrative pulse uses a sensor and clutch.",
+  "",
+  "Peak coupling 80%",
+  16
+ ],
+ [
+  "side12_low2_r45_z45",
+  "Side shelf · 12 mm gap",
+  "One wing leaves a 12 mm opening against the side wall. The sensor-controlled clutch engages at up to 45% of rail motion.",
+  "",
+  "Peak coupling 45%",
+  16
+ ]
+]

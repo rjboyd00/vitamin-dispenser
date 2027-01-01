@@ -1,0 +1,356 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.13,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "far5",
+          "label": "Farxiga 5 mg",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        4511,
+        4512,
+        4513,
+        4514,
+        4515,
+        4516,
+        4517,
+        4518
+      ],
+      "turns": 5
+    },
+    {
+      "configs": [
+        {
+          "name": "R90.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.075,
+          "seat": 12.45,
+          "flare_z": 18.371,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.22,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "adderall",
+          "label": "Adderall 10 mg IR",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 4.65,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R90",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        4511,
+        4512,
+        4513,
+        4514,
+        4515,
+        4516,
+        4517,
+        4518
+      ],
+      "turns": 5
+    },
+    {
+      "configs": [
+        {
+          "name": "GEL.shelf.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              22
+            ],
+            [
+              -18.0,
+              28
+            ],
+            [
+              -21.5,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              31.5
+            ],
+            [
+              -6,
+              35
+            ],
+            [
+              -6,
+              37.3
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.75,
+          "seat": 13.02,
+          "flare_z": 18.5876,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 8.5,
+          "mass": 1.32,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "oil",
+          "label": "Fish oil",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 26.2,
+          "guide": true,
+          "lane": 26.65,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "GEL",
+          "chute": "shelf",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            26,
+            45
+          ]
+        },
+        {
+          "name": "GEL.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.75,
+          "seat": 13.02,
+          "flare_z": 18.5876,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 25.0,
+          "diameter": 8.5,
+          "mass": 1.32,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "oil",
+          "label": "Fish oil",
+          "thickness": 8.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 30,
+          "span": 26.2,
+          "guide": true,
+          "lane": 26.65,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "GEL",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        4511,
+        4512,
+        4513,
+        4514,
+        4515,
+        4516,
+        4517,
+        4518
+      ],
+      "turns": 2
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

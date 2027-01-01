@@ -1,0 +1,489 @@
+{
+  "configs": [
+    [
+      {
+        "name": "dedicated",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.125,
+        "seat": 14.35,
+        "flare_z": 19.093,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.25,
+        "guide": true,
+        "lane": 4.7,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      },
+      {
+        "name": "unguided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.125,
+        "seat": 14.35,
+        "flare_z": 19.093,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.25,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      },
+      {
+        "name": "covers9",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.125,
+        "seat": 14.35,
+        "flare_z": 19.093,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.25,
+        "guide": true,
+        "lane": 5.1,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      },
+      {
+        "name": "all9",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.075,
+        "seat": 12.45,
+        "flare_z": 18.371,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.65,
+        "guide": true,
+        "lane": 5.1,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      }
+    ],
+    [
+      {
+        "name": "dedicated",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.075,
+        "seat": 12.45,
+        "flare_z": 18.371,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 9.0,
+        "diameter": 9.0,
+        "mass": 0.22,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "adderall",
+        "label": "Adderall 10 mg IR",
+        "thickness": 3.6,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.65,
+        "guide": true,
+        "lane": 5.1,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      },
+      {
+        "name": "unguided",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.075,
+        "seat": 12.45,
+        "flare_z": 18.371,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 9.0,
+        "diameter": 9.0,
+        "mass": 0.22,
+        "mu": 0.3,
+        "step": 0.000125,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "adderall",
+        "label": "Adderall 10 mg IR",
+        "thickness": 3.6,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.65,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4,
+        "sealed": true
+      }
+    ]
+  ],
+  "seeds": [
+    2801,
+    2802,
+    2803,
+    2804,
+    2805,
+    2806,
+    2807,
+    2808,
+    2809,
+    2810
+  ],
+  "turns": 2,
+  "pack_step": 0.00025,
+  "capture": false,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8",
+  "ccd": 150
+}

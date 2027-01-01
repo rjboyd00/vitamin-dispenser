@@ -1,0 +1,5 @@
+file,solid_count,bottom_slot_mm,mouth_mm,throat_mm,neutral_rail_to_toe_y_mm,last_rail_inside_edge_z_mm,transfer_start_z_mm,transfer_end_z_mm,transfer_drop_mm,transfer_start_roof_z_mm,transfer_start_vertical_opening_mm,static_cover_bank_intersection_mm3
+twelve_neat_h24_261231_0031.step,12,2.8,10.06,9.75,3.05,26.13,27.2,24.0,3.2,43.7072,16.5072,0.3099366
+old_stock_h24_261231_0031.step,12,2.8,10.06,9.75,3.05,24.63,25.9799995,24.0,1.9799995,49.2072,23.2272005,0.0
+twelve_neat_h22_261231_0031.step,12,2.8,9.1,8.8499994,3.05,26.13,27.2,24.0,3.2,42.6461,15.4461,8.1906941
+old_stock_h22_261231_0031.step,12,2.8,9.1,8.8499994,3.05,24.63,25.9799995,24.0,1.9799995,48.1461,22.1661005,0.0

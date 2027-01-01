@@ -1,0 +1,9 @@
+form,drum,chute,commands,clean,stalls,timeouts,empty,multiple,flags,both,five,all_commands,all_clean,all_stalls,all_timeouts,all_empty,all_multiple,all_flags
+Hard capsules,A150,direct,24,4,17,0,1,0,14,3,0,31,7,20,0,1,0,17
+Hard capsules,A150,shelf,24,6,14,0,2,0,14,4,0,34,12,17,0,2,0,18
+Softgels,A222,direct,24,5,13,0,6,0,9,1,0,35,8,18,0,9,0,9
+Softgels,A222,shelf,24,14,5,0,3,0,6,8,0,43,23,7,0,11,0,9
+Fish oil,A222,direct,8,1,6,0,1,0,1,0,0,10,1,7,0,2,0,2
+Fish oil,A222,shelf,8,6,2,0,0,0,2,3,0,14,9,4,0,1,0,3
+Fish oil,GEL,direct,8,2,4,0,2,0,1,0,0,12,2,7,0,3,0,4
+Fish oil,GEL,shelf,8,6,0,0,2,0,0,3,0,16,10,2,0,4,0,2

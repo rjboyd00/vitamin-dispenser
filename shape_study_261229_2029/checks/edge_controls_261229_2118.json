@@ -1,0 +1,42 @@
+[
+  {
+    "design": "rails",
+    "start_normal": "Z",
+    "initial_overlap_mm": 0.0,
+    "exits": 1,
+    "status": "complete",
+    "pinch_ms": 0
+  },
+  {
+    "design": "coin",
+    "start_normal": "Y",
+    "initial_overlap_mm": 0.0,
+    "exits": 1,
+    "status": "complete",
+    "pinch_ms": 0
+  },
+  {
+    "design": "coin_ledge",
+    "start_normal": "Y",
+    "initial_overlap_mm": 0.0,
+    "exits": 1,
+    "status": "complete",
+    "pinch_ms": 0
+  },
+  {
+    "design": "edge",
+    "start_normal": "X",
+    "initial_overlap_mm": 0.0,
+    "exits": 1,
+    "status": "complete",
+    "pinch_ms": 0
+  },
+  {
+    "design": "relief",
+    "start_normal": "Z",
+    "initial_overlap_mm": 0.0,
+    "exits": 1,
+    "status": "complete",
+    "pinch_ms": 0
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "previous_run": {
+    "compared": 40,
+    "disagreement": [],
+    "keys": [
+      "start_count",
+      "status",
+      "drops",
+      "pinch50_ms",
+      "end"
+    ]
+  },
+  "screen_start_checks": 800,
+  "limits_mm": {
+    "24.6": [
+      {
+        "offset": -0.2,
+        "front_shoulder": 0.04999980926509906,
+        "rear_plate": 0.5999998092650962
+      },
+      {
+        "offset": 0,
+        "front_shoulder": 0.24999980926509835,
+        "rear_plate": 0.39999980926509693
+      },
+      {
+        "offset": 0.2,
+        "front_shoulder": 0.44999980926509764,
+        "rear_plate": 0.19999980926509586
+      }
+    ],
+    "23.4": [
+      {
+        "offset": -0.6,
+        "front_shoulder": 0.2500001907348288,
+        "rear_plate": 1.6000001907348267
+      },
+      {
+        "offset": 0,
+        "front_shoulder": 0.8500001907348285,
+        "rear_plate": 1.000000190734827
+      },
+      {
+        "offset": 0.6,
+        "front_shoulder": 1.450000190734828,
+        "rear_plate": 0.4000001907348274
+      }
+    ],
+    "22": [
+      {
+        "offset": -1.25,
+        "front_shoulder": 0.29999999999996696,
+        "rear_plate": 2.9499999999999655
+      },
+      {
+        "offset": 0,
+        "front_shoulder": 1.549999999999967,
+        "rear_plate": 1.6999999999999655
+      },
+      {
+        "offset": 1.25,
+        "front_shoulder": 2.799999999999967,
+        "rear_plate": 0.44999999999996554
+      }
+    ]
+  }
+}

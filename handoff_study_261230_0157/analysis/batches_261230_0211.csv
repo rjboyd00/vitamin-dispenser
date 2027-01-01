@@ -1,0 +1,9 @@
+batch,plans,starts,turns,source
+screen,164,984,984,results/screen_261230_0200/cycles_261230_0200.csv
+follow,15,270,529,results/follow_261230_0202/cycles_261230_0202.csv
+transition,72,432,432,results/transition_261230_0203/cycles_261230_0203.csv
+cross,12,216,414,results/cross_261230_0205/cycles_261230_0205.csv
+lip,48,288,554,results/lip_261230_0205/cycles_261230_0205.csv
+verify,6,288,1255,results/verify_261230_0207/cycles_261230_0207.csv
+sensitivity,28,336,643,results/sensitivity_261230_0209/cycles_261230_0209.csv
+relief,2,96,460,results/relief_261230_0210/cycles_261230_0210.csv

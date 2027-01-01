@@ -1,0 +1,514 @@
+{
+  "guided_far10": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.925
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.925
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 12.55,
+    "drum": "rotor_far10"
+  },
+  "edge_far10": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.45
+      ],
+      "triangles": 7368,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.45
+      ],
+      "triangles": 7368,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 5.5,
+    "drum": "edge_far10"
+  },
+  "guided_far5": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.825
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.825
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 8.75,
+    "drum": "rotor_far5"
+  },
+  "edge_far5": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.85
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.85
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 4.7,
+    "drum": "edge_far5"
+  },
+  "guided_zetia": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.325
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.325
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 9.75,
+    "drum": "rotor_zetia"
+  },
+  "edge_zetia": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.3
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        14.3
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 9.8,
+    "drum": "edge_zetia"
+  },
+  "guided_zoloft": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.375
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.375
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 11.65,
+    "drum": "rotor_zoloft"
+  },
+  "edge_zoloft": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.35
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.35
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 11.7,
+    "drum": "edge_zoloft"
+  },
+  "guided_adderall": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.875
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        13.875
+      ],
+      "triangles": 7370,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 10.65,
+    "drum": "rotor_adderall"
+  },
+  "edge_adderall": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.65
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        16.65
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 5.1,
+    "drum": "edge_adderall"
+  },
+  "guided_d3": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.875
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.875
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 12.65,
+    "drum": "rotor_d3"
+  },
+  "edge_d3": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.8
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        12.8
+      ],
+      "triangles": 7372,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 12.8,
+    "drum": "edge_d3"
+  },
+  "guided_multi": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        8.875
+      ],
+      "triangles": 7382,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        8.875
+      ],
+      "triangles": 7382,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 20.65,
+    "drum": "rotor_multi"
+  },
+  "edge_multi": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        8.85
+      ],
+      "triangles": 7382,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        8.85
+      ],
+      "triangles": 7382,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 20.7,
+    "drum": "edge_multi"
+  },
+  "guided_oil": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        5.875
+      ],
+      "triangles": 7376,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        5.875
+      ],
+      "triangles": 7376,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 26.65,
+    "drum": "rotor_oil"
+  },
+  "edge_oil": {
+    "front": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        5.8
+      ],
+      "triangles": 7376,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "rear": {
+      "pin_gap_mm": 0.05,
+      "min_wall_gap_mm": 0.25,
+      "min_swept_gap_mm": 0.6,
+      "bed_dimensions_mm": [
+        64.0,
+        83.0,
+        5.8
+      ],
+      "triangles": 7376,
+      "watertight": true,
+      "valid_volume": true,
+      "connected_components": 1
+    },
+    "inlet_mm": 26.8,
+    "drum": "edge_oil"
+  }
+}

@@ -1,0 +1,6236 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.1,
+          "diameter": 6.1,
+          "mass": 0.104,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp01",
+          "label": "Januvia 12.5 mg",
+          "thickness": 2.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 9.1,
+          "diameter": 3.8,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp02",
+          "label": "Januvia 25 mg",
+          "thickness": 2.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.5,
+          "diameter": 4.8,
+          "mass": 0.209,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp03",
+          "label": "Januvia 50 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.8,
+          "diameter": 9.8,
+          "mass": 0.416,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp04",
+          "label": "Januvia 100 mg",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp05",
+          "label": "Diovan 20 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp06",
+          "label": "Diovan 40 mg",
+          "thickness": 2.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.6,
+          "diameter": 8.6,
+          "mass": 0.21,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp07",
+          "label": "Diovan 80 mg",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A114.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 16.25,
+          "flare_z": 19.815,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 14.6,
+          "diameter": 5.8,
+          "mass": 0.41,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp08",
+          "label": "Diovan 160 mg",
+          "thickness": 5.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 16.2,
+          "guide": true,
+          "lane": 16.8,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A114",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.7,
+          "diameter": 6.7,
+          "mass": 0.105,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp09",
+          "label": "Tarlige 2.5 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.8,
+          "diameter": 5.7,
+          "mass": 0.208,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp10",
+          "label": "Tarlige 5 mg",
+          "thickness": 3.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 12.2,
+          "diameter": 6.5,
+          "mass": 0.311,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp11",
+          "label": "Tarlige 10 mg",
+          "thickness": 4.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.6,
+          "diameter": 6.6,
+          "mass": 0.09,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp12",
+          "label": "Tarlige OD 2.5 mg",
+          "thickness": 2.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.2,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp13",
+          "label": "Tarlige OD 10 mg",
+          "thickness": 4.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.5,
+          "mass": 0.129,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp14",
+          "label": "Seibule 25 mg",
+          "thickness": 2.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 12.0,
+          "diameter": 5.0,
+          "mass": 0.184,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp15",
+          "label": "Seibule 75 mg",
+          "thickness": 3.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 5.6,
+          "diameter": 5.6,
+          "mass": 0.09,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp16",
+          "label": "Evrenzo 20 mg",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.1,
+          "diameter": 8.1,
+          "mass": 0.21,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp17",
+          "label": "Evrenzo 50 mg",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 13.1,
+          "diameter": 7.0,
+          "mass": 0.42,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp18",
+          "label": "Evrenzo 100 mg",
+          "thickness": 5.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.6,
+          "diameter": 6.6,
+          "mass": 0.107,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp19",
+          "label": "Silodosin JG 2 mg",
+          "thickness": 3.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.2,
+          "diameter": 6.2,
+          "mass": 0.212,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp20",
+          "label": "Silodosin JG 4 mg",
+          "thickness": 3.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.5,
+          "diameter": 6.5,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp21",
+          "label": "Silodosin JG OD 2 mg",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 8.0,
+          "diameter": 8.0,
+          "mass": 0.2,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp22",
+          "label": "Silodosin JG OD 4 mg",
+          "thickness": 3.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.4,
+          "diameter": 6.4,
+          "mass": 0.104,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp23",
+          "label": "Urief 2 mg",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.0,
+          "diameter": 6.0,
+          "mass": 0.208,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp24",
+          "label": "Urief 4 mg",
+          "thickness": 3.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 6.4,
+          "diameter": 6.4,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp25",
+          "label": "Urief OD 2 mg",
+          "thickness": 3.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 5.1,
+          "diameter": 5.1,
+          "mass": 0.0515,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp26",
+          "label": "Tenapanor KH701 5 mg",
+          "thickness": 2.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.3,
+          "diameter": 4.8,
+          "mass": 0.103,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp27",
+          "label": "Tenapanor KH702 10 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.4,
+          "diameter": 6.0,
+          "mass": 0.206,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp28",
+          "label": "Tenapanor KH703 20 mg",
+          "thickness": 4.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.9,
+          "diameter": 6.9,
+          "mass": 0.309,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp29",
+          "label": "Tenapanor KH704 30 mg",
+          "thickness": 4.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.13,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp30",
+          "label": "Forxiga 5 mg",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "diamond",
+          "length": 10.9,
+          "diameter": 7.9,
+          "mass": 0.26,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp31",
+          "label": "Forxiga 10 mg",
+          "thickness": 4.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "R71.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.125,
+          "seat": 14.35,
+          "flare_z": 19.093,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 8.1,
+          "diameter": 4.1,
+          "mass": 0.1,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp32",
+          "label": "Zetia EZ10 10 mg",
+          "thickness": 2.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 4.25,
+          "guide": true,
+          "lane": 5.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "R71",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 18.0,
+          "diameter": 6.0,
+          "mass": 0.28,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp33",
+          "label": "Prazaxa 75 mg",
+          "thickness": 6.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 19.0,
+          "diameter": 7.0,
+          "mass": 0.39,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp34",
+          "label": "Prazaxa 110 mg",
+          "thickness": 7.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A114.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 16.25,
+          "flare_z": 19.815,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 14.5,
+          "diameter": 5.3,
+          "mass": 0.14,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp35",
+          "label": "Tasigna 50 mg",
+          "thickness": 5.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 16.2,
+          "guide": true,
+          "lane": 16.8,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A114",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 19.4,
+          "diameter": 6.7,
+          "mass": 0.38,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp36",
+          "label": "Tasigna 150 mg",
+          "thickness": 6.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 17.7,
+          "diameter": 6.3,
+          "mass": 0.309,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp37",
+          "label": "Diltiazem Towa 100 mg",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.8,
+          "diameter": 7.6,
+          "mass": 0.594,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp38",
+          "label": "Diltiazem Towa 200 mg",
+          "thickness": 7.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 9.5,
+          "diameter": 6.3,
+          "mass": 0.25,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp39",
+          "label": "Nifedipine Sawai 5 mg",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 18.4,
+          "diameter": 6.9,
+          "mass": 0.66,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp40",
+          "label": "Nifedipine Sawai 10 mg",
+          "thickness": 6.9,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.257,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp41",
+          "label": "Jardiance 10 mg",
+          "thickness": 3.65,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U061.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.74,
+          "seat": 9.35,
+          "flare_z": 17.192999999999998,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 11.1,
+          "diameter": 5.6,
+          "mass": 0.206,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp42",
+          "label": "Jardiance 25 mg",
+          "thickness": 3.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U061",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.2815,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp43",
+          "label": "Metformin Nipro 250 mg",
+          "thickness": 4.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 16.1,
+          "diameter": 7.7,
+          "mass": 0.561,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp44",
+          "label": "Metformin Nipro 500 mg",
+          "thickness": 5.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.2,
+          "diameter": 9.2,
+          "mass": 0.28695,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp45",
+          "label": "Metformin Meiji 250 mg",
+          "thickness": 4.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 15.9,
+          "diameter": 7.4,
+          "mass": 0.5673,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp46",
+          "label": "Metformin Meiji 500 mg",
+          "thickness": 5.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 18.7,
+          "diameter": 7.4,
+          "mass": 0.6965,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp47",
+          "label": "Valaciclovir YD 500 mg",
+          "thickness": 6.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 18.5,
+          "diameter": 7.5,
+          "mass": 0.7,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp48",
+          "label": "Valaciclovir NPI 500 mg",
+          "thickness": 6.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 17.6,
+          "diameter": 8.2,
+          "mass": 0.728,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp49",
+          "label": "Valaciclovir Towa 500 mg",
+          "thickness": 6.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.1,
+          "diameter": 9.1,
+          "mass": 0.272,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp50",
+          "label": "Metformin JG 250 mg",
+          "thickness": 4.3,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 15.6,
+          "diameter": 7.1,
+          "mass": 0.541,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp51",
+          "label": "Metformin JG 500 mg",
+          "thickness": 5.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A114.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 16.25,
+          "flare_z": 19.815,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 13.7,
+          "diameter": 8.7,
+          "mass": 0.565,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "jp52",
+          "label": "Metformin Sanwa 500 mg",
+          "thickness": 6.1,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 16.2,
+          "guide": true,
+          "lane": 16.8,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A114",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.49,
+          "diameter": 7.44,
+          "mass": 0.49675,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BA1",
+          "label": "Beetroot A1",
+          "thickness": 7.44,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.4,
+          "diameter": 7.48,
+          "mass": 0.49005,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BB1",
+          "label": "Beetroot B1",
+          "thickness": 7.48,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.62,
+          "diameter": 7.57,
+          "mass": 0.60805,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BC1",
+          "label": "Beetroot C1",
+          "thickness": 7.57,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 20.74,
+          "diameter": 6.7,
+          "mass": 0.3881,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BD1",
+          "label": "Beetroot D1",
+          "thickness": 6.7,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 23.52,
+          "diameter": 8.34,
+          "mass": 0.7353,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BE1",
+          "label": "Beetroot E1",
+          "thickness": 8.34,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.69,
+          "diameter": 7.49,
+          "mass": 0.60196,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BF1",
+          "label": "Beetroot F1",
+          "thickness": 7.49,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 23.13,
+          "diameter": 8.4,
+          "mass": 0.8325499999999999,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BG1",
+          "label": "Beetroot G1",
+          "thickness": 8.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.22,
+          "diameter": 7.47,
+          "mass": 0.6347999999999999,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BH1",
+          "label": "Beetroot H1",
+          "thickness": 7.47,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 23.06,
+          "diameter": 8.34,
+          "mass": 0.75014,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BI1",
+          "label": "Beetroot I1",
+          "thickness": 8.34,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 23.31,
+          "diameter": 8.35,
+          "mass": 0.7197,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BJ1",
+          "label": "Beetroot J1",
+          "thickness": 8.35,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 23.39,
+          "diameter": 8.34,
+          "mass": 0.74852,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BK1",
+          "label": "Beetroot K1",
+          "thickness": 8.34,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "capsule",
+          "length": 21.02,
+          "diameter": 7.51,
+          "mass": 0.38265,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BL1",
+          "label": "Beetroot L1",
+          "thickness": 7.51,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U071.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 6.1,
+          "seat": 10.35,
+          "flare_z": 17.573,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 11.19,
+          "diameter": 11.19,
+          "mass": 0.54765,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BM1",
+          "label": "Beetroot M1",
+          "thickness": 5.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 6.95,
+          "guide": true,
+          "lane": 7.5,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U071",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U071.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 6.1,
+          "seat": 10.35,
+          "flare_z": 17.573,
+          "flare": 0.85,
+          "shape": "flat",
+          "length": 12.12,
+          "diameter": 12.12,
+          "mass": 0.67115,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BN1",
+          "label": "Beetroot N1",
+          "thickness": 4.84,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 6.95,
+          "guide": true,
+          "lane": 7.5,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U071",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 19.09,
+          "diameter": 9.19,
+          "mass": 1.03345,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BO1",
+          "label": "Beetroot O1",
+          "thickness": 7.17,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.13,
+          "diameter": 9.13,
+          "mass": 0.35233,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BP1",
+          "label": "Beetroot P1",
+          "thickness": 4.71,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "oval",
+          "length": 17.17,
+          "diameter": 8.6,
+          "mass": 0.7252799999999999,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BQ1",
+          "label": "Beetroot Q1",
+          "thickness": 6.01,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U071.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 6.1,
+          "seat": 10.35,
+          "flare_z": 17.573,
+          "flare": 0.85,
+          "shape": "flat",
+          "length": 12.09,
+          "diameter": 12.09,
+          "mass": 0.65315,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BR1",
+          "label": "Beetroot R1",
+          "thickness": 4.78,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 6.95,
+          "guide": true,
+          "lane": 7.5,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U071",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A138.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.8,
+          "seat": 15.5,
+          "flare_z": 19.53,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 18.46,
+          "diameter": 9.66,
+          "mass": 1.0638800000000002,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BS1",
+          "label": "Beetroot S1",
+          "thickness": 6.47,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 18.15,
+          "guide": true,
+          "lane": 18.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A138",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.15,
+          "diameter": 9.15,
+          "mass": 0.35528,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BT1",
+          "label": "Beetroot T1",
+          "thickness": 4.8,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "A150.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 3.825,
+          "seat": 14.75,
+          "flare_z": 19.245,
+          "flare": 0.85,
+          "shape": "oval",
+          "length": 22.91,
+          "diameter": 9.92,
+          "mass": 1.52894,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BU1",
+          "label": "Beetroot U1",
+          "thickness": 8.45,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 19.65,
+          "guide": true,
+          "lane": 20.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "A150",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": false
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U051.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.1,
+          "seat": 12.35,
+          "flare_z": 18.333,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.14,
+          "diameter": 9.14,
+          "mass": 0.35388,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BW1",
+          "label": "Beetroot W1",
+          "thickness": 4.69,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.55,
+          "guide": true,
+          "lane": 6.1,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U051",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    },
+    {
+      "configs": [
+        {
+          "name": "U071.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 6.1,
+          "seat": 10.35,
+          "flare_z": 17.573,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 11.17,
+          "diameter": 11.17,
+          "mass": 0.8124199999999999,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "BY1",
+          "label": "Beetroot Y1",
+          "thickness": 6.48,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 6.95,
+          "guide": true,
+          "lane": 7.5,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "U071",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ],
+          "eligible": true
+        }
+      ],
+      "seeds": [
+        4301,
+        4302,
+        4303
+      ],
+      "turns": 1
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

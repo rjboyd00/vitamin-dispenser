@@ -1,0 +1,448 @@
+{
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "protocol": "Nominal fixture, gravity, no shaker. Single items settle in the matched pocket with rails. Start at 0 degrees with the matched long dwell, move to 180 degrees, pause 130 ms, then return to 360 degrees. Count each distinct center below z=-32 mm once. Tray retention is not a criterion. Paired starts are deliberate challenges.",
+  "limits": "A prepared start can demonstrate a failure mode. Its frequency in randomly filled bottles requires a different test. Contact forces do not predict shell damage.",
+  "singly_aligned": [
+    {
+      "shape": "long",
+      "fixture": "rails",
+      "step_s": 0.00025,
+      "vertical_halfheight_mm": 4.28,
+      "center_after_settle_mm": 17.386647790107354,
+      "weight_check": {
+        "weight_N": 0.007847999999999999,
+        "mean_reaction_N": 0.007848000000000027,
+        "relative_error": 3.552713678800501e-15,
+        "mean_steps": 100,
+        "min_N": 0.007847999999987445,
+        "max_N": 0.00784800000002716
+      },
+      "cycle": {
+        "initial_xyz_mm": [
+          [
+            0.0,
+            0.0,
+            17.51
+          ]
+        ],
+        "initial_contacts": 0,
+        "status": "complete",
+        "angle_deg": 359.8883,
+        "exits": [
+          0
+        ],
+        "end_xyz_mm": [
+          [
+            -67.45279,
+            -1.20738,
+            -47.72086
+          ]
+        ],
+        "max_overlap_mm": 0.3798,
+        "opposed_0p5N_ms": 0,
+        "load_margin_mm": 0.8317,
+        "axis_error_deg": 0.0
+      }
+    },
+    {
+      "shape": "short",
+      "fixture": "rails",
+      "step_s": 0.00025,
+      "vertical_halfheight_mm": 3.9,
+      "center_after_settle_mm": 17.5742430578027,
+      "weight_check": {
+        "weight_N": 0.0045126,
+        "mean_reaction_N": 0.004512600000000017,
+        "relative_error": 3.552713678800501e-15,
+        "mean_steps": 100,
+        "min_N": 0.0045125999999814865,
+        "max_N": 0.004512600000017414
+      },
+      "cycle": {
+        "initial_xyz_mm": [
+          [
+            0.0,
+            0.0,
+            17.7
+          ]
+        ],
+        "initial_contacts": 0,
+        "status": "complete",
+        "angle_deg": 359.8883,
+        "exits": [
+          0
+        ],
+        "end_xyz_mm": [
+          [
+            -43.60997,
+            62.30356,
+            -48.10086
+          ]
+        ],
+        "max_overlap_mm": 0.4082,
+        "opposed_0p5N_ms": 0,
+        "load_margin_mm": 1.0241,
+        "axis_error_deg": 0.0
+      }
+    },
+    {
+      "shape": "oval",
+      "fixture": "rails",
+      "step_s": 0.00025,
+      "vertical_halfheight_mm": 3.5,
+      "center_after_settle_mm": 17.44828420729792,
+      "weight_check": {
+        "weight_N": 0.006866999999999999,
+        "mean_reaction_N": 0.006866999964975199,
+        "relative_error": 5.100451394568495e-09,
+        "mean_steps": 100,
+        "min_N": 0.006866999299693669,
+        "max_N": 0.006867004105024148
+      },
+      "cycle": {
+        "initial_xyz_mm": [
+          [
+            0.0,
+            0.0,
+            17.6
+          ]
+        ],
+        "initial_contacts": 0,
+        "status": "complete",
+        "angle_deg": 359.8883,
+        "exits": [
+          0
+        ],
+        "end_xyz_mm": [
+          [
+            -1.81017,
+            0.62603,
+            -47.38843
+          ]
+        ],
+        "max_overlap_mm": 0.4131,
+        "opposed_0p5N_ms": 0,
+        "load_margin_mm": 1.5501,
+        "axis_error_deg": 0.0
+      }
+    },
+    {
+      "shape": "disc",
+      "fixture": "rails",
+      "step_s": 0.00025,
+      "vertical_halfheight_mm": 3.25,
+      "center_after_settle_mm": 17.599568187886284,
+      "weight_check": {
+        "weight_N": 0.0073574999999999995,
+        "mean_reaction_N": 0.007357505003700883,
+        "relative_error": 6.800816694241263e-07,
+        "mean_steps": 100,
+        "min_N": 0.007352052527356476,
+        "max_N": 0.0073617775687016595
+      },
+      "cycle": {
+        "initial_xyz_mm": [
+          [
+            0.0,
+            0.0,
+            17.75
+          ]
+        ],
+        "initial_contacts": 0,
+        "status": "complete",
+        "angle_deg": 359.8883,
+        "exits": [
+          0
+        ],
+        "end_xyz_mm": [
+          [
+            2.86882,
+            -0.05533,
+            -46.40086
+          ]
+        ],
+        "max_overlap_mm": 0.3164,
+        "opposed_0p5N_ms": 0,
+        "load_margin_mm": 0.9105,
+        "axis_error_deg": 0.0
+      }
+    }
+  ],
+  "short_pair_challenges": [
+    {
+      "fixture": "reference",
+      "layout": "seated",
+      "slot_mm": 24.6,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          -5.65,
+          17.33
+        ],
+        [
+          0.0,
+          5.65,
+          17.33
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8883,
+      "exits": [
+        0,
+        1
+      ],
+      "end_xyz_mm": [
+        [
+          -38.54096,
+          -77.6701,
+          -64.17784
+        ],
+        [
+          -77.68897,
+          8.13784,
+          -63.43413
+        ]
+      ],
+      "max_overlap_mm": 0.4082,
+      "opposed_0p5N_ms": 0,
+      "load_margin_mm": 1.3942,
+      "axis_error_deg": 0.0
+    },
+    {
+      "fixture": "reference",
+      "layout": "above",
+      "slot_mm": 24.6,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          -5.65,
+          26.05
+        ],
+        [
+          0.0,
+          5.65,
+          26.05
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8883,
+      "exits": [
+        0,
+        1
+      ],
+      "end_xyz_mm": [
+        [
+          -68.56353,
+          -1.68947,
+          -48.10086
+        ],
+        [
+          -69.93548,
+          12.74025,
+          -48.10086
+        ]
+      ],
+      "max_overlap_mm": 0.3976,
+      "opposed_0p5N_ms": 0,
+      "load_margin_mm": 1.3942,
+      "axis_error_deg": 0.0
+    },
+    {
+      "fixture": "pocket",
+      "layout": "above",
+      "slot_mm": 12.5,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          -5.65,
+          26.05
+        ],
+        [
+          0.0,
+          5.65,
+          26.05
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8863,
+      "exits": [],
+      "end_xyz_mm": [
+        [
+          1.44434,
+          -5.56692,
+          25.83574
+        ],
+        [
+          1.4241,
+          5.42819,
+          25.83194
+        ]
+      ],
+      "max_overlap_mm": 0.0195,
+      "opposed_0p5N_ms": 0,
+      "load_margin_mm": -7.3621,
+      "axis_error_deg": 3.541
+    },
+    {
+      "fixture": "reference",
+      "layout": "stacked",
+      "slot_mm": 24.6,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          0.0,
+          17.33
+        ],
+        [
+          0.0,
+          0.0,
+          25.33
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8881,
+      "exits": [
+        0
+      ],
+      "end_xyz_mm": [
+        [
+          -70.60252,
+          -0.43795,
+          -48.1474
+        ],
+        [
+          -0.60673,
+          0.00087,
+          17.38568
+        ]
+      ],
+      "max_overlap_mm": 0.3943,
+      "opposed_0p5N_ms": 1,
+      "load_margin_mm": 1.3923,
+      "axis_error_deg": 0.0
+    },
+    {
+      "fixture": "pocket",
+      "layout": "stacked",
+      "slot_mm": 12.5,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          0.0,
+          17.7
+        ],
+        [
+          0.0,
+          0.0,
+          25.7
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8855,
+      "exits": [
+        0
+      ],
+      "end_xyz_mm": [
+        [
+          -69.92882,
+          -1.95127,
+          -48.10086
+        ],
+        [
+          -0.14712,
+          -0.09287,
+          17.52113
+        ]
+      ],
+      "max_overlap_mm": 0.3772,
+      "opposed_0p5N_ms": 0,
+      "load_margin_mm": 1.0184,
+      "axis_error_deg": 0.05
+    },
+    {
+      "fixture": "rails",
+      "layout": "stacked",
+      "slot_mm": 12.5,
+      "initial_xyz_mm": [
+        [
+          0.0,
+          0.0,
+          17.7
+        ],
+        [
+          0.0,
+          0.0,
+          25.7
+        ]
+      ],
+      "initial_contacts": 0,
+      "status": "complete",
+      "angle_deg": 359.8855,
+      "exits": [
+        0
+      ],
+      "end_xyz_mm": [
+        [
+          -69.92882,
+          -1.95127,
+          -48.10086
+        ],
+        [
+          -0.14712,
+          -0.09287,
+          17.52113
+        ]
+      ],
+      "max_overlap_mm": 0.3772,
+      "opposed_0p5N_ms": 0,
+      "load_margin_mm": 1.0184,
+      "axis_error_deg": 0.05
+    }
+  ],
+  "packing": [
+    {
+      "shape": "long",
+      "seed": 1907,
+      "inserted": 25,
+      "initial_contacts": 0,
+      "retained": 19,
+      "highest_point_mm": 106.13635639856618,
+      "settled_overlap_mm": 0.018365354199664452
+    },
+    {
+      "shape": "short",
+      "seed": 1907,
+      "inserted": 69,
+      "initial_contacts": 0,
+      "retained": 67,
+      "highest_point_mm": 106.21369078309293,
+      "settled_overlap_mm": 0.027084825343879793
+    },
+    {
+      "shape": "oval",
+      "seed": 1907,
+      "inserted": 50,
+      "initial_contacts": 0,
+      "retained": 44,
+      "highest_point_mm": 107.87563506383248,
+      "settled_overlap_mm": 0.022332077799494678
+    },
+    {
+      "shape": "disc",
+      "seed": 1907,
+      "inserted": 47,
+      "initial_contacts": 0,
+      "retained": 34,
+      "highest_point_mm": 107.74046565463269,
+      "settled_overlap_mm": 0.019267807894767813
+    }
+  ],
+  "warnings": [],
+  "ccd_iterations": 150
+}

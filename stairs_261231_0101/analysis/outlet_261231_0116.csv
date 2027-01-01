@@ -1,0 +1,4 @@
+design,starts,passed,strict,clean,turns,exit,miss,far,anyfar,wide,bare,mid,near,partial,deep,recurrent,first9,first20,n9,n20,feed,pinch,press,flags,stop,multi,over,both,ordered,peak,raw5,supply_clear,retained_change,lip,stall,pending,anylip,unattempted,seated,planned
+r_sync14,72,45,41,275,358,277,80,43,15,17,0,31,2,4,3,0,64,71,411,507,3,1,4,4,1,0,10,11,45,0.5431,46,52,0,4,1,0,4,2,275,360
+r_sync14_flush,72,35,25,258,353,269,81,39,16,20,0,32,6,4,3,0,68,71,412,502,12,2,14,15,3,0,19,28,35,1.1703,42,50,0,4,3,0,4,7,257,360
+r_sync14_30,72,48,46,299,360,328,32,19,7,11,0,10,2,1,1,0,70,72,494,594,13,0,13,29,0,0,10,17,48,1.0408,61,65,0,1,0,0,1,0,299,360

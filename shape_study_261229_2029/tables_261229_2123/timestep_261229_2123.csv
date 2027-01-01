@@ -1,0 +1,11 @@
+study,pill,design,n,coarse_clean,fine_clean,changed_outcome,changed_clean,changed_warning,fine_multi
+fine,long,reference,8,6,6,0,0,1,0
+fine,long,offset,8,0,2,5,2,2,0
+fine,short,reference,8,0,0,2,0,4,2
+fine,short,rails,8,6,6,4,4,4,0
+fine,oval,reference,8,3,0,3,3,3,0
+fine,oval,pocket,8,5,5,5,4,4,0
+fine,disc,reference,8,0,0,0,0,2,0
+fine,disc,rails,8,0,0,3,0,0,0
+roundfine,disc,rails,8,0,0,3,0,2,0
+roundfine,disc,coin_ledge,8,2,5,5,5,0,0

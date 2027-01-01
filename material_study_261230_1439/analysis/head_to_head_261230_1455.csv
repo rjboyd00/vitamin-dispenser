@@ -1,0 +1,5 @@
+baseline,candidate,batch,metric,starts,up,down,pp,low,high
+all_smooth,low23,extended,passed,96,25,21,4.167,-8.333,17.708
+all_smooth,low23,extended,stall,96,7,17,-10.417,-19.792,-1.042
+all_smooth,low23,extended,dry,96,28,23,5.208,-4.167,14.609
+all_smooth,low23,extended,repeat_empty,96,27,24,3.125,-6.25,12.5

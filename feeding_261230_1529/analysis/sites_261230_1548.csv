@@ -1,0 +1,9 @@
+case,site,n,repeated,quiet,yaw_over_45,roof,throat,pair
+low23,covered,26,11,13,0,25,0,1
+low23,entrance,58,21,3,12,21,0,37
+low23,partial,48,31,25,0,8,40,0
+low23,hopper,36,12,0,0,25,0,11
+all_smooth,entrance,76,32,6,15,39,0,37
+all_smooth,hopper,23,7,0,0,16,0,7
+all_smooth,partial,35,21,19,0,9,26,0
+all_smooth,covered,12,6,5,0,11,0,1

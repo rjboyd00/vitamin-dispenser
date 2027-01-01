@@ -1,0 +1,546 @@
+{
+  "seed": 3014,
+  "config": {
+    "name": "O.direct.30",
+    "left": [
+      [
+        -8.2,
+        0
+      ],
+      [
+        -8.2,
+        23
+      ],
+      [
+        -17.0,
+        52
+      ]
+    ],
+    "right": [
+      [
+        5.7,
+        0
+      ],
+      [
+        5.7,
+        26
+      ],
+      [
+        15.0,
+        52
+      ]
+    ],
+    "paddle": null,
+    "paddle_y": 0,
+    "r": 2.325,
+    "seat": 17.05,
+    "flare_z": 20.05,
+    "flare": 0.85,
+    "shape": "bevel",
+    "length": 8.1,
+    "diameter": 4.1,
+    "mass": 0.1,
+    "mu": 0.3,
+    "step": 0.00025,
+    "torque": 0.012,
+    "omega": 4.2,
+    "initial": -65,
+    "dwell": 0.56,
+    "shake": 1.9,
+    "side": 1,
+    "axis": 1,
+    "freq": 18,
+    "cutoff": 0.38,
+    "pill": "zetia",
+    "label": "Zetia 10 mg",
+    "thickness": 2.6,
+    "ccd": 150,
+    "iterations": 50,
+    "fill": 16,
+    "span": 11.25,
+    "guide": true,
+    "lane": 11.9,
+    "flat": true,
+    "body_width": 29.6,
+    "gap": 30.4,
+    "drum": "O",
+    "chute": "direct",
+    "tilt": 30.0,
+    "sealed": true,
+    "taper": [
+      28,
+      50
+    ]
+  },
+  "engine": "4.2.0",
+  "runs": [
+    {
+      "tag": "pilot",
+      "pill": "zetia",
+      "design": "O.direct.30",
+      "seed": 3014,
+      "turn": 1,
+      "pieces": 16,
+      "stock": 16,
+      "drops": 2,
+      "status": "complete",
+      "exits": "1 8",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "rotor_overlap_mm": 0.18239,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.2708,
+      "initial_overlap_mm": 0.00175,
+      "start": 0.48,
+      "pause": 0.77375,
+      "end": 2.73925,
+      "start_signature": "2997b864f7de0fb1bc00eea670067d66fe95a0ce68f51a6b68c0e33874c4f624",
+      "pause_signature": "c671e020113d63a3bce0a4469c9785e0d9b986f0ced219535a1b1969258fb58a",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 1,
+      "margin_mm": 2.7421,
+      "center_z": 18.347,
+      "axis_error_deg": 0.048,
+      "chute_txyz": "{\"1\": [2.084, 0.71502, 3.04962, -29.03633], \"8\": [2.072, 2.28691, 3.45395, -29.03973]}",
+      "batch_limit_samples": 0,
+      "batch_samples": 2680,
+      "warnings": ""
+    },
+    {
+      "tag": "full_half",
+      "pill": "zetia",
+      "design": "O.direct.30",
+      "seed": 3014,
+      "turn": 1,
+      "pieces": 16,
+      "stock": 16,
+      "drops": 0,
+      "status": "stall",
+      "exits": "",
+      "pinch_ms": 18,
+      "light_ms": 181,
+      "heavy_ms": 0,
+      "rotor_overlap_mm": 0.23821,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.8732,
+      "max_overlap_mm": 0.5653,
+      "initial_overlap_mm": 0.00175,
+      "start": 0.48,
+      "pause": 0.774,
+      "end": 1.617625,
+      "start_signature": "2997b864f7de0fb1bc00eea670067d66fe95a0ce68f51a6b68c0e33874c4f624",
+      "pause_signature": "a000608ca891b95ab2236870d1b1fdaee0d8dad97e3488d73925983c6a37be1a",
+      "start_step": 0.000125,
+      "turn_step": 0.000125,
+      "candidate": 8,
+      "margin_mm": -1.9362,
+      "center_z": 20.738,
+      "axis_error_deg": 51.575,
+      "chute_txyz": "{}",
+      "batch_limit_samples": 0,
+      "batch_samples": 1604,
+      "warnings": ""
+    },
+    {
+      "tag": "full_quarter",
+      "pill": "zetia",
+      "design": "O.direct.30",
+      "seed": 3014,
+      "turn": 1,
+      "pieces": 16,
+      "stock": 16,
+      "drops": 0,
+      "status": "stall",
+      "exits": "",
+      "pinch_ms": 164,
+      "light_ms": 196,
+      "heavy_ms": 0,
+      "rotor_overlap_mm": 0.20706,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.9687,
+      "max_overlap_mm": 0.5546,
+      "initial_overlap_mm": 0.00175,
+      "start": 0.48,
+      "pause": 0.77325,
+      "end": 1.553625,
+      "start_signature": "2997b864f7de0fb1bc00eea670067d66fe95a0ce68f51a6b68c0e33874c4f624",
+      "pause_signature": "5a328d38e63d9163a0370d951f7f3a16f7b96f735fb4992a2cec1fa991357ff5",
+      "start_step": 6.25e-05,
+      "turn_step": 6.25e-05,
+      "candidate": 1,
+      "margin_mm": -2.4507,
+      "center_z": 20.988,
+      "axis_error_deg": 89.965,
+      "chute_txyz": "{}",
+      "batch_limit_samples": 0,
+      "batch_samples": 1512,
+      "warnings": ""
+    },
+    {
+      "tag": "carry_half",
+      "pill": "zetia",
+      "design": "O.direct.30",
+      "seed": 3014,
+      "turn": 1,
+      "pieces": 16,
+      "stock": 16,
+      "drops": 2,
+      "status": "complete",
+      "exits": "1 8",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "rotor_overlap_mm": 0.18239,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.3222,
+      "initial_overlap_mm": 0.00175,
+      "start": 0.48,
+      "pause": 0.77375,
+      "end": 2.739125,
+      "start_signature": "2997b864f7de0fb1bc00eea670067d66fe95a0ce68f51a6b68c0e33874c4f624",
+      "pause_signature": "c671e020113d63a3bce0a4469c9785e0d9b986f0ced219535a1b1969258fb58a",
+      "start_step": 0.00025,
+      "turn_step": 0.000125,
+      "candidate": 1,
+      "margin_mm": 2.7421,
+      "center_z": 18.347,
+      "axis_error_deg": 0.048,
+      "chute_txyz": "{\"1\": [2.084, 0.76485, 3.06412, -29.2629], \"8\": [2.073, 2.18937, 3.56371, -29.328]}",
+      "batch_limit_samples": 0,
+      "batch_samples": 2677,
+      "warnings": ""
+    },
+    {
+      "tag": "carry_quarter",
+      "pill": "zetia",
+      "design": "O.direct.30",
+      "seed": 3014,
+      "turn": 1,
+      "pieces": 16,
+      "stock": 16,
+      "drops": 2,
+      "status": "complete",
+      "exits": "1 8",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "rotor_overlap_mm": 0.18239,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.3314,
+      "initial_overlap_mm": 0.00175,
+      "start": 0.48,
+      "pause": 0.77375,
+      "end": 2.7385,
+      "start_signature": "2997b864f7de0fb1bc00eea670067d66fe95a0ce68f51a6b68c0e33874c4f624",
+      "pause_signature": "c671e020113d63a3bce0a4469c9785e0d9b986f0ced219535a1b1969258fb58a",
+      "start_step": 0.00025,
+      "turn_step": 6.25e-05,
+      "candidate": 1,
+      "margin_mm": 2.7421,
+      "center_z": 18.347,
+      "axis_error_deg": 0.048,
+      "chute_txyz": "{\"1\": [2.084, 0.86713, 2.95548, -29.00535], \"8\": [2.072, 2.21567, 3.44272, -29.06435]}",
+      "batch_limit_samples": 0,
+      "batch_samples": 2676,
+      "warnings": ""
+    }
+  ],
+  "matched_fields": 32,
+  "geometry": {
+    "carry_45_110_minimum_margins": [
+      [
+        -0.00064,
+        -0.00106,
+        -0.01435,
+        2.7086
+      ],
+      [
+        2.59899,
+        -0.00157,
+        -0.00384,
+        -0.00094
+      ]
+    ],
+    "margin_key": [
+      "floor",
+      "axial",
+      "side",
+      "nominal_bore"
+    ],
+    "times": {
+      "1": {
+        "center_below_-29": 2.084,
+        "whole_mesh_below_-31": 2.095,
+        "center_below_-32": 2.09075,
+        "max_abs_x_below_-22_to_-31": 4.39084,
+        "max_abs_y_below_-22_to_-31": 7.97244
+      },
+      "8": {
+        "center_below_-29": 2.072,
+        "whole_mesh_below_-31": 2.08275,
+        "center_below_-32": 2.0795,
+        "max_abs_x_below_-22_to_-31": 6.54337,
+        "max_abs_y_below_-22_to_-31": 8.49072
+      }
+    },
+    "samples": [
+      {
+        "angle_deg": 0.0006,
+        "t": 1.33375,
+        "center": [
+          [
+            0.0072,
+            1.3448,
+            18.3468
+          ],
+          [
+            -0.047,
+            1.0383,
+            20.9408
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.007,
+            1.3448,
+            18.3468
+          ],
+          [
+            -0.0473,
+            1.0383,
+            20.9408
+          ]
+        ],
+        "margins": [
+          [
+            -0.00476,
+            0.27235,
+            0.00066,
+            2.74211
+          ],
+          [
+            2.5877,
+            0.55564,
+            0.04047,
+            0.16551
+          ]
+        ]
+      },
+      {
+        "angle_deg": 44.9886,
+        "t": 1.52425,
+        "center": [
+          [
+            13.0357,
+            1.5947,
+            12.9153
+          ],
+          [
+            14.899,
+            1.5878,
+            14.7288
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.0888,
+            1.5947,
+            18.3501
+          ],
+          [
+            0.1245,
+            1.5878,
+            20.95
+          ]
+        ],
+        "margins": [
+          [
+            2e-05,
+            -0.00015,
+            -0.00025,
+            2.73781
+          ],
+          [
+            2.5998,
+            -0.00039,
+            -0.00014,
+            0.1507
+          ]
+        ]
+      },
+      {
+        "angle_deg": 89.9801,
+        "t": 1.7115,
+        "center": [
+          [
+            18.36,
+            1.5754,
+            -0.269
+          ],
+          [
+            21.0328,
+            1.5812,
+            -0.1956
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.2754,
+            1.5754,
+            18.3599
+          ],
+          [
+            0.2029,
+            1.5812,
+            21.0327
+          ]
+        ],
+        "margins": [
+          [
+            0.0096,
+            -0.00045,
+            -0.0005,
+            2.72584
+          ],
+          [
+            2.61258,
+            -6e-05,
+            0.00063,
+            0.03357
+          ]
+        ]
+      },
+      {
+        "angle_deg": 109.9816,
+        "t": 1.79475,
+        "center": [
+          [
+            17.1771,
+            1.5754,
+            -6.5386
+          ],
+          [
+            19.6894,
+            1.5758,
+            -7.4918
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.2753,
+            1.5754,
+            18.3774
+          ],
+          [
+            0.3126,
+            1.5758,
+            21.0643
+          ]
+        ],
+        "margins": [
+          [
+            0.02624,
+            -0.00065,
+            -0.00062,
+            2.7086
+          ],
+          [
+            2.64399,
+            -0.001,
+            -0.0007,
+            0.01668
+          ]
+        ]
+      },
+      {
+        "angle_deg": 135.0203,
+        "t": 1.899,
+        "center": [
+          [
+            12.876,
+            1.5737,
+            -13.2708
+          ],
+          [
+            14.6922,
+            1.5741,
+            -15.1378
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.2726,
+            1.5737,
+            18.4887
+          ],
+          [
+            0.3076,
+            1.5741,
+            21.0931
+          ]
+        ],
+        "margins": [
+          [
+            0.12845,
+            -0.00069,
+            -0.00053,
+            2.59917
+          ],
+          [
+            2.72889,
+            -0.00082,
+            -0.0007,
+            0.00975
+          ]
+        ]
+      },
+      {
+        "angle_deg": 159.9833,
+        "t": 2.003,
+        "center": [
+          [
+            6.1182,
+            1.5743,
+            -17.532
+          ],
+          [
+            7.1568,
+            1.5776,
+            -19.9171
+          ]
+        ],
+        "rotor_center": [
+          [
+            0.2525,
+            1.5743,
+            18.5672
+          ],
+          [
+            0.093,
+            1.5776,
+            21.1637
+          ]
+        ],
+        "margins": [
+          [
+            0.16916,
+            -0.00016,
+            -0.00079,
+            2.47811
+          ],
+          [
+            2.76109,
+            -4e-05,
+            0.15283,
+            -0.10189
+          ]
+        ]
+      }
+    ]
+  }
+}

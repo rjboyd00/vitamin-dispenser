@@ -1,0 +1,122 @@
+{
+  "design": "shortcup",
+  "solid_count": 37,
+  "print_parts": {
+    "right_frame": {
+      "bed_mm": [
+        27.9,
+        108.0,
+        25.4
+      ],
+      "triangles": 3460
+    },
+    "left_frame": {
+      "bed_mm": [
+        27.9,
+        108.0,
+        25.4
+      ],
+      "triangles": 3460
+    },
+    "front_plate": {
+      "bed_mm": [
+        66.0,
+        83.0,
+        4.0
+      ],
+      "triangles": 3844
+    },
+    "rear_plate": {
+      "bed_mm": [
+        66.0,
+        83.0,
+        13.55
+      ],
+      "triangles": 6472
+    },
+    "thumbwheel": {
+      "bed_mm": [
+        35.591,
+        35.591,
+        47.5
+      ],
+      "triangles": 2416
+    },
+    "barrel": {
+      "bed_mm": [
+        43.997,
+        43.994,
+        24.6
+      ],
+      "triangles": 1276
+    },
+    "crank": {
+      "bed_mm": [
+        22.999,
+        23.0,
+        19.15
+      ],
+      "triangles": 2996
+    },
+    "yoke": {
+      "bed_mm": [
+        28.5,
+        50.3,
+        38.1
+      ],
+      "triangles": 2504
+    },
+    "socket": {
+      "bed_mm": [
+        64.0,
+        39.197,
+        19.0
+      ],
+      "triangles": 3064
+    },
+    "catch_tray": {
+      "bed_mm": [
+        42.0,
+        57.0,
+        17.0
+      ],
+      "triangles": 1344
+    },
+    "plinth": {
+      "bed_mm": [
+        86.0,
+        88.0,
+        5.0
+      ],
+      "triangles": 4828
+    }
+  },
+  "startup_angle_deg": 0.0,
+  "assembly_angle_deg": 0,
+  "min_gaps_mm": {
+    "barrel to left_frame": 0.5,
+    "barrel to right_frame": 0.5,
+    "barrel to front_plate": 0.4,
+    "barrel to rear_plate": 0.4,
+    "barrel to socket": 30.0,
+    "finger to left_frame": 1.0345,
+    "finger to right_frame": 15.9205,
+    "finger to front_plate": 6.2,
+    "finger to rear_plate": 0.6,
+    "finger to socket": 5.5,
+    "yoke to rear_plate": 0.35,
+    "yoke to crank": 0.3,
+    "yoke to sleeve_1": 0.3,
+    "yoke to sleeve_2": 0.3,
+    "yoke to nut_1": 11.19607,
+    "yoke to nut_2": 8.41906,
+    "yoke to nut_3": 8.41906
+  },
+  "protocol": "Exact swept barrel envelope and paddle hull against fixed housing. Rear linkage sampled every five degrees when present. All home pairs checked for overlap above 1e-5 mm\u00b3. Saved meshes and STEP solids reopened.",
+  "limitations": "Nominal fits only. No printed part, assembly procedure, or handling performance has been tested. The bottle is a reference with no positive retention.",
+  "inert_dummy_mm": [
+    11.0,
+    7.8,
+    7.8
+  ]
+}

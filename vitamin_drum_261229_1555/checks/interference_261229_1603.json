@@ -1,0 +1,147 @@
+{
+  "versions": {
+    "manifold3d": "4.0.0",
+    "numpy": "2.5.3",
+    "trimesh": "5.2.6"
+  },
+  "meshes": 38,
+  "print_parts": {
+    "right_frame": {
+      "triangles": 3460,
+      "cm3": 44.71,
+      "bed_mm": [
+        27.9,
+        108.0,
+        25.4
+      ]
+    },
+    "left_frame": {
+      "triangles": 3460,
+      "cm3": 44.71,
+      "bed_mm": [
+        27.9,
+        108.0,
+        25.4
+      ]
+    },
+    "front_plate": {
+      "triangles": 4916,
+      "cm3": 20.899,
+      "bed_mm": [
+        66.0,
+        83.0,
+        4.0
+      ]
+    },
+    "rear_plate": {
+      "triangles": 6472,
+      "cm3": 21.709,
+      "bed_mm": [
+        66.0,
+        83.0,
+        13.55
+      ]
+    },
+    "barrel": {
+      "triangles": 1196,
+      "cm3": 33.235,
+      "bed_mm": [
+        44.0,
+        43.36,
+        24.6
+      ]
+    },
+    "thumbwheel": {
+      "triangles": 2416,
+      "cm3": 10.086,
+      "bed_mm": [
+        35.59,
+        35.59,
+        47.5
+      ]
+    },
+    "test_capsule": {
+      "triangles": 9464,
+      "cm3": 1.182,
+      "bed_mm": [
+        23.4,
+        8.56,
+        8.56
+      ]
+    },
+    "crank": {
+      "triangles": 2996,
+      "cm3": 2.735,
+      "bed_mm": [
+        23.0,
+        23.0,
+        19.15
+      ]
+    },
+    "yoke": {
+      "triangles": 2504,
+      "cm3": 3.138,
+      "bed_mm": [
+        28.5,
+        50.3,
+        38.1
+      ]
+    },
+    "socket": {
+      "triangles": 3064,
+      "cm3": 11.8,
+      "bed_mm": [
+        64.0,
+        39.2,
+        19.0
+      ]
+    },
+    "catch_tray": {
+      "triangles": 1344,
+      "cm3": 15.249,
+      "bed_mm": [
+        42.0,
+        57.0,
+        17.0
+      ]
+    },
+    "plinth": {
+      "triangles": 4828,
+      "cm3": 37.005,
+      "bed_mm": [
+        86.0,
+        88.0,
+        5.0
+      ]
+    }
+  },
+  "protocol": "One aligned capsule. Positive Y rotation from 0 through 360 deg. At 180 deg, pause drum and lower capsule 30.4 mm in 0.4 mm increments. Return with capsule in tray. Nominal, ideal joints. Excludes pile, additional capsules, friction, wear, compliance and print deviations.",
+  "increment_deg": 1,
+  "poses": 437,
+  "unique_pose_pair_tests": 75875,
+  "overlapping_bounds_checks": 8122,
+  "report_threshold_mm3": 0.0001,
+  "selected_minimum_gaps_mm": {
+    "barrel to left_frame": 0.4937,
+    "barrel to right_frame": 0.4937,
+    "barrel to front_plate": 0.4,
+    "thumbwheel to front_plate": 0.2484,
+    "crank to rear_plate": 0.248,
+    "crank to yoke": 0.3,
+    "yoke to rear_plate": 0.35,
+    "yoke to sleeve_1": 0.3002,
+    "yoke to sleeve_2": 0.3002,
+    "yoke to left_frame": 1.0345,
+    "yoke to washer_2": 0.65
+  },
+  "positive_intersections": {
+    "barrel vs test_capsule": {
+      "count": 181,
+      "peak": [
+        0,
+        0,
+        0.001997
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "drum_to_left_mm": 0.5,
+  "drum_to_right_mm": 0.5,
+  "drum_to_front_mm": 0.4,
+  "drum_to_rear_mm": 0.4,
+  "front_guide_to_walls_mm": 0.25,
+  "front_guide_to_rotation_mm": 0.6,
+  "rear_guide_to_walls_mm": 0.25,
+  "rear_guide_to_rotation_mm": 0.6,
+  "guide_gap_mm": 5.1,
+  "shaft_gap_mm": 0.15,
+  "reopened_solids": 16,
+  "cup": {
+    "single_joint_opening_mm2": 573.79023,
+    "rim_to_lid_radial_mm": 0.3,
+    "neck_inner_diameter_mm": 28,
+    "opening_y_mm": 23.8,
+    "shoulder_X_and_Y_coverage": true,
+    "seat_z_mm": 52,
+    "ceiling_z_mm": 108,
+    "base_bodies": 14
+  },
+  "angle_deg": 0,
+  "wall_profiles_xz_mm": {
+    "left": [
+      [
+        -8.2,
+        0
+      ],
+      [
+        -8.2,
+        23
+      ],
+      [
+        -17,
+        52
+      ]
+    ],
+    "right": [
+      [
+        5.7,
+        0
+      ],
+      [
+        5.7,
+        26
+      ],
+      [
+        15,
+        52
+      ]
+    ]
+  },
+  "taper_z_mm": [
+    28,
+    50
+  ],
+  "profile_probe_mm": 0.01
+}

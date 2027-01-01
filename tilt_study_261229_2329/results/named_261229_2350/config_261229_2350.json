@@ -1,0 +1,965 @@
+{
+  "groups": [
+    {
+      "configs": [
+        {
+          "name": "Aflat.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.025,
+          "seat": 17.55,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "diamond",
+          "length": 10.9,
+          "diameter": 7.9,
+          "mass": 0.26,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "far10",
+          "label": "Farxiga 10 mg",
+          "thickness": 4.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 11.65,
+          "guide": true,
+          "lane": 12.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Aflat",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Aflat.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.025,
+          "seat": 17.55,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "diamond",
+          "length": 10.9,
+          "diameter": 7.9,
+          "mass": 0.26,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "far10",
+          "label": "Farxiga 10 mg",
+          "thickness": 4.0,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 11.65,
+          "guide": true,
+          "lane": 12.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Aflat",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "Aflat.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.025,
+          "seat": 17.55,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.22,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "adderall",
+          "label": "Adderall 10 mg IR",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 11.65,
+          "guide": true,
+          "lane": 12.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Aflat",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Aflat.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 5.025,
+          "seat": 17.55,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.22,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "adderall",
+          "label": "Adderall 10 mg IR",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 11.65,
+          "guide": true,
+          "lane": 12.25,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Aflat",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "Acommon.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.825,
+          "seat": 18.0,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.13,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "far5",
+          "label": "Farxiga 5 mg",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.75,
+          "guide": true,
+          "lane": 10.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Acommon",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Acommon.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.825,
+          "seat": 18.0,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 7.1,
+          "diameter": 7.1,
+          "mass": 0.13,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "far5",
+          "label": "Farxiga 5 mg",
+          "thickness": 3.2,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.75,
+          "guide": true,
+          "lane": 10.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Acommon",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "Acommon.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.825,
+          "seat": 18.0,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.22,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "adderall",
+          "label": "Adderall 10 mg IR",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.75,
+          "guide": true,
+          "lane": 10.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Acommon",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Acommon.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 4.825,
+          "seat": 18.0,
+          "flare_z": 20.05,
+          "flare": 0.85,
+          "shape": "round",
+          "length": 9.0,
+          "diameter": 9.0,
+          "mass": 0.22,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "adderall",
+          "label": "Adderall 10 mg IR",
+          "thickness": 3.6,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 9.75,
+          "guide": true,
+          "lane": 10.35,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Acommon",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "Upair.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.85,
+          "seat": 10.55,
+          "flare_z": 17.649,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.15,
+          "guide": true,
+          "lane": 5.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Upair",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Upair.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.85,
+          "seat": 10.55,
+          "flare_z": 17.649,
+          "flare": 0.85,
+          "shape": "caplet",
+          "length": 10.0,
+          "diameter": 4.2,
+          "mass": 0.15,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "zoloft",
+          "label": "Zoloft 50 mg",
+          "thickness": 3.4,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.15,
+          "guide": true,
+          "lane": 5.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Upair",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    },
+    {
+      "configs": [
+        {
+          "name": "Upair.direct.0",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.85,
+          "seat": 10.55,
+          "flare_z": 17.649,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 11.0,
+          "diameter": 4.5,
+          "mass": 0.16,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "d3",
+          "label": "Vitamin D3",
+          "thickness": 4.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.15,
+          "guide": true,
+          "lane": 5.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Upair",
+          "chute": "direct",
+          "tilt": 0.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        },
+        {
+          "name": "Upair.direct.15",
+          "left": [
+            [
+              -8.2,
+              0
+            ],
+            [
+              -8.2,
+              23
+            ],
+            [
+              -17.0,
+              52
+            ]
+          ],
+          "right": [
+            [
+              5.7,
+              0
+            ],
+            [
+              5.7,
+              26
+            ],
+            [
+              15.0,
+              52
+            ]
+          ],
+          "paddle": null,
+          "paddle_y": 0,
+          "r": 2.85,
+          "seat": 10.55,
+          "flare_z": 17.649,
+          "flare": 0.85,
+          "shape": "softgel",
+          "length": 11.0,
+          "diameter": 4.5,
+          "mass": 0.16,
+          "mu": 0.3,
+          "step": 0.00025,
+          "torque": 0.012,
+          "omega": 4.2,
+          "initial": -65,
+          "dwell": 0.56,
+          "shake": 1.9,
+          "side": 1,
+          "axis": 1,
+          "freq": 18,
+          "cutoff": 0.38,
+          "pill": "d3",
+          "label": "Vitamin D3",
+          "thickness": 4.5,
+          "ccd": 150,
+          "iterations": 50,
+          "fill": 16,
+          "span": 5.15,
+          "guide": true,
+          "lane": 5.75,
+          "flat": true,
+          "body_width": 29.6,
+          "gap": 30.4,
+          "drum": "Upair",
+          "chute": "direct",
+          "tilt": 15.0,
+          "sealed": true,
+          "taper": [
+            28,
+            50
+          ]
+        }
+      ],
+      "seeds": [
+        3541,
+        3542,
+        3543,
+        3544,
+        3545,
+        3546,
+        3547,
+        3548
+      ],
+      "turns": 2
+    }
+  ],
+  "pack": {
+    "step": 0.00025,
+    "mu": 0.3
+  },
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

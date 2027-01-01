@@ -1,0 +1,9 @@
+arm,design,step_us,starts,passed,strict,metered,raw,press,stop,dry,multi,miss,turns,exit,over,isolated,empty_store,inventory_starved,pressure_turns,startup,median_peak,median_visitors,gained_vs_normal,lost_vs_normal,changed_with_step
+Original throughout,n8_x25_b115_s1v1_c2_g80_t2,12.5,24,14,14,13,19,6,0,5,0,11,192,181,1,1,7,2,7,0,6.5,14.0,0,0,13
+Original throughout,n8_x25_b115_s1v1_c2_g80_t2,5,24,13,13,10,16,4,1,8,0,10,190,179,3,0,4,2,9,0,7.0,14.5,0,0,13
+Bottle end reversed,reverse_upstream_six,12.5,24,12,11,9,16,8,3,5,0,10,171,158,3,1,7,2,8,0,6.0,14.5,3,5,11
+Bottle end reversed,reverse_upstream_six,5,24,13,13,10,16,4,1,7,0,12,186,173,2,0,3,2,6,0,7.0,15.0,5,5,11
+Drum end reversed,reverse_drum_end,12.5,24,9,9,6,16,11,4,5,0,10,175,161,9,1,7,2,20,0,7.0,14.0,1,6,11
+Drum end reversed,reverse_drum_end,5,24,6,6,6,14,13,4,6,0,12,178,162,10,0,4,2,17,0,7.0,15.0,3,10,11
+Reversed throughout,saw_8_reverse_27_o25_g28_v100_18hz_b115_p-1_y270z125,12.5,24,7,7,6,11,14,7,7,0,12,158,139,7,1,7,2,18,0,6.0,14.5,2,9,12
+Reversed throughout,saw_8_reverse_27_o25_g28_v100_18hz_b115_p-1_y270z125,5,24,9,9,7,14,11,6,6,0,11,182,165,8,0,3,2,20,0,7.0,15.0,3,7,12

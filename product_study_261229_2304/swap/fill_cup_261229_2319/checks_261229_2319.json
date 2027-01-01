@@ -1,0 +1,29 @@
+{
+  "single_joint_opening_mm2": 573.79023,
+  "rim_to_lid_radial_mm": 0.3,
+  "neck_inner_diameter_mm": 28,
+  "opening_y_mm": 23.8,
+  "shoulder_X_and_Y_coverage": true,
+  "seat_z_mm": 52,
+  "ceiling_z_mm": 108,
+  "base_bodies": 14,
+  "cup": {
+    "mesh_dimensions_mm": [
+      62.0,
+      43.9951,
+      56.0
+    ],
+    "watertight": true,
+    "solid_count": 1
+  },
+  "lid": {
+    "mesh_dimensions_mm": [
+      48.6,
+      48.5946,
+      8.0
+    ],
+    "watertight": true,
+    "solid_count": 1
+  },
+  "reopened_assembly_solids": 16
+}

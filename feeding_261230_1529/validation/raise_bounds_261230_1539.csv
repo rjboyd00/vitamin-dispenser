@@ -1,0 +1,5 @@
+design,drum,group,role,comparisons,separated,touch,overlap,unresolved,min_positive_axis_gap_mm,max_axis_depth_mm
+raise28,H22,1,finger,540,540,0,0,0,0.2,0.0
+raise28,H22,2,finger,670,670,0,0,0,0.2,0.0
+raise28,H24,1,finger,540,540,0,0,0,0.2,0.0
+raise28,H24,2,finger,670,670,0,0,0,0.2,0.0

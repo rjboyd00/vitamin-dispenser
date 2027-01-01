@@ -1,0 +1,545 @@
+{
+  "cases": 12717,
+  "designs": {
+    "hopper-wing": {
+      "module": "hopper",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-funnel": {
+      "module": "hopper",
+      "hopper": "funnel",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-channels": {
+      "module": "hopper",
+      "hopper": "channels",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-together": {
+      "module": "hopper",
+      "hopper": "together",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-alternate": {
+      "module": "hopper",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-rotate": {
+      "module": "hopper",
+      "hopper": "rotate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "hopper-brush": {
+      "module": "hopper",
+      "hopper": "brush",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-stock": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-pitch3": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "pitch3",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-pitch5": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "pitch5",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-aligned": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "aligned",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-half": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "half",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-reverse": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "reverse",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-together": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "together",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-circle": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "circle",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-slow": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "slow",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "stairs-fast": {
+      "module": "stairs",
+      "hopper": "alternate",
+      "stair": "fast",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "drum-stock-bare": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "drum-stock-rigid": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "rigid"
+    },
+    "drum-stock-spring": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "drum-ease-bare": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "bare"
+    },
+    "drum-ease-rigid": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "rigid"
+    },
+    "drum-ease-spring": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "spring"
+    },
+    "drum-dip-bare": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "bare"
+    },
+    "drum-dip-rigid": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "rigid"
+    },
+    "drum-dip-spring": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "spring"
+    },
+    "drum-crest-bare": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "bare"
+    },
+    "drum-crest-rigid": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "rigid"
+    },
+    "drum-crest-spring": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "spring"
+    },
+    "drum-matched": {
+      "module": "drum",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "matched",
+      "gate": "bare"
+    },
+    "line-wing": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-funnel": {
+      "module": "line",
+      "hopper": "funnel",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-channels": {
+      "module": "line",
+      "hopper": "channels",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-together": {
+      "module": "line",
+      "hopper": "together",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-alternate": {
+      "module": "line",
+      "hopper": "alternate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-rotate": {
+      "module": "line",
+      "hopper": "rotate",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-brush": {
+      "module": "line",
+      "hopper": "brush",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-pitch3": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "pitch3",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-pitch5": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "pitch5",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-aligned": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "aligned",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-half": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "half",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-reverse": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "reverse",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-together": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "together",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-circle": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "circle",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-slow": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "slow",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stairs-fast": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "fast",
+      "end": "stock",
+      "gate": "spring"
+    },
+    "line-stock-bare": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "bare"
+    },
+    "line-stock-rigid": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "stock",
+      "gate": "rigid"
+    },
+    "line-ease-bare": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "bare"
+    },
+    "line-ease-rigid": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "rigid"
+    },
+    "line-ease-spring": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "ease",
+      "gate": "spring"
+    },
+    "line-dip-bare": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "bare"
+    },
+    "line-dip-rigid": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "rigid"
+    },
+    "line-dip-spring": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "dip",
+      "gate": "spring"
+    },
+    "line-crest-bare": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "bare"
+    },
+    "line-crest-rigid": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "rigid"
+    },
+    "line-crest-spring": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "crest",
+      "gate": "spring"
+    },
+    "line-matched": {
+      "module": "line",
+      "hopper": "wing",
+      "stair": "stock",
+      "end": "matched",
+      "gate": "bare"
+    }
+  },
+  "loads": [
+    "solo",
+    "last2",
+    "pile",
+    "mixed"
+  ],
+  "rounds": 24,
+  "block": 4,
+  "total": 70808256,
+  "timestep": 0.00025,
+  "solver": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8 | packaged by conda-forge | (main, Dec  5 2024, 08:43:59) [Clang 18.1.8 ]",
+  "fields": [
+    [
+      "code",
+      "|i1"
+    ],
+    [
+      "events",
+      "<u4"
+    ],
+    [
+      "nexit",
+      "|u1"
+    ],
+    [
+      "passed",
+      "|u1"
+    ],
+    [
+      "aligned",
+      "|u1"
+    ],
+    [
+      "angle",
+      "|u1"
+    ],
+    [
+      "neck",
+      "<u2"
+    ],
+    [
+      "lip",
+      "<u2"
+    ],
+    [
+      "out",
+      "<u2"
+    ],
+    [
+      "overlap",
+      "<u2"
+    ],
+    [
+      "pinch",
+      "<u2"
+    ],
+    [
+      "zone",
+      "|u1"
+    ],
+    [
+      "cause",
+      "|u1"
+    ],
+    [
+      "entry_id",
+      "|u1"
+    ],
+    [
+      "exit_mask",
+      "|u1"
+    ]
+  ],
+  "events": [
+    "success",
+    "neck_pass",
+    "approach",
+    "oriented",
+    "seat",
+    "held",
+    "upstream",
+    "one",
+    "double",
+    "stall",
+    "overlap_flag",
+    "pinch_flag",
+    "stopped",
+    "restarted",
+    "focal_pass",
+    "escaped",
+    "gate_closed",
+    "any_in_pocket",
+    "cleared_all",
+    "target_exited",
+    "opened",
+    "motor_pause",
+    "motor_resumed"
+  ],
+  "causes": [
+    "pass",
+    "numerical",
+    "hopper",
+    "bed",
+    "stairs",
+    "transfer",
+    "pocket",
+    "drive",
+    "empty",
+    "multiple",
+    "pinch",
+    "overlap",
+    "alignment",
+    "follower",
+    "escape",
+    "identity"
+  ],
+  "sha256": {
+    "flow/plan_261231_1622.py": "c2e1f00a3b0503c032a90d8d5d0c336f7697aa0b787f774744ca5625824e920e",
+    "flow/fixture_261231_1615.py": "64381372b798b76ebc50f0ab6ce8294dec60bc76630646f2c1e02baf805b308e",
+    "flow/hardware_261231_1614.json": "37a6a133fc2a20c4694ba44b336969f46a94b16e931e727aa48f090c46b9a8a8",
+    "flow/dynamics_261231_1612.cpp": "21ba435d7e41128661cae9905b063654dfd2362b686f65543ca299c865df97a2",
+    "flow/cartridge_261231_1620.py": "e6dc21d5db6d6f62c1b2c9ba62075519a87cb4450a357d48d907dca372a4abed",
+    "flow/campaign_261231_1625.py": "17be64acad9c5a56d35f86045f940892c9b5a008df79d6b0bc05e281331f1a8d",
+    "build/flow_261231_1612.dylib": "9e9686b78d954ea06f03a922242b9e8303f25c84fa1c6bfa565944a56bfff92a",
+    "library/catalog_261231_1610.py": "67cc990d0abc7a2d2a6806f81dfcb4c95987665456ee05a618f9e3a0a4a0ab47",
+    "library/geometry_261231_1610.csv": "d35b426b11202fb43562952a9cf3f093afdb871c6580ffb4aafb5733b83db46d",
+    "library/bodies_261231_1610.npz": "e8fe35a1c479ebd0f899904939d84a4f29d1a457d79c00fa539d41c648e9284c",
+    "library/cases_261231_1610.csv": "e58f6f4b211300cca62e18f897d7906e5520f1d71628fcd026c432385090d0b6",
+    "library/escapement_261231_1616.csv": "9b3c748662f0314ec6c8c26702abf84443a933ab5ea39180dae4446bc4151b77",
+    "library/escapement_cases_261231_1616.csv": "8e929a380957a225924dd1f0377e97e4cc4a1f0c3c1c4f3910ab68ef6620ed94",
+    "library/escapement_261231_1616.npz": "483b6bd78a8237654cd5011c57736c9f3827c718eef25e53cf7a5633779f8bc8"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "plate_left_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      56.0,
+      43.5,
+      19.2
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1048
+  },
+  "plate_right_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      56.0,
+      43.5,
+      19.2
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1048
+  },
+  "rocker_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      55.85,
+      45.45,
+      12.0
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1652
+  },
+  "pusher_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      37.4,
+      20.8,
+      9.1
+    ],
+    "closed_positive_volume": true,
+    "triangles": 460
+  },
+  "pin_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      3.0,
+      20.0,
+      2.62
+    ],
+    "closed_positive_volume": true,
+    "triangles": 152
+  },
+  "spool_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      9.3,
+      9.3,
+      4.6
+    ],
+    "closed_positive_volume": true,
+    "triangles": 576
+  },
+  "gauge_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      4.0
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1230
+  },
+  "00_fit_gauge_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      4.0
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1230
+  },
+  "dummy_00_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      8.56,
+      8.56,
+      23.4
+    ],
+    "closed_positive_volume": true,
+    "triangles": 576
+  },
+  "follower_00_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      8.7,
+      52.6,
+      14.4
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1044
+  },
+  "magazine_00_3_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      47.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1592
+  },
+  "01_short_00_261229_1552.stl": {
+    "bodies": 11,
+    "bounds_mm": [
+      175.63,
+      102.1,
+      47.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 8876
+  },
+  "magazine_00_7_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      77.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1592
+  },
+  "02_long_swap_00_261229_1552.stl": {
+    "bodies": 9,
+    "bounds_mm": [
+      154.62,
+      52.6,
+      77.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 6668
+  },
+  "dummy_000_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      9.91,
+      9.91,
+      26.1
+    ],
+    "closed_positive_volume": true,
+    "triangles": 576
+  },
+  "follower_000_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      10.05,
+      52.6,
+      14.4
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1240
+  },
+  "magazine_000_3_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      47.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1788
+  },
+  "01_short_000_261229_1552.stl": {
+    "bodies": 11,
+    "bounds_mm": [
+      181.03,
+      102.1,
+      47.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 9268
+  },
+  "magazine_000_7_261229_1552.stl": {
+    "bodies": 1,
+    "bounds_mm": [
+      38.0,
+      32.0,
+      87.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1786
+  },
+  "02_long_swap_000_261229_1552.stl": {
+    "bodies": 9,
+    "bounds_mm": [
+      165.42,
+      52.6,
+      87.65
+    ],
+    "closed_positive_volume": true,
+    "triangles": 7058
+  },
+  "03_optional_spools_261229_1552.stl": {
+    "bodies": 2,
+    "bounds_mm": [
+      24.6,
+      9.3,
+      4.6
+    ],
+    "closed_positive_volume": true,
+    "triangles": 1152
+  }
+}

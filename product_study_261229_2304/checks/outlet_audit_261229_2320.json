@@ -1,0 +1,1858 @@
+{
+  "unsealed_incident": [
+    {
+      "id": 5,
+      "time": 4.55,
+      "xyz": [
+        -0.0331,
+        0.2988,
+        -32.0546
+      ],
+      "outside_housing": false
+    },
+    {
+      "id": 19,
+      "time": 3.78,
+      "xyz": [
+        -46.0685,
+        -4.4144,
+        -32.1113
+      ],
+      "outside_housing": true
+    }
+  ],
+  "closed_pairs": [
+    {
+      "pill": "far10",
+      "design": "common",
+      "seed": 0,
+      "turn": 1,
+      "pieces": 2,
+      "stock": 2,
+      "drops": 2,
+      "status": "complete",
+      "exits": "0 1",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.267,
+      "initial_overlap_mm": 0.0,
+      "start": 0.48,
+      "pause": 0.48025,
+      "end": 2.71,
+      "start_signature": "178c1dc6da819ccfd23ca0ef8ba0ba587d81182baee9824fe1a92d4a7d1989d2",
+      "pause_signature": "b650c026e61e008f4e30b1cfc44578b328c368bc53f94e2cdded84f962e79f14",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 0,
+      "margin_mm": 5.6378,
+      "center_z": 14.747,
+      "axis_error_deg": 2.213,
+      "chute_txyz": "{\"0\": [1.751, 2.14455, -6.9749, -29.3737], \"1\": [1.751, 2.14452, 4.1251, -29.37374]}"
+    },
+    {
+      "pill": "far5",
+      "design": "common",
+      "seed": 0,
+      "turn": 1,
+      "pieces": 2,
+      "stock": 2,
+      "drops": 2,
+      "status": "complete",
+      "exits": "0 1",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.3071,
+      "initial_overlap_mm": 0.0,
+      "start": 0.48,
+      "pause": 0.48025,
+      "end": 2.711,
+      "start_signature": "e708d06e16518098d2b4264cd2ef0528d80cee0c0e28189531fa38d7043dfbae",
+      "pause_signature": "e7a52dca990a166e5ea8ccec9d86ea2d6de3c852ef4c8fa26f6193b8a527c601",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 0,
+      "margin_mm": 6.4611,
+      "center_z": 14.347,
+      "axis_error_deg": 1.852,
+      "chute_txyz": "{\"0\": [1.74, 1.71415, -2.96065, -29.05475], \"1\": [1.74, 1.71414, 4.33934, -29.05475]}"
+    },
+    {
+      "pill": "zetia",
+      "design": "common",
+      "seed": 0,
+      "turn": 1,
+      "pieces": 2,
+      "stock": 2,
+      "drops": 2,
+      "status": "complete",
+      "exits": "0 1",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.3323,
+      "initial_overlap_mm": 0.0,
+      "start": 0.48,
+      "pause": 0.48025,
+      "end": 2.711,
+      "start_signature": "8f6fc7004df9cf12d201ca478e446846bd724a08f4c8a4529737998cd632e282",
+      "pause_signature": "a5ef5a3382b0f7cb194c386e0e7f20ea1f4e48b9fea937c0074f47dc642fe4cb",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 1,
+      "margin_mm": 7.0399,
+      "center_z": 14.05,
+      "axis_error_deg": 0.002,
+      "chute_txyz": "{\"0\": [1.729, 3.11313, -4.08673, -29.17267], \"1\": [1.729, 2.89634, 4.21132, -29.38124]}"
+    },
+    {
+      "pill": "zoloft",
+      "design": "common",
+      "seed": 0,
+      "turn": 1,
+      "pieces": 2,
+      "stock": 2,
+      "drops": 2,
+      "status": "complete",
+      "exits": "0 1",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.3071,
+      "initial_overlap_mm": 0.0,
+      "start": 0.48,
+      "pause": 0.48025,
+      "end": 2.71075,
+      "start_signature": "ff23b539e7a8888c9191bbdc125ffc9d05e746846e60fcf333f44466e7ad35d1",
+      "pause_signature": "b6ed2487821d3cb2b51eba20d2e15a6a2a2b567e2ac81f4582a5820b400e5141",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 1,
+      "margin_mm": 6.33,
+      "center_z": 14.446,
+      "axis_error_deg": 3.295,
+      "chute_txyz": "{\"0\": [1.73, 2.92008, -5.01046, -29.392], \"1\": [1.73, 2.92008, 5.18954, -29.392]}"
+    },
+    {
+      "pill": "d3",
+      "design": "common",
+      "seed": 0,
+      "turn": 1,
+      "pieces": 2,
+      "stock": 2,
+      "drops": 2,
+      "status": "complete",
+      "exits": "0 1",
+      "pinch_ms": 0,
+      "light_ms": 0,
+      "heavy_ms": 0,
+      "dwell_pinch_ms": 0,
+      "peak_opposed_N": 0.0,
+      "max_overlap_mm": 0.2775,
+      "initial_overlap_mm": 0.0,
+      "start": 0.48,
+      "pause": 0.48025,
+      "end": 2.71075,
+      "start_signature": "cb61fe2c48e21adfa738bd8ddf80f404f53d331b23076945b66eb2136e18ba16",
+      "pause_signature": "0369e13844404254e469826bf34379363c01b8212b7e40c6ed9069dd83623a2f",
+      "start_step": 0.00025,
+      "turn_step": 0.00025,
+      "candidate": 0,
+      "margin_mm": 5.2671,
+      "center_z": 14.988,
+      "axis_error_deg": 5.653,
+      "chute_txyz": "{\"0\": [1.73, 3.69054, -5.68634, -29.15625], \"1\": [1.73, 3.69054, 5.51366, -29.15625]}"
+    }
+  ],
+  "closed_controls": [
+    {
+      "pill": "far10",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0986253465967986e-07,
+      "extent_xyz_mm": [
+        7.9,
+        10.9,
+        4.0
+      ],
+      "center_shift_mm": -0.003131983335457278,
+      "floor_gap_mm": -0.001649690675593618,
+      "expected_weight_N": 0.0025506,
+      "measured_vertical_N": 0.002550600000007232,
+      "relative_weight_error": 2.83550960489265e-12,
+      "early_vertical_N": 0.0025506000026174883,
+      "early_relative_error": 1.026224438760437e-09,
+      "crossings_s": [
+        3.7622499999992747
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.00314167971388,
+      "end_angle_deg": 359.8882697983913,
+      "margin_mm": 5.6336,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          1.9471,
+          -0.03039,
+          -29.2366
+        ]
+      }
+    },
+    {
+      "pill": "far10",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.098625347000412e-07,
+      "extent_xyz_mm": [
+        7.9,
+        10.9,
+        4.0
+      ],
+      "center_shift_mm": -0.00313276722480893,
+      "floor_gap_mm": -0.001650474624412368,
+      "expected_weight_N": 0.0025506,
+      "measured_vertical_N": 0.002550599999995091,
+      "relative_weight_error": 1.924793657792634e-12,
+      "early_vertical_N": 0.0025506000289209118,
+      "early_relative_error": 1.1338866068300035e-08,
+      "crossings_s": [
+        3.7674999999992718
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.00313121108868,
+      "end_angle_deg": 359.8882697984882,
+      "margin_mm": 0.8906,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.761,
+          1.89433,
+          -0.81497,
+          -29.13959
+        ]
+      }
+    },
+    {
+      "pill": "far10",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.098625347000412e-07,
+      "extent_xyz_mm": [
+        7.9,
+        10.9,
+        4.0
+      ],
+      "center_shift_mm": -0.00313276722480893,
+      "floor_gap_mm": -0.001650474624412368,
+      "expected_weight_N": 0.0025506,
+      "measured_vertical_N": 0.002550599999995091,
+      "relative_weight_error": 1.924793657792634e-12,
+      "early_vertical_N": 0.0025506000289209118,
+      "early_relative_error": 1.1338866068300035e-08,
+      "crossings_s": [
+        3.7674999999992718
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.00313121108868,
+      "end_angle_deg": 359.8882697984882,
+      "margin_mm": 0.8906,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.761,
+          1.89433,
+          -0.81497,
+          -29.13959
+        ]
+      }
+    },
+    {
+      "pill": "far10",
+      "mode": "edge",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.098625355577193e-07,
+      "extent_xyz_mm": [
+        7.9,
+        4.0,
+        10.9
+      ],
+      "center_shift_mm": -0.03758198554452541,
+      "floor_gap_mm": -0.0008317802858037737,
+      "expected_weight_N": 0.0025506,
+      "measured_vertical_N": 0.0025505999899099524,
+      "relative_weight_error": 3.9559506781472464e-09,
+      "early_vertical_N": 0.002550599981171109,
+      "early_relative_error": 7.3821418977715325e-09,
+      "crossings_s": [
+        3.7784999999992657
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.294958889639304,
+      "end_angle_deg": 359.88826979841696,
+      "margin_mm": 1.0905,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.772,
+          1.42283,
+          0.0,
+          -29.0966
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376788346048e-07,
+      "extent_xyz_mm": [
+        7.1,
+        7.1,
+        3.2
+      ],
+      "center_shift_mm": -0.0025042111312654214,
+      "floor_gap_mm": -0.0016685409298808906,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012752999999999974,
+      "relative_weight_error": 1.9984014443252818e-15,
+      "early_vertical_N": 0.0012753000000143842,
+      "early_relative_error": 1.127897775177189e-11,
+      "crossings_s": [
+        3.7552499999992786
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.40248816750182,
+      "end_angle_deg": 359.8882697984437,
+      "margin_mm": 6.4614,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.749,
+          1.88734,
+          2.17486,
+          -29.2579
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376793085918e-07,
+      "extent_xyz_mm": [
+        7.1,
+        7.1,
+        3.2
+      ],
+      "center_shift_mm": -0.002505140979124576,
+      "floor_gap_mm": -0.001669470777649451,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012752999999998229,
+      "relative_weight_error": 1.3888890038060708e-13,
+      "early_vertical_N": 0.001275299999996575,
+      "early_relative_error": 2.6856294965682537e-12,
+      "crossings_s": [
+        3.7624999999992745
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.4024887370501,
+      "end_angle_deg": 359.88826979850364,
+      "margin_mm": 0.9171,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          1.85674,
+          0.52919,
+          -29.13998
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376793085918e-07,
+      "extent_xyz_mm": [
+        7.1,
+        7.1,
+        3.2
+      ],
+      "center_shift_mm": -0.002505140979124576,
+      "floor_gap_mm": -0.001669470777649451,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012752999999998229,
+      "relative_weight_error": 1.3888890038060708e-13,
+      "early_vertical_N": 0.001275299999996575,
+      "early_relative_error": 2.6856294965682537e-12,
+      "crossings_s": [
+        3.7624999999992745
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.4024887370501,
+      "end_angle_deg": 359.88826979850364,
+      "margin_mm": 0.9171,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          1.85674,
+          0.52919,
+          -29.13998
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "edge",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376777482226e-07,
+      "extent_xyz_mm": [
+        7.1,
+        3.2,
+        7.1
+      ],
+      "center_shift_mm": -0.04413557616067365,
+      "floor_gap_mm": -0.0004300721815688746,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012752999999999992,
+      "relative_weight_error": 6.661338147750939e-16,
+      "early_vertical_N": 0.00127529999979654,
+      "early_relative_error": 1.59539048638635e-10,
+      "crossings_s": [
+        3.7764999999992668
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.46152007037745,
+      "end_angle_deg": 359.8882697984894,
+      "margin_mm": 1.1093,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          1.80843,
+          -0.0,
+          -29.43019
+        ]
+      }
+    },
+    {
+      "pill": "zetia",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.9102313732114057e-07,
+      "extent_xyz_mm": [
+        4.1,
+        8.1,
+        2.6
+      ],
+      "center_shift_mm": -0.00043097322245166936,
+      "floor_gap_mm": -0.00047589310144502406,
+      "expected_weight_N": 0.0009809999999999999,
+      "measured_vertical_N": 0.0009809999999998418,
+      "relative_weight_error": 1.6109336087311021e-13,
+      "early_vertical_N": 0.0009809999999991295,
+      "early_relative_error": 8.872902412804251e-13,
+      "crossings_s": [
+        3.7352499999992896
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.70043137145676,
+      "end_angle_deg": 359.88826979839666,
+      "margin_mm": 7.0399,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.729,
+          2.95648,
+          0.00841,
+          -29.298
+        ]
+      }
+    },
+    {
+      "pill": "zetia",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.9102313741869275e-07,
+      "extent_xyz_mm": [
+        4.1,
+        8.1,
+        2.6
+      ],
+      "center_shift_mm": -0.0004315830941621357,
+      "floor_gap_mm": -0.0004765029146476252,
+      "expected_weight_N": 0.0009809999999999999,
+      "measured_vertical_N": 0.0009809999999997748,
+      "relative_weight_error": 2.2948309919001986e-13,
+      "early_vertical_N": 0.000981000000000176,
+      "early_relative_error": 1.794120407794253e-13,
+      "crossings_s": [
+        3.7622499999992747
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.700431371456794,
+      "end_angle_deg": 359.8882697984476,
+      "margin_mm": 0.9014,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.49677,
+          -0.00128,
+          -29.29643
+        ]
+      }
+    },
+    {
+      "pill": "zetia",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.9102313741869275e-07,
+      "extent_xyz_mm": [
+        4.1,
+        8.1,
+        2.6
+      ],
+      "center_shift_mm": -0.0004315830941621357,
+      "floor_gap_mm": -0.0004765029146476252,
+      "expected_weight_N": 0.0009809999999999999,
+      "measured_vertical_N": 0.0009809999999997748,
+      "relative_weight_error": 2.2948309919001986e-13,
+      "early_vertical_N": 0.000981000000000176,
+      "early_relative_error": 1.794120407794253e-13,
+      "crossings_s": [
+        3.7622499999992747
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.700431371456794,
+      "end_angle_deg": 359.8882697984476,
+      "margin_mm": 0.9014,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.49677,
+          -0.00128,
+          -29.29643
+        ]
+      }
+    },
+    {
+      "pill": "zetia",
+      "mode": "edge",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.910231373516256e-07,
+      "extent_xyz_mm": [
+        2.6,
+        8.1,
+        4.1
+      ],
+      "center_shift_mm": -0.000428285983403498,
+      "floor_gap_mm": -0.00042823842290573566,
+      "expected_weight_N": 0.0009809999999999999,
+      "measured_vertical_N": 0.000981000000000011,
+      "relative_weight_error": 1.1324274851176597e-14,
+      "early_vertical_N": 0.0009810000000000307,
+      "early_relative_error": 3.1308289294429414e-14,
+      "crossings_s": [
+        3.7767499999992666
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.70047239148124,
+      "end_angle_deg": 359.8882697984468,
+      "margin_mm": 1.03,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          3.56262,
+          0.02215,
+          -29.40259
+        ]
+      }
+    },
+    {
+      "pill": "zoloft",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.2080280071046388e-07,
+      "extent_xyz_mm": [
+        4.2,
+        10.0,
+        3.4
+      ],
+      "center_shift_mm": -0.004380460510763129,
+      "floor_gap_mm": -0.0015697440528157358,
+      "expected_weight_N": 0.0014715,
+      "measured_vertical_N": 0.0014715000000001114,
+      "relative_weight_error": 7.571721027943568e-14,
+      "early_vertical_N": 0.0014714999994252934,
+      "early_relative_error": 3.905582524055262e-10,
+      "crossings_s": [
+        3.738249999999288
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.9004290019355,
+      "end_angle_deg": 359.88826979847437,
+      "margin_mm": 6.33,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.732,
+          3.08016,
+          -0.50616,
+          -29.26494
+        ]
+      }
+    },
+    {
+      "pill": "zoloft",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.2080280091761605e-07,
+      "extent_xyz_mm": [
+        4.2,
+        10.0,
+        3.4
+      ],
+      "center_shift_mm": -0.004379762490749783,
+      "floor_gap_mm": -0.0015690460412791651,
+      "expected_weight_N": 0.0014715,
+      "measured_vertical_N": 0.001471499999999917,
+      "relative_weight_error": 5.6288307348495437e-14,
+      "early_vertical_N": 0.0014714999994265617,
+      "early_relative_error": 3.896963862715097e-10,
+      "crossings_s": [
+        3.7624999999992745
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.30438082394118,
+      "end_angle_deg": 359.8882697984143,
+      "margin_mm": 0.9672,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.50488,
+          -0.0769,
+          -29.14941
+        ]
+      }
+    },
+    {
+      "pill": "zoloft",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.2080280091761605e-07,
+      "extent_xyz_mm": [
+        4.2,
+        10.0,
+        3.4
+      ],
+      "center_shift_mm": -0.004379762490749783,
+      "floor_gap_mm": -0.0015690460412791651,
+      "expected_weight_N": 0.0014715,
+      "measured_vertical_N": 0.001471499999999917,
+      "relative_weight_error": 5.6288307348495437e-14,
+      "early_vertical_N": 0.0014714999994265617,
+      "early_relative_error": 3.896963862715097e-10,
+      "crossings_s": [
+        3.7624999999992745
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.30438082394118,
+      "end_angle_deg": 359.8882697984143,
+      "margin_mm": 0.9672,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.50488,
+          -0.0769,
+          -29.14941
+        ]
+      }
+    },
+    {
+      "pill": "zoloft",
+      "mode": "edge",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.2080280082094948e-07,
+      "extent_xyz_mm": [
+        3.4,
+        10.0,
+        4.2
+      ],
+      "center_shift_mm": -0.0004289796832743775,
+      "floor_gap_mm": -0.0004288843785644758,
+      "expected_weight_N": 0.0014715,
+      "measured_vertical_N": 0.0014714999999999852,
+      "relative_weight_error": 9.992007221626409e-15,
+      "early_vertical_N": 0.0014714999999999312,
+      "early_relative_error": 4.674038933671909e-14,
+      "crossings_s": [
+        3.7752499999992675
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.9004290019355,
+      "end_angle_deg": 359.8882697984146,
+      "margin_mm": 1.0301,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.769,
+          3.33578,
+          0.00798,
+          -29.28492
+        ]
+      }
+    },
+    {
+      "pill": "adderall",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.9859337897384337e-07,
+      "extent_xyz_mm": [
+        9.0,
+        9.0,
+        3.6
+      ],
+      "center_shift_mm": -0.0024229404512965402,
+      "floor_gap_mm": -0.0016781942920438553,
+      "expected_weight_N": 0.0021582,
+      "measured_vertical_N": 0.0021581999999997483,
+      "relative_weight_error": 1.1657341758564144e-13,
+      "early_vertical_N": 0.0021582088043020694,
+      "early_relative_error": 4.079465327322396e-06,
+      "crossings_s": [
+        3.763499999999274
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.20240709534269,
+      "end_angle_deg": 359.8882697984513,
+      "margin_mm": 5.9014,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.757,
+          1.90033,
+          -0.70651,
+          -29.12413
+        ]
+      }
+    },
+    {
+      "pill": "adderall",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.985933784790846e-07,
+      "extent_xyz_mm": [
+        9.0,
+        9.0,
+        3.6
+      ],
+      "center_shift_mm": -0.002423218142766359,
+      "floor_gap_mm": -0.001678471982522467,
+      "expected_weight_N": 0.0021582,
+      "measured_vertical_N": 0.002158200000000687,
+      "relative_weight_error": 3.1818991885756986e-13,
+      "early_vertical_N": 0.0021582087707322866,
+      "early_relative_error": 4.063910799212422e-06,
+      "crossings_s": [
+        3.766999999999272
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.20241953150485,
+      "end_angle_deg": 359.88826979842025,
+      "margin_mm": 0.8454,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.761,
+          1.68089,
+          0.60464,
+          -29.33395
+        ]
+      }
+    },
+    {
+      "pill": "adderall",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.985933784790846e-07,
+      "extent_xyz_mm": [
+        9.0,
+        9.0,
+        3.6
+      ],
+      "center_shift_mm": -0.002423218142766359,
+      "floor_gap_mm": -0.001678471982522467,
+      "expected_weight_N": 0.0021582,
+      "measured_vertical_N": 0.002158200000000687,
+      "relative_weight_error": 3.1818991885756986e-13,
+      "early_vertical_N": 0.0021582087707322866,
+      "early_relative_error": 4.063910799212422e-06,
+      "crossings_s": [
+        3.766999999999272
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.20241953150485,
+      "end_angle_deg": 359.88826979842025,
+      "margin_mm": 0.8454,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.761,
+          1.68089,
+          0.60464,
+          -29.33395
+        ]
+      }
+    },
+    {
+      "pill": "adderall",
+      "mode": "edge",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.985933789119985e-07,
+      "extent_xyz_mm": [
+        9.0,
+        3.6,
+        9.0
+      ],
+      "center_shift_mm": -0.05426731896865533,
+      "floor_gap_mm": -0.0008245660544226041,
+      "expected_weight_N": 0.0021582,
+      "measured_vertical_N": 0.0021581999895764876,
+      "relative_weight_error": 4.8297249533035824e-09,
+      "early_vertical_N": 0.002158199999376506,
+      "early_relative_error": 2.8889535208520556e-10,
+      "crossings_s": [
+        3.7827499999992633
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.550237609964476,
+      "end_angle_deg": 359.888269798499,
+      "margin_mm": 1.1195,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.777,
+          0.40403,
+          0.0,
+          -29.21315
+        ]
+      }
+    },
+    {
+      "pill": "d3",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0239236823761653e-07,
+      "extent_xyz_mm": [
+        4.5,
+        11.0,
+        4.5
+      ],
+      "center_shift_mm": -0.011817106640794606,
+      "floor_gap_mm": -0.0008743500654162517,
+      "expected_weight_N": 0.0015696,
+      "measured_vertical_N": 0.0015695999999992363,
+      "relative_weight_error": 4.866107516932061e-13,
+      "early_vertical_N": 0.0015695994427264728,
+      "early_relative_error": 3.5504174777933883e-07,
+      "crossings_s": [
+        3.736749999999289
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.814294837133225,
+      "end_angle_deg": 359.8882697985008,
+      "margin_mm": 5.2671,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.731,
+          3.22133,
+          0.12317,
+          -29.37229
+        ]
+      }
+    },
+    {
+      "pill": "d3",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0239236853057372e-07,
+      "extent_xyz_mm": [
+        4.5,
+        11.0,
+        4.5
+      ],
+      "center_shift_mm": -0.011817940856765574,
+      "floor_gap_mm": -0.0008751842773371266,
+      "expected_weight_N": 0.0015696,
+      "measured_vertical_N": 0.0015695999999998356,
+      "relative_weight_error": 1.0469403122215226e-13,
+      "early_vertical_N": 0.0015695992757053896,
+      "early_relative_error": 4.6145171406219987e-07,
+      "crossings_s": [
+        3.763249999999274
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.81874640069817,
+      "end_angle_deg": 359.8882697984312,
+      "margin_mm": 0.9982,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.757,
+          2.24404,
+          -0.07598,
+          -29.14479
+        ]
+      }
+    },
+    {
+      "pill": "d3",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0239236853057372e-07,
+      "extent_xyz_mm": [
+        4.5,
+        11.0,
+        4.5
+      ],
+      "center_shift_mm": -0.011817940856765574,
+      "floor_gap_mm": -0.0008751842773371266,
+      "expected_weight_N": 0.0015696,
+      "measured_vertical_N": 0.0015695999999998356,
+      "relative_weight_error": 1.0469403122215226e-13,
+      "early_vertical_N": 0.0015695992757053896,
+      "early_relative_error": 4.6145171406219987e-07,
+      "crossings_s": [
+        3.763249999999274
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.81874640069817,
+      "end_angle_deg": 359.8882697984312,
+      "margin_mm": 0.9982,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.757,
+          2.24404,
+          -0.07598,
+          -29.14479
+        ]
+      }
+    },
+    {
+      "pill": "d3",
+      "mode": "edge",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0239236853057372e-07,
+      "extent_xyz_mm": [
+        4.5,
+        11.0,
+        4.5
+      ],
+      "center_shift_mm": -0.011817480405344583,
+      "floor_gap_mm": -0.0008747238259338985,
+      "expected_weight_N": 0.0015696,
+      "measured_vertical_N": 0.001569599999999921,
+      "relative_weight_error": 5.029310301551959e-14,
+      "early_vertical_N": 0.0015695992753495082,
+      "early_relative_error": 4.616784478050917e-07,
+      "crossings_s": [
+        3.7622499999992747
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.81429483713318,
+      "end_angle_deg": 359.8882697984278,
+      "margin_mm": 1.3181,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.85912,
+          0.04504,
+          -29.15579
+        ]
+      }
+    },
+    {
+      "pill": "multi",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 3.28153229016827e-07,
+      "extent_xyz_mm": [
+        8.0,
+        19.0,
+        6.0
+      ],
+      "center_shift_mm": -0.005929988137921782,
+      "floor_gap_mm": -0.0015889997646816312,
+      "expected_weight_N": 0.0093195,
+      "measured_vertical_N": 0.009319500000000962,
+      "relative_weight_error": 1.0325074129013956e-13,
+      "early_vertical_N": 0.009321123674343597,
+      "early_relative_error": 0.000174223332109813,
+      "crossings_s": [
+        3.77074999999927
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.00592977648172,
+      "end_angle_deg": 359.88826979849307,
+      "margin_mm": 3.6676,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.765,
+          1.4138,
+          0.03053,
+          -29.42939
+        ]
+      }
+    },
+    {
+      "pill": "multi",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 3.28153229016827e-07,
+      "extent_xyz_mm": [
+        8.0,
+        19.0,
+        6.0
+      ],
+      "center_shift_mm": -0.005929692421801747,
+      "floor_gap_mm": -0.0015887042408060381,
+      "expected_weight_N": 0.0093195,
+      "measured_vertical_N": 0.009319499999999757,
+      "relative_weight_error": 2.609024107869118e-14,
+      "early_vertical_N": 0.0093211237004642,
+      "early_relative_error": 0.0001742261348998131,
+      "crossings_s": [
+        3.7772499999992664
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.0059297764816,
+      "end_angle_deg": 359.8882697984533,
+      "margin_mm": 0.9097,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          1.23871,
+          0.00817,
+          -29.19547
+        ]
+      }
+    },
+    {
+      "pill": "multi",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 3.28153229016827e-07,
+      "extent_xyz_mm": [
+        8.0,
+        19.0,
+        6.0
+      ],
+      "center_shift_mm": -0.005929692421801747,
+      "floor_gap_mm": -0.0015887042408060381,
+      "expected_weight_N": 0.0093195,
+      "measured_vertical_N": 0.009319499999999757,
+      "relative_weight_error": 2.609024107869118e-14,
+      "early_vertical_N": 0.0093211237004642,
+      "early_relative_error": 0.0001742261348998131,
+      "crossings_s": [
+        3.7772499999992664
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.0059297764816,
+      "end_angle_deg": 359.8882697984533,
+      "margin_mm": 0.9097,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          1.23871,
+          0.00817,
+          -29.19547
+        ]
+      }
+    },
+    {
+      "pill": "multi",
+      "mode": "edge",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 3.281532287865322e-07,
+      "extent_xyz_mm": [
+        6.0,
+        19.0,
+        8.0
+      ],
+      "center_shift_mm": -0.0004282703360658502,
+      "floor_gap_mm": -0.00042827035653125733,
+      "expected_weight_N": 0.0093195,
+      "measured_vertical_N": 0.009319500000000031,
+      "relative_weight_error": 3.3306690738754696e-15,
+      "early_vertical_N": 0.009319500000000442,
+      "early_relative_error": 4.75175454539567e-14,
+      "crossings_s": [
+        3.796249999999256
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.00042890656806,
+      "end_angle_deg": 359.88826979849534,
+      "margin_mm": 0.9871,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.79,
+          0.66152,
+          -0.11096,
+          -29.08781
+        ]
+      }
+    },
+    {
+      "pill": "oil",
+      "mode": "common",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 5.927808407344468e-07,
+      "extent_xyz_mm": [
+        8.5,
+        25.0,
+        8.5
+      ],
+      "center_shift_mm": -0.02174663923931064,
+      "floor_gap_mm": -0.0008701751735955554,
+      "expected_weight_N": 0.0129492,
+      "measured_vertical_N": 0.012949200000000095,
+      "relative_weight_error": 7.327471962526033e-15,
+      "early_vertical_N": 0.013052098931427964,
+      "early_relative_error": 0.007946354325206517,
+      "crossings_s": [
+        3.7754999999992673
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.87106459838235,
+      "end_angle_deg": 359.8882697984647,
+      "margin_mm": 1.2759,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.77,
+          0.62688,
+          -0.03959,
+          -29.33225
+        ]
+      }
+    },
+    {
+      "pill": "oil",
+      "mode": "rotor",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 5.927808407344468e-07,
+      "extent_xyz_mm": [
+        8.5,
+        25.0,
+        8.5
+      ],
+      "center_shift_mm": -0.02174650132796785,
+      "floor_gap_mm": -0.0008700375336907484,
+      "expected_weight_N": 0.0129492,
+      "measured_vertical_N": 0.01294919999999959,
+      "relative_weight_error": 3.164135620181696e-14,
+      "early_vertical_N": 0.01305207140093598,
+      "early_relative_error": 0.007944228287151356,
+      "crossings_s": [
+        3.7827499999992633
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.81629210824819,
+      "end_angle_deg": 359.8882697984004,
+      "margin_mm": 1.0061,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.777,
+          1.13293,
+          -0.00223,
+          -29.37103
+        ]
+      }
+    },
+    {
+      "pill": "oil",
+      "mode": "guided",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 5.927808407344468e-07,
+      "extent_xyz_mm": [
+        8.5,
+        25.0,
+        8.5
+      ],
+      "center_shift_mm": -0.02174650132796785,
+      "floor_gap_mm": -0.0008700375336907484,
+      "expected_weight_N": 0.0129492,
+      "measured_vertical_N": 0.01294919999999959,
+      "relative_weight_error": 3.164135620181696e-14,
+      "early_vertical_N": 0.01305207140093598,
+      "early_relative_error": 0.007944228287151356,
+      "crossings_s": [
+        3.7827499999992633
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.81629210824819,
+      "end_angle_deg": 359.8882697984004,
+      "margin_mm": 1.0061,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.777,
+          1.13293,
+          -0.00223,
+          -29.37103
+        ]
+      }
+    },
+    {
+      "pill": "oil",
+      "mode": "edge",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 5.927808407344468e-07,
+      "extent_xyz_mm": [
+        8.5,
+        25.0,
+        8.5
+      ],
+      "center_shift_mm": -0.021746883322446564,
+      "floor_gap_mm": -0.0008704192931752175,
+      "expected_weight_N": 0.0129492,
+      "measured_vertical_N": 0.012949200000000063,
+      "relative_weight_error": 4.884981308350689e-15,
+      "early_vertical_N": 0.013052106114911284,
+      "early_relative_error": 0.007946909068613062,
+      "crossings_s": [
+        3.775999999999267
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.82725713020942,
+      "end_angle_deg": 359.8882697984835,
+      "margin_mm": 1.3259,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.77,
+          1.24542,
+          0.03886,
+          -29.15386
+        ]
+      }
+    },
+    {
+      "pill": "far10",
+      "mode": "bare",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.098625355577193e-07,
+      "extent_xyz_mm": [
+        7.9,
+        4.0,
+        10.9
+      ],
+      "center_shift_mm": -0.03758198554452541,
+      "floor_gap_mm": -0.0008317802858037737,
+      "expected_weight_N": 0.0025506,
+      "measured_vertical_N": 0.0025505999899099524,
+      "relative_weight_error": 3.9559506781472464e-09,
+      "early_vertical_N": 0.002550599981171109,
+      "early_relative_error": 7.3821418977715325e-09,
+      "crossings_s": [
+        3.7784999999992657
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.294958889639304,
+      "end_angle_deg": 359.88826979841696,
+      "margin_mm": 1.0905,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.772,
+          1.42283,
+          0.0,
+          -29.0966
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "bare",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376777482226e-07,
+      "extent_xyz_mm": [
+        7.1,
+        3.2,
+        7.1
+      ],
+      "center_shift_mm": -0.04413557616067365,
+      "floor_gap_mm": -0.0004300721815688746,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012752999999999992,
+      "relative_weight_error": 6.661338147750939e-16,
+      "early_vertical_N": 0.00127529999979654,
+      "early_relative_error": 1.59539048638635e-10,
+      "crossings_s": [
+        3.7764999999992668
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.46152007037745,
+      "end_angle_deg": 359.8882697984894,
+      "margin_mm": 1.1093,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          1.80843,
+          -0.0,
+          -29.43019
+        ]
+      }
+    },
+    {
+      "pill": "zetia",
+      "mode": "bare",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.910231373516256e-07,
+      "extent_xyz_mm": [
+        2.6,
+        8.1,
+        4.1
+      ],
+      "center_shift_mm": -0.000428285983403498,
+      "floor_gap_mm": -0.00042823842290573566,
+      "expected_weight_N": 0.0009809999999999999,
+      "measured_vertical_N": 0.000981000000000011,
+      "relative_weight_error": 1.1324274851176597e-14,
+      "early_vertical_N": 0.0009810000000000307,
+      "early_relative_error": 3.1308289294429414e-14,
+      "crossings_s": [
+        3.7767499999992666
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -50.70047239148124,
+      "end_angle_deg": 359.8882697984468,
+      "margin_mm": 1.03,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.771,
+          3.56262,
+          0.02215,
+          -29.40259
+        ]
+      }
+    },
+    {
+      "pill": "zoloft",
+      "mode": "bare",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.2080280082094948e-07,
+      "extent_xyz_mm": [
+        3.4,
+        10.0,
+        4.2
+      ],
+      "center_shift_mm": -0.0004289796832743775,
+      "floor_gap_mm": -0.0004288843785644758,
+      "expected_weight_N": 0.0014715,
+      "measured_vertical_N": 0.0014714999999999852,
+      "relative_weight_error": 9.992007221626409e-15,
+      "early_vertical_N": 0.0014714999999999312,
+      "early_relative_error": 4.674038933671909e-14,
+      "crossings_s": [
+        3.7752499999992675
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.9004290019355,
+      "end_angle_deg": 359.8882697984146,
+      "margin_mm": 1.0301,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.769,
+          3.33578,
+          0.00798,
+          -29.28492
+        ]
+      }
+    },
+    {
+      "pill": "adderall",
+      "mode": "bare",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.985933789119985e-07,
+      "extent_xyz_mm": [
+        9.0,
+        3.6,
+        9.0
+      ],
+      "center_shift_mm": -0.05426731896865533,
+      "floor_gap_mm": -0.0008245660544226041,
+      "expected_weight_N": 0.0021582,
+      "measured_vertical_N": 0.0021581999895764876,
+      "relative_weight_error": 4.8297249533035824e-09,
+      "early_vertical_N": 0.002158199999376506,
+      "early_relative_error": 2.8889535208520556e-10,
+      "crossings_s": [
+        3.7827499999992633
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.550237609964476,
+      "end_angle_deg": 359.888269798499,
+      "margin_mm": 1.1195,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.777,
+          0.40403,
+          0.0,
+          -29.21315
+        ]
+      }
+    },
+    {
+      "pill": "d3",
+      "mode": "bare",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 2.0239236853057372e-07,
+      "extent_xyz_mm": [
+        4.5,
+        11.0,
+        4.5
+      ],
+      "center_shift_mm": -0.011817480405344583,
+      "floor_gap_mm": -0.0008747238259338985,
+      "expected_weight_N": 0.0015696,
+      "measured_vertical_N": 0.001569599999999921,
+      "relative_weight_error": 5.029310301551959e-14,
+      "early_vertical_N": 0.0015695992753495082,
+      "early_relative_error": 4.616784478050917e-07,
+      "crossings_s": [
+        3.7622499999992747
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -49.81429483713318,
+      "end_angle_deg": 359.8882697984278,
+      "margin_mm": 1.3181,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.756,
+          2.85912,
+          0.04504,
+          -29.15579
+        ]
+      }
+    },
+    {
+      "pill": "multi",
+      "mode": "bare",
+      "posture": "side",
+      "initial_contacts": 0,
+      "mesh_error_mm": 3.281532287865322e-07,
+      "extent_xyz_mm": [
+        6.0,
+        19.0,
+        8.0
+      ],
+      "center_shift_mm": -0.0004282703360658502,
+      "floor_gap_mm": -0.00042827035653125733,
+      "expected_weight_N": 0.0093195,
+      "measured_vertical_N": 0.009319500000000031,
+      "relative_weight_error": 3.3306690738754696e-15,
+      "early_vertical_N": 0.009319500000000442,
+      "early_relative_error": 4.75175454539567e-14,
+      "crossings_s": [
+        3.796249999999256
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.00042890656806,
+      "end_angle_deg": 359.88826979849534,
+      "margin_mm": 0.9871,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.79,
+          0.66152,
+          -0.11096,
+          -29.08781
+        ]
+      }
+    },
+    {
+      "pill": "oil",
+      "mode": "bare",
+      "posture": "flat",
+      "initial_contacts": 0,
+      "mesh_error_mm": 5.927808407344468e-07,
+      "extent_xyz_mm": [
+        8.5,
+        25.0,
+        8.5
+      ],
+      "center_shift_mm": -0.021746883322446564,
+      "floor_gap_mm": -0.0008704192931752175,
+      "expected_weight_N": 0.0129492,
+      "measured_vertical_N": 0.012949200000000063,
+      "relative_weight_error": 4.884981308350689e-15,
+      "early_vertical_N": 0.013052106114911284,
+      "early_relative_error": 0.007946909068613062,
+      "crossings_s": [
+        3.775999999999267
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -47.82725713020942,
+      "end_angle_deg": 359.8882697984835,
+      "margin_mm": 1.3259,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.77,
+          1.24542,
+          0.03886,
+          -29.15386
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "covers9",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376777482226e-07,
+      "extent_xyz_mm": [
+        7.1,
+        3.2,
+        7.1
+      ],
+      "center_shift_mm": -0.04413557052607331,
+      "floor_gap_mm": -0.00043006349383034603,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.0012753,
+      "relative_weight_error": 0.0,
+      "early_vertical_N": 0.0012752999998756989,
+      "early_relative_error": 9.746814466637943e-11,
+      "crossings_s": [
+        3.638500000001574
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.457055680152905,
+      "end_angle_deg": 359.8861766572962,
+      "margin_mm": 1.1093,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.633,
+          1.6409,
+          -0.0,
+          -29.40082
+        ]
+      }
+    },
+    {
+      "pill": "far5",
+      "mode": "all9",
+      "posture": "upright",
+      "initial_contacts": 0,
+      "mesh_error_mm": 1.7870376777482226e-07,
+      "extent_xyz_mm": [
+        7.1,
+        3.2,
+        7.1
+      ],
+      "center_shift_mm": -0.044136965811498285,
+      "floor_gap_mm": -0.0004314712209119165,
+      "expected_weight_N": 0.0012753,
+      "measured_vertical_N": 0.001275299999999997,
+      "relative_weight_error": 2.3314683517128287e-15,
+      "early_vertical_N": 0.0012752999998767308,
+      "early_relative_error": 9.665901412603262e-11,
+      "crossings_s": [
+        3.6243750000015567
+      ],
+      "exits": [
+        0
+      ],
+      "status": "complete",
+      "drops": 1,
+      "pinch_ms": 0,
+      "exit_z_mm": -48.49155323460386,
+      "end_angle_deg": 359.8861766573308,
+      "margin_mm": 3.0062,
+      "samples_at_cap": 0,
+      "chute": {
+        "0": [
+          3.618,
+          1.61778,
+          0.0,
+          -29.00255
+        ]
+      }
+    }
+  ]
+}

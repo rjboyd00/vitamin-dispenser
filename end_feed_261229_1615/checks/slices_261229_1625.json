@@ -1,0 +1,338 @@
+[
+  {
+    "stl": "01_common_head_261229_1625.stl",
+    "grams": 29.02,
+    "seconds": 4128,
+    "model_seconds": 3688,
+    "layers": 62,
+    "warnings": "",
+    "triangles": 9864,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      91.7,
+      110.6847,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_four_000_261229_1625.stl",
+    "grams": 37.62,
+    "seconds": 5282,
+    "model_seconds": 4842,
+    "layers": 502,
+    "warnings": "",
+    "triangles": 8182,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      71.825,
+      136.845,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_four_00_261229_1625.stl",
+    "grams": 38.15,
+    "seconds": 5245,
+    "model_seconds": 4805,
+    "layers": 509,
+    "warnings": "",
+    "triangles": 8214,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      77.225,
+      137.52,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_four_oval_261229_1625.stl",
+    "grams": 35.5,
+    "seconds": 4806,
+    "model_seconds": 4366,
+    "layers": 510,
+    "warnings": "",
+    "triangles": 7172,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      88.025,
+      137.1,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_pair_000_261229_1625.stl",
+    "grams": 22.83,
+    "seconds": 3343,
+    "model_seconds": 2902,
+    "layers": 305,
+    "warnings": "",
+    "triangles": 6446,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      104.965,
+      136.845,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_pair_00_261229_1625.stl",
+    "grams": 23.56,
+    "seconds": 3398,
+    "model_seconds": 2958,
+    "layers": 311,
+    "warnings": "",
+    "triangles": 6382,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      107.665,
+      137.52,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "02_pair_oval_261229_1625.stl",
+    "grams": 21.86,
+    "seconds": 3128,
+    "model_seconds": 2688,
+    "layers": 312,
+    "warnings": "",
+    "triangles": 5756,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      113.065,
+      137.1,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  },
+  {
+    "stl": "03_spare_cover_261229_1625.stl",
+    "grams": 6.12,
+    "seconds": 1048,
+    "model_seconds": 608,
+    "layers": 91,
+    "warnings": "",
+    "triangles": 1544,
+    "slicer": "02.09.02.65",
+    "settings": {
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "brim_width": "0",
+      "curr_bed_type": "Textured PEI Plate",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "printer_settings_id": "Bambu Lab H3C 0.4 nozzle",
+      "print_settings_id": "0.20mm Standard @BBL H3C",
+      "filament_settings_id": [
+        "Bambu PLA Basic @BBL H3C"
+      ],
+      "nozzle_volume_type": [
+        "Standard"
+      ]
+    },
+    "xyz_shift_mm": [
+      135.925,
+      145.3,
+      0.0
+    ],
+    "cli_diagnostics": [
+      "cli mode, Current BambuStudio Version 02.09.02.65",
+      "no filament colors found in projects",
+      "tree support default to organic support",
+      "Invalid T command (T65535)."
+    ]
+  }
+]

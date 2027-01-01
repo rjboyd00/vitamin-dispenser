@@ -1,0 +1,315 @@
+study,section,name,n,clean,stall,timeout,empty,multi,flags,two,inlet,paused,aligned_before,near,aligned,median_angle,seated,stalled_seated,exit_seated,other_pinch,all_n,all_clean,all_stall,all_timeout,all_empty,all_multi,all_flags,lock_fail,all_lock_fail
+screen,design,direct.cradle.fixed,24,8,11,0,4,0,10,0,22,24,8,21,12,7.48,12,3,8,1,24,8,11,0,4,0,10,0,0
+screen,design,direct.scoop.fixed,24,8,12,0,3,0,10,0,23,24,10,20,11,9.1,10,1,8,1,24,8,12,0,3,0,10,0,0
+screen,design,direct.standard.fixed,24,8,12,0,3,0,8,0,23,24,9,21,12,5.41,11,2,8,1,24,8,12,0,3,0,8,0,0
+screen,design,ledge.cradle.fixed,24,6,14,0,1,0,15,0,22,24,16,22,20,3.73,20,11,6,3,24,6,14,0,1,0,15,0,0
+screen,design,ledge.scoop.fixed,24,9,12,0,1,0,10,0,22,24,17,23,20,3.32,20,9,9,2,24,9,12,0,1,0,10,0,0
+screen,design,ledge.standard.fixed,24,9,11,0,1,0,12,0,22,24,16,22,20,2.68,20,8,9,3,24,9,11,0,1,0,12,0,0
+screen,design,relief.cradle.fixed,24,15,3,0,6,0,1,0,16,24,7,18,15,3.63,15,0,15,0,24,15,3,0,6,0,1,0,0
+screen,design,relief.scoop.fixed,24,11,7,0,6,0,4,0,16,24,5,18,16,2.93,16,5,11,0,24,11,7,0,6,0,4,0,0
+screen,design,relief.standard.fixed,24,11,6,0,6,0,3,0,16,24,5,18,14,4.41,14,2,11,1,24,11,6,0,6,0,3,0,0
+screen,design,shelf.cradle.fixed,24,18,3,1,2,0,4,0,23,23,10,21,18,2.2,18,0,18,0,24,18,3,1,2,0,4,0,0
+screen,design,shelf.scoop.fixed,24,10,13,0,1,0,10,0,23,24,10,22,15,4.01,15,5,10,0,24,10,13,0,1,0,10,0,0
+screen,design,shelf.standard.fixed,24,16,3,0,5,0,3,0,23,24,12,19,17,2.4,17,1,16,0,24,16,3,0,5,0,3,0,0
+screen,design,track.cradle.fixed,24,16,2,0,6,0,1,0,17,24,12,18,17,3.79,17,1,16,0,24,16,2,0,6,0,1,0,0
+screen,design,track.scoop.fixed,24,16,2,0,6,0,1,0,17,24,12,18,16,3.82,16,0,16,0,24,16,2,0,6,0,1,0,0
+screen,design,track.standard.fixed,24,15,3,0,6,0,2,0,17,24,14,18,17,4.53,17,2,15,0,24,15,3,0,6,0,2,0,0
+screen,profile,direct.cradle.fixed / BA1,6,2,2,0,2,0,0,0,6,6,2,5,2,28.84,2,0,2,0,6,2,2,0,2,0,0,0,0
+screen,profile,direct.cradle.fixed / BE1,6,0,4,0,1,0,5,0,5,6,2,4,2,41.65,2,1,0,1,6,0,4,0,1,0,5,0,0
+screen,profile,direct.cradle.fixed / jp36,6,4,1,0,1,0,2,0,6,6,3,6,4,4.62,4,0,4,0,6,4,1,0,1,0,2,0,0
+screen,profile,direct.cradle.fixed / oil,6,2,4,0,0,0,3,0,5,6,1,6,4,8.0,4,2,2,0,6,2,4,0,0,0,3,0,0
+screen,profile,direct.scoop.fixed / BA1,6,2,1,0,3,0,2,0,6,6,3,4,2,16.73,2,0,2,0,6,2,1,0,3,0,2,0,0
+screen,profile,direct.scoop.fixed / BE1,6,2,3,0,0,0,3,0,6,6,3,5,3,2.16,3,0,2,1,6,2,3,0,0,0,3,0,0
+screen,profile,direct.scoop.fixed / jp36,6,3,3,0,0,0,2,0,6,6,3,6,3,21.0,3,0,3,0,6,3,3,0,0,0,2,0,0
+screen,profile,direct.scoop.fixed / oil,6,1,5,0,0,0,3,0,5,6,1,5,3,11.68,2,1,1,0,6,1,5,0,0,0,3,0,0
+screen,profile,direct.standard.fixed / BA1,6,2,3,0,1,0,1,0,6,6,3,6,3,19.79,2,0,2,0,6,2,3,0,1,0,1,0,0
+screen,profile,direct.standard.fixed / BE1,6,1,4,0,1,0,2,0,6,6,3,4,2,33.6,2,1,1,0,6,1,4,0,1,0,2,0,0
+screen,profile,direct.standard.fixed / jp36,6,3,1,0,1,0,2,0,6,6,3,6,4,3.37,4,0,3,1,6,3,1,0,1,0,2,0,0
+screen,profile,direct.standard.fixed / oil,6,2,4,0,0,0,3,0,5,6,0,5,3,4.6,3,1,2,0,6,2,4,0,0,0,3,0,0
+screen,profile,ledge.cradle.fixed / BA1,6,1,4,0,0,0,5,0,5,6,5,6,6,2.51,6,4,1,1,6,1,4,0,0,0,5,0,0
+screen,profile,ledge.cradle.fixed / BE1,6,1,5,0,0,0,4,0,6,6,5,5,5,3.5,5,4,1,0,6,1,5,0,0,0,4,0,0
+screen,profile,ledge.cradle.fixed / jp36,6,2,2,0,0,0,3,0,6,6,4,6,4,4.03,4,0,2,2,6,2,2,0,0,0,3,0,0
+screen,profile,ledge.cradle.fixed / oil,6,2,3,0,1,0,3,0,5,6,2,5,5,6.56,5,3,2,0,6,2,3,0,1,0,3,0,0
+screen,profile,ledge.scoop.fixed / BA1,6,1,5,0,0,0,4,0,5,6,5,6,6,1.33,6,5,1,0,6,1,5,0,0,0,4,0,0
+screen,profile,ledge.scoop.fixed / BE1,6,3,3,0,0,0,2,0,6,6,5,6,5,4.99,5,2,3,0,6,3,3,0,0,0,2,0,0
+screen,profile,ledge.scoop.fixed / jp36,6,2,2,0,0,0,2,0,6,6,4,6,4,2.84,4,0,2,2,6,2,2,0,0,0,2,0,0
+screen,profile,ledge.scoop.fixed / oil,6,3,2,0,1,0,2,0,5,6,3,5,5,1.95,5,2,3,0,6,3,2,0,1,0,2,0,0
+screen,profile,ledge.standard.fixed / BA1,6,1,3,0,0,0,5,0,5,6,5,6,6,1.34,6,3,1,2,6,1,3,0,0,0,5,0,0
+screen,profile,ledge.standard.fixed / BE1,6,2,3,0,0,0,3,0,6,6,5,5,5,3.63,5,2,2,1,6,2,3,0,0,0,3,0,0
+screen,profile,ledge.standard.fixed / jp36,6,4,2,0,0,0,1,0,6,6,3,6,4,3.56,4,0,4,0,6,4,2,0,0,0,1,0,0
+screen,profile,ledge.standard.fixed / oil,6,2,3,0,1,0,3,0,5,6,3,5,5,2.17,5,3,2,0,6,2,3,0,1,0,3,0,0
+screen,profile,relief.cradle.fixed / BA1,6,5,1,0,0,0,0,0,6,6,4,6,5,2.73,5,0,5,0,6,5,1,0,0,0,0,0,0
+screen,profile,relief.cradle.fixed / BE1,6,3,0,0,3,0,0,0,2,6,1,3,3,4.63,3,0,3,0,6,3,0,0,3,0,0,0,0
+screen,profile,relief.cradle.fixed / jp36,6,4,1,0,1,0,0,0,4,6,0,5,4,3.94,4,0,4,0,6,4,1,0,1,0,0,0,0
+screen,profile,relief.cradle.fixed / oil,6,3,1,0,2,0,1,0,4,6,2,4,3,1.67,3,0,3,0,6,3,1,0,2,0,1,0,0
+screen,profile,relief.scoop.fixed / BA1,6,3,3,0,0,0,2,0,6,6,2,6,5,0.96,5,2,3,0,6,3,3,0,0,0,2,0,0
+screen,profile,relief.scoop.fixed / BE1,6,3,0,0,3,0,0,0,2,6,1,3,3,1.66,3,0,3,0,6,3,0,0,3,0,0,0,0
+screen,profile,relief.scoop.fixed / jp36,6,3,2,0,1,0,1,0,4,6,0,5,5,3.47,5,2,3,0,6,3,2,0,1,0,1,0,0
+screen,profile,relief.scoop.fixed / oil,6,2,2,0,2,0,1,0,4,6,2,4,3,6.36,3,1,2,0,6,2,2,0,2,0,1,0,0
+screen,profile,relief.standard.fixed / BA1,6,3,2,0,0,0,2,0,6,6,3,6,5,3.73,5,1,3,1,6,3,2,0,0,0,2,0,0
+screen,profile,relief.standard.fixed / BE1,6,2,1,0,3,0,1,0,2,6,1,3,2,4.63,2,0,2,0,6,2,1,0,3,0,1,0,0
+screen,profile,relief.standard.fixed / jp36,6,3,2,0,1,0,0,0,4,6,0,5,4,4.41,4,1,3,0,6,3,2,0,1,0,0,0,0
+screen,profile,relief.standard.fixed / oil,6,3,1,0,2,0,0,0,4,6,1,4,3,4.81,3,0,3,0,6,3,1,0,2,0,0,0,0
+screen,profile,shelf.cradle.fixed / BA1,6,3,1,1,1,0,2,0,5,5,0,4,3,2.18,3,0,3,0,6,3,1,1,1,0,2,0,0
+screen,profile,shelf.cradle.fixed / BE1,6,6,0,0,0,0,0,0,6,6,3,6,6,1.82,6,0,6,0,6,6,0,0,0,0,0,0,0
+screen,profile,shelf.cradle.fixed / jp36,6,4,1,0,1,0,1,0,6,6,4,5,4,3.16,4,0,4,0,6,4,1,0,1,0,1,0,0
+screen,profile,shelf.cradle.fixed / oil,6,5,1,0,0,0,1,0,6,6,3,6,5,2.97,5,0,5,0,6,5,1,0,0,0,1,0,0
+screen,profile,shelf.scoop.fixed / BA1,6,1,4,0,1,0,4,0,5,6,1,5,3,3.93,3,2,1,0,6,1,4,0,1,0,4,0,0
+screen,profile,shelf.scoop.fixed / BE1,6,4,2,0,0,0,1,0,6,6,5,6,5,0.76,5,1,4,0,6,4,2,0,0,0,1,0,0
+screen,profile,shelf.scoop.fixed / jp36,6,3,3,0,0,0,1,0,6,6,2,6,3,31.91,3,0,3,0,6,3,3,0,0,0,1,0,0
+screen,profile,shelf.scoop.fixed / oil,6,2,4,0,0,0,4,0,6,6,2,5,4,2.34,4,2,2,0,6,2,4,0,0,0,4,0,0
+screen,profile,shelf.standard.fixed / BA1,6,4,0,0,2,0,0,0,5,6,1,4,4,0.59,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,shelf.standard.fixed / BE1,6,6,0,0,0,0,0,0,6,6,5,6,6,1.45,6,0,6,0,6,6,0,0,0,0,0,0,0
+screen,profile,shelf.standard.fixed / jp36,6,4,1,0,1,0,1,0,6,6,4,5,4,1.68,4,0,4,0,6,4,1,0,1,0,1,0,0
+screen,profile,shelf.standard.fixed / oil,6,2,2,0,2,0,2,0,6,6,2,4,3,7.19,3,1,2,0,6,2,2,0,2,0,2,0,0
+screen,profile,track.cradle.fixed / BA1,6,4,0,0,2,0,0,0,4,6,2,4,4,3.64,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,track.cradle.fixed / BE1,6,4,0,0,2,0,0,0,4,6,4,4,4,4.22,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,track.cradle.fixed / jp36,6,5,1,0,0,0,0,0,6,6,3,6,5,4.04,5,0,5,0,6,5,1,0,0,0,0,0,0
+screen,profile,track.cradle.fixed / oil,6,3,1,0,2,0,1,0,3,6,3,4,4,1.38,4,1,3,0,6,3,1,0,2,0,1,0,0
+screen,profile,track.scoop.fixed / BA1,6,4,0,0,2,0,0,0,4,6,3,4,4,3.99,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,track.scoop.fixed / BE1,6,4,0,0,2,0,0,0,4,6,4,4,4,2.74,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,track.scoop.fixed / jp36,6,5,1,0,0,0,0,0,6,6,3,6,5,4.06,5,0,5,0,6,5,1,0,0,0,0,0,0
+screen,profile,track.scoop.fixed / oil,6,3,1,0,2,0,1,0,3,6,2,4,3,1.68,3,0,3,0,6,3,1,0,2,0,1,0,0
+screen,profile,track.standard.fixed / BA1,6,4,0,0,2,0,0,0,4,6,3,4,4,2.89,4,0,4,0,6,4,0,0,2,0,0,0,0
+screen,profile,track.standard.fixed / BE1,6,3,1,0,2,0,1,0,4,6,4,4,4,1.63,4,1,3,0,6,3,1,0,2,0,1,0,0
+screen,profile,track.standard.fixed / jp36,6,5,1,0,0,0,0,0,6,6,4,6,5,4.59,5,0,5,0,6,5,1,0,0,0,0,0,0
+screen,profile,track.standard.fixed / oil,6,3,1,0,2,0,1,0,3,6,3,4,4,6.77,4,1,3,0,6,3,1,0,2,0,1,0,0
+screen,chute,direct,72,24,35,0,10,0,28,0,68,72,27,62,35,7.07,33,6,24,3,72,24,35,0,10,0,28,0,0
+screen,chute,ledge,72,24,37,0,3,0,37,0,66,72,49,67,60,3.32,60,28,24,8,72,24,37,0,3,0,37,0,0
+screen,chute,relief,72,37,16,0,18,0,8,0,48,72,17,54,45,3.6,45,7,37,1,72,37,16,0,18,0,8,0,0
+screen,chute,shelf,72,44,19,1,8,0,17,0,69,71,32,62,50,2.37,50,6,44,0,72,44,19,1,8,0,17,0,0
+screen,chute,track,72,47,7,0,18,0,4,0,51,72,38,54,50,4.02,50,3,47,0,72,47,7,0,18,0,4,0,0
+screen,pocket,cradle,120,63,33,1,19,0,31,0,100,119,53,100,82,3.79,82,15,63,4,120,63,33,1,19,0,31,0,0
+screen,pocket,scoop,120,54,46,0,17,0,35,0,101,120,54,101,78,3.53,77,20,54,3,120,54,46,0,17,0,35,0,0
+screen,pocket,standard,120,59,35,0,21,0,28,0,101,120,56,98,80,3.65,79,15,59,5,120,59,35,0,21,0,28,0,0
+spacing,design,track125h28.cradle.fixed,20,13,3,0,4,0,3,0,15,20,10,16,13,4.73,12,0,12,0,20,13,3,0,4,0,3,0,0
+spacing,design,track125h37.cradle.fixed,20,14,2,0,3,0,2,0,17,20,16,17,15,3.53,15,0,14,1,20,14,2,0,3,0,2,0,0
+spacing,design,track125h43.cradle.fixed,20,12,1,0,7,0,1,0,11,20,10,13,12,4.0,12,0,12,0,20,12,1,0,7,0,1,0,0
+spacing,design,track225h28.cradle.fixed,20,16,1,0,3,0,1,0,17,20,7,17,16,2.82,16,0,16,0,20,16,1,0,3,0,1,0,0
+spacing,design,track225h37.cradle.fixed,20,14,3,0,3,0,1,0,16,20,13,17,16,4.16,16,2,14,0,20,14,3,0,3,0,1,0,0
+spacing,design,track225h43.cradle.fixed,20,15,0,0,4,0,1,0,14,20,14,16,16,3.37,16,0,15,1,20,15,0,0,4,0,1,0,0
+spacing,design,track75h28.cradle.fixed,20,14,4,0,2,0,3,0,15,20,13,16,15,4.19,15,1,14,0,20,14,4,0,2,0,3,0,0
+spacing,design,track75h37.cradle.fixed,20,14,2,0,4,0,0,0,14,20,12,16,14,3.88,14,0,14,0,20,14,2,0,4,0,0,0,0
+spacing,design,track75h43.cradle.fixed,20,13,1,0,6,0,1,0,12,20,11,14,13,3.94,13,0,13,0,20,13,1,0,6,0,1,0,0
+spacing,profile,track125h28.cradle.fixed / BB1,5,2,1,0,2,0,1,0,3,5,2,3,2,5.31,2,0,2,0,5,2,1,0,2,0,1,0,0
+spacing,profile,track125h28.cradle.fixed / BI1,5,4,0,0,1,0,0,0,4,5,4,4,4,4.23,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track125h28.cradle.fixed / jp36,5,4,0,0,1,0,0,0,5,5,3,4,4,4.38,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track125h28.cradle.fixed / oil,5,3,2,0,0,0,2,0,3,5,1,5,3,11.27,2,0,2,0,5,3,2,0,0,0,2,0,0
+spacing,profile,track125h37.cradle.fixed / BB1,5,4,0,0,1,0,0,0,4,5,4,4,4,3.99,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track125h37.cradle.fixed / BI1,5,3,0,0,2,0,0,0,3,5,3,3,3,2.32,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track125h37.cradle.fixed / jp36,5,4,1,0,0,0,0,0,5,5,4,5,4,4.47,4,0,4,0,5,4,1,0,0,0,0,0,0
+spacing,profile,track125h37.cradle.fixed / oil,5,3,1,0,0,0,2,0,5,5,5,5,4,1.17,4,0,3,1,5,3,1,0,0,0,2,0,0
+spacing,profile,track125h43.cradle.fixed / BB1,5,3,0,0,2,0,0,0,3,5,3,3,3,3.71,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track125h43.cradle.fixed / BI1,5,3,0,0,2,0,0,0,3,5,2,3,3,4.3,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track125h43.cradle.fixed / jp36,5,3,1,0,1,0,1,0,2,5,2,4,3,2.98,3,0,3,0,5,3,1,0,1,0,1,0,0
+spacing,profile,track125h43.cradle.fixed / oil,5,3,0,0,2,0,0,0,3,5,3,3,3,8.22,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track225h28.cradle.fixed / BB1,5,3,0,0,2,0,0,0,4,5,1,3,3,0.53,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track225h28.cradle.fixed / BI1,5,4,0,0,1,0,0,0,3,5,2,4,4,3.42,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track225h28.cradle.fixed / jp36,5,5,0,0,0,0,0,0,5,5,2,5,5,2.89,5,0,5,0,5,5,0,0,0,0,0,0,0
+spacing,profile,track225h28.cradle.fixed / oil,5,4,1,0,0,0,1,0,5,5,2,5,4,2.82,4,0,4,0,5,4,1,0,0,0,1,0,0
+spacing,profile,track225h37.cradle.fixed / BB1,5,3,1,0,1,0,0,0,3,5,3,4,3,5.16,3,0,3,0,5,3,1,0,1,0,0,0,0
+spacing,profile,track225h37.cradle.fixed / BI1,5,3,0,0,2,0,0,0,3,5,3,3,3,1.37,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track225h37.cradle.fixed / jp36,5,5,0,0,0,0,0,0,5,5,4,5,5,1.97,5,0,5,0,5,5,0,0,0,0,0,0,0
+spacing,profile,track225h37.cradle.fixed / oil,5,3,2,0,0,0,1,0,5,5,3,5,5,6.99,5,2,3,0,5,3,2,0,0,0,1,0,0
+spacing,profile,track225h43.cradle.fixed / BB1,5,5,0,0,0,0,0,0,4,5,4,5,5,3.26,5,0,5,0,5,5,0,0,0,0,0,0,0
+spacing,profile,track225h43.cradle.fixed / BI1,5,2,0,0,3,0,0,0,2,5,2,2,2,2.41,2,0,2,0,5,2,0,0,3,0,0,0,0
+spacing,profile,track225h43.cradle.fixed / jp36,5,4,0,0,0,0,1,0,4,5,4,5,5,3.38,5,0,4,1,5,4,0,0,0,0,1,0,0
+spacing,profile,track225h43.cradle.fixed / oil,5,4,0,0,1,0,0,0,4,5,4,4,4,4.47,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track75h28.cradle.fixed / BB1,5,2,2,0,1,0,2,0,3,5,2,3,2,5.2,2,0,2,0,5,2,2,0,1,0,2,0,0
+spacing,profile,track75h28.cradle.fixed / BI1,5,4,0,0,1,0,0,0,4,5,4,4,4,1.54,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track75h28.cradle.fixed / jp36,5,5,0,0,0,0,0,0,4,5,3,5,5,4.33,5,0,5,0,5,5,0,0,0,0,0,0,0
+spacing,profile,track75h28.cradle.fixed / oil,5,3,2,0,0,0,1,0,4,5,4,4,4,4.22,4,1,3,0,5,3,2,0,0,0,1,0,0
+spacing,profile,track75h37.cradle.fixed / BB1,5,3,1,0,1,0,0,0,4,5,3,4,3,3.4,3,0,3,0,5,3,1,0,1,0,0,0,0
+spacing,profile,track75h37.cradle.fixed / BI1,5,3,0,0,2,0,0,0,3,5,3,3,3,3.17,3,0,3,0,5,3,0,0,2,0,0,0,0
+spacing,profile,track75h37.cradle.fixed / jp36,5,4,1,0,0,0,0,0,4,5,3,5,4,4.43,4,0,4,0,5,4,1,0,0,0,0,0,0
+spacing,profile,track75h37.cradle.fixed / oil,5,4,0,0,1,0,0,0,3,5,3,4,4,5.06,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track75h43.cradle.fixed / BB1,5,4,0,0,1,0,0,0,4,5,4,4,4,2.29,4,0,4,0,5,4,0,0,1,0,0,0,0
+spacing,profile,track75h43.cradle.fixed / BI1,5,2,0,0,3,0,0,0,2,5,1,2,2,2.28,2,0,2,0,5,2,0,0,3,0,0,0,0
+spacing,profile,track75h43.cradle.fixed / jp36,5,4,1,0,0,0,1,0,3,5,3,5,4,4.59,4,0,4,0,5,4,1,0,0,0,1,0,0
+spacing,profile,track75h43.cradle.fixed / oil,5,3,0,0,2,0,0,0,3,5,3,3,3,3.69,3,0,3,0,5,3,0,0,2,0,0,0,0
+compare,design,direct.standard.fixed,48,16,22,0,7,0,15,6,47,48,17,37,19,8.27,19,0,16,3,74,24,32,0,15,0,22,0,0
+compare,design,shelf.cradle.Y,48,28,13,1,4,0,15,17,48,46,26,42,33,1.62,33,3,28,2,82,46,22,1,11,0,24,0,0
+compare,design,shelf.cradle.YZ,48,29,12,1,5,0,14,16,48,46,26,42,33,1.96,33,4,29,0,82,45,21,1,13,0,21,1,1
+compare,design,shelf.cradle.Z,48,28,12,1,4,0,15,17,48,46,26,42,32,1.92,32,3,27,2,82,45,21,1,11,0,25,1,1
+compare,design,shelf.cradle.fixed,48,29,12,1,5,0,15,20,48,46,26,41,32,2.0,32,2,29,1,83,49,19,2,12,0,21,0,0
+compare,design,shelf.cradle.zero,48,31,10,1,5,0,11,18,48,46,26,42,34,2.69,34,2,31,1,85,49,19,1,13,0,20,0,0
+compare,design,shelf.standard.fixed,48,31,8,2,7,0,8,18,48,46,28,38,33,2.94,33,2,31,0,86,51,16,2,17,0,15,0,0
+compare,design,track.cradle.Y,48,30,9,0,7,0,8,18,39,48,25,41,37,3.17,37,5,30,2,87,51,12,0,21,0,11,0,0
+compare,design,track.cradle.YZ,48,34,7,0,7,0,4,21,39,48,25,41,38,1.92,38,4,34,0,89,57,11,0,21,0,5,0,0
+compare,design,track.cradle.Z,48,33,7,0,7,0,4,17,39,48,25,41,38,3.14,38,4,33,1,89,52,13,0,22,0,8,0,0
+compare,design,track.cradle.fixed,48,33,7,0,7,0,4,17,39,48,25,41,38,2.52,38,4,33,1,89,52,12,0,22,0,9,0,0
+compare,design,track.cradle.zero,48,33,7,0,7,0,5,18,39,48,25,41,38,2.69,38,4,33,1,89,54,12,0,20,0,11,0,0
+compare,profile,direct.standard.fixed / BC1,6,2,3,0,1,0,1,1,6,6,3,4,2,14.26,2,0,2,0,9,3,5,0,1,0,3,0,0
+compare,profile,direct.standard.fixed / BG1,6,1,4,0,1,0,1,0,5,6,1,4,1,64.66,1,0,1,0,8,1,4,0,3,0,1,0,0
+compare,profile,direct.standard.fixed / BK1,6,1,3,0,2,0,3,1,6,6,1,4,1,49.42,1,0,1,0,9,3,3,0,3,0,3,0,0
+compare,profile,direct.standard.fixed / jp33,6,2,3,0,0,0,3,0,6,6,2,6,3,29.72,3,0,2,1,9,3,4,0,1,0,3,0,0
+compare,profile,direct.standard.fixed / jp37,6,3,2,0,0,0,2,3,6,6,3,6,4,3.42,4,0,3,1,10,6,3,0,0,0,2,0,0
+compare,profile,direct.standard.fixed / jp38,6,2,3,0,1,0,2,0,6,6,1,4,2,29.51,2,0,2,0,9,2,5,0,2,0,3,0,0
+compare,profile,direct.standard.fixed / oil,6,1,4,0,1,0,2,0,6,6,1,4,1,29.4,1,0,1,0,8,1,5,0,2,0,3,0,0
+compare,profile,direct.standard.fixed / size00,6,4,0,0,1,0,1,1,6,6,5,5,5,2.75,5,0,4,1,12,5,3,0,3,0,4,0,0
+compare,profile,shelf.cradle.Y / BC1,6,4,2,0,0,0,2,4,6,5,3,5,4,1.12,4,0,4,0,10,8,2,0,0,0,2,0,0
+compare,profile,shelf.cradle.Y / BG1,6,5,0,0,1,0,0,3,6,6,5,5,5,0.99,5,0,5,0,12,8,2,0,2,0,2,0,0
+compare,profile,shelf.cradle.Y / BK1,6,5,1,0,0,0,1,2,6,6,1,6,5,3.54,5,0,5,0,11,7,2,0,2,0,2,0,0
+compare,profile,shelf.cradle.Y / jp33,6,0,5,0,0,0,5,0,6,6,3,6,3,18.81,3,2,0,1,7,0,6,0,0,0,6,0,0
+compare,profile,shelf.cradle.Y / jp37,6,1,2,1,1,0,4,0,6,5,3,5,3,0.94,3,1,1,1,9,1,5,1,1,0,7,0,0
+compare,profile,shelf.cradle.Y / jp38,6,4,1,0,1,0,1,3,6,6,3,5,4,1.25,4,0,4,0,11,8,1,0,2,0,1,0,0
+compare,profile,shelf.cradle.Y / oil,6,5,1,0,0,0,1,3,6,6,4,6,5,3.87,5,0,5,0,11,8,3,0,0,0,3,0,0
+compare,profile,shelf.cradle.Y / size00,6,4,1,0,1,0,1,2,6,6,4,4,4,2.44,4,0,4,0,11,6,1,0,4,0,1,0,0
+compare,profile,shelf.cradle.YZ / BC1,6,4,2,0,0,0,2,2,6,5,3,5,4,4.1,4,0,4,0,10,6,3,0,1,0,3,0,0
+compare,profile,shelf.cradle.YZ / BG1,6,5,0,0,1,0,0,4,6,6,5,5,5,0.83,5,0,5,0,12,9,1,0,2,0,0,0,0
+compare,profile,shelf.cradle.YZ / BK1,6,4,2,0,0,0,2,1,6,6,1,6,4,2.89,4,0,4,0,10,5,3,0,2,0,2,0,0
+compare,profile,shelf.cradle.YZ / jp33,6,1,4,0,0,0,5,0,6,6,3,6,4,1.8,4,3,1,0,7,1,5,0,0,0,6,1,1
+compare,profile,shelf.cradle.YZ / jp37,6,2,1,1,2,0,2,0,6,5,3,5,3,1.49,3,1,2,0,10,2,4,1,2,0,6,0,0
+compare,profile,shelf.cradle.YZ / jp38,6,4,1,0,1,0,1,3,6,6,3,5,4,1.18,4,0,4,0,11,7,2,0,2,0,1,0,0
+compare,profile,shelf.cradle.YZ / oil,6,5,1,0,0,0,1,4,6,6,4,6,5,3.83,5,0,5,0,11,9,2,0,0,0,2,0,0
+compare,profile,shelf.cradle.YZ / size00,6,4,1,0,1,0,1,2,6,6,4,4,4,1.09,4,0,4,0,11,6,1,0,4,0,1,0,0
+compare,profile,shelf.cradle.Z / BC1,6,4,2,0,0,0,2,3,6,5,3,5,4,4.1,4,0,4,0,10,7,3,0,0,0,3,0,0
+compare,profile,shelf.cradle.Z / BG1,6,5,0,0,1,0,0,4,6,6,5,5,5,1.83,5,0,5,0,12,9,1,0,2,0,1,0,0
+compare,profile,shelf.cradle.Z / BK1,6,4,2,0,0,0,2,1,6,6,1,6,4,4.25,4,0,4,0,10,5,3,0,2,0,3,0,0
+compare,profile,shelf.cradle.Z / jp33,6,1,3,0,0,0,4,0,6,6,3,6,3,17.43,3,2,0,1,8,1,5,0,0,0,6,1,1
+compare,profile,shelf.cradle.Z / jp37,6,1,1,1,2,0,3,0,6,5,3,5,3,0.55,3,1,1,1,10,1,4,1,2,0,7,0,0
+compare,profile,shelf.cradle.Z / jp38,6,4,2,0,0,0,2,3,6,6,3,5,4,1.82,4,0,4,0,10,7,3,0,0,0,3,0,0
+compare,profile,shelf.cradle.Z / oil,6,5,1,0,0,0,1,5,6,6,4,6,5,2.47,5,0,5,0,11,10,1,0,0,0,1,0,0
+compare,profile,shelf.cradle.Z / size00,6,4,1,0,1,0,1,1,6,6,4,4,4,0.62,4,0,4,0,11,5,1,0,5,0,1,0,0
+compare,profile,shelf.cradle.fixed / BC1,6,4,2,0,0,0,2,3,6,5,3,5,4,0.48,4,0,4,0,10,7,2,1,0,0,3,0,0
+compare,profile,shelf.cradle.fixed / BG1,6,5,0,0,1,0,0,4,6,6,5,5,5,0.35,5,0,5,0,12,9,1,0,2,0,1,0,0
+compare,profile,shelf.cradle.fixed / BK1,6,5,1,0,0,0,1,2,6,6,1,6,5,3.45,5,0,5,0,11,7,2,0,2,0,1,0,0
+compare,profile,shelf.cradle.fixed / jp33,6,1,5,0,0,0,4,1,6,6,3,6,2,34.87,2,1,1,0,7,2,5,0,0,0,4,0,0
+compare,profile,shelf.cradle.fixed / jp37,6,1,1,1,2,0,4,0,6,5,3,5,3,2.73,3,1,1,1,10,1,5,1,2,0,7,0,0
+compare,profile,shelf.cradle.fixed / jp38,6,4,1,0,1,0,2,3,6,6,3,4,4,0.36,4,0,4,0,11,7,2,0,2,0,3,0,0
+compare,profile,shelf.cradle.fixed / oil,6,5,1,0,0,0,1,5,6,6,4,6,5,4.19,5,0,5,0,11,10,1,0,0,0,1,0,0
+compare,profile,shelf.cradle.fixed / size00,6,4,1,0,1,0,1,2,6,6,4,4,4,0.77,4,0,4,0,11,6,1,0,4,0,1,0,0
+compare,profile,shelf.cradle.zero / BC1,6,4,2,0,0,0,1,3,6,5,3,5,4,2.4,4,0,4,0,10,7,3,0,0,0,2,0,0
+compare,profile,shelf.cradle.zero / BG1,6,5,0,0,1,0,0,4,6,6,5,5,5,0.56,5,0,5,0,12,9,1,0,2,0,0,0,0
+compare,profile,shelf.cradle.zero / BK1,6,5,1,0,0,0,1,2,6,6,1,6,5,3.34,5,0,5,0,11,7,2,0,2,0,2,0,0
+compare,profile,shelf.cradle.zero / jp33,6,3,3,0,0,0,2,0,6,6,3,6,4,4.25,4,1,3,0,9,3,5,0,0,0,5,0,0
+compare,profile,shelf.cradle.zero / jp37,6,1,1,1,2,0,4,0,6,5,3,5,3,3.85,3,1,1,1,10,1,4,1,2,0,7,0,0
+compare,profile,shelf.cradle.zero / jp38,6,4,1,0,1,0,1,3,6,6,3,5,4,0.81,4,0,4,0,11,7,2,0,2,0,2,0,0
+compare,profile,shelf.cradle.zero / oil,6,5,1,0,0,0,1,4,6,6,4,6,5,7.41,5,0,5,0,11,9,1,0,1,0,1,0,0
+compare,profile,shelf.cradle.zero / size00,6,4,1,0,1,0,1,2,6,6,4,4,4,2.59,4,0,4,0,11,6,1,0,4,0,1,0,0
+compare,profile,shelf.standard.fixed / BC1,6,4,1,0,1,0,1,3,6,6,3,4,4,3.45,4,0,4,0,11,7,1,0,3,0,1,0,0
+compare,profile,shelf.standard.fixed / BG1,6,6,0,0,0,0,0,4,6,6,6,6,6,1.64,6,0,6,0,12,10,1,0,1,0,1,0,0
+compare,profile,shelf.standard.fixed / BK1,6,4,1,0,1,0,1,2,6,6,2,4,4,2.67,4,0,4,0,11,6,2,0,3,0,2,0,0
+compare,profile,shelf.standard.fixed / jp33,6,2,3,1,0,0,3,1,6,5,2,5,3,7.05,3,1,2,0,8,3,4,1,0,0,4,0,0
+compare,profile,shelf.standard.fixed / jp37,6,2,1,1,2,0,1,1,6,5,3,5,3,3.97,3,1,2,0,10,3,4,1,2,0,3,0,0
+compare,profile,shelf.standard.fixed / jp38,6,4,0,0,2,0,0,2,6,6,4,4,4,2.09,4,0,4,0,12,7,1,0,4,0,1,0,0
+compare,profile,shelf.standard.fixed / oil,6,4,1,0,1,0,1,3,6,6,4,5,4,5.07,4,0,4,0,11,8,2,0,1,0,2,0,0
+compare,profile,shelf.standard.fixed / size00,6,5,1,0,0,0,1,2,6,6,4,5,5,0.39,5,0,5,0,11,7,1,0,3,0,1,0,0
+compare,profile,track.cradle.Y / BC1,6,4,0,0,2,0,0,3,4,6,3,4,4,3.07,4,0,4,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.Y / BG1,6,5,1,0,0,0,1,2,6,6,4,6,5,3.32,5,0,5,0,11,7,1,0,3,0,1,0,0
+compare,profile,track.cradle.Y / BK1,6,5,1,0,0,0,1,2,5,6,5,6,6,1.49,6,1,5,0,11,7,1,0,3,0,1,0,0
+compare,profile,track.cradle.Y / jp33,6,0,5,0,0,0,4,0,6,6,2,6,5,1.63,5,4,0,1,7,0,5,0,0,0,5,0,0
+compare,profile,track.cradle.Y / jp37,6,3,2,0,0,0,2,2,6,6,3,6,4,2.66,4,0,3,1,10,6,3,0,0,0,2,0,0
+compare,profile,track.cradle.Y / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,3.71,3,0,3,0,12,5,1,0,6,0,1,0,0
+compare,profile,track.cradle.Y / oil,6,6,0,0,0,0,0,3,5,6,1,6,6,2.25,6,0,6,0,12,9,1,0,2,0,1,0,0
+compare,profile,track.cradle.Y / size00,6,4,0,0,2,0,0,4,4,6,4,4,4,3.79,4,0,4,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.YZ / BC1,6,4,0,0,2,0,0,3,4,6,3,4,4,1.42,4,0,4,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.YZ / BG1,6,6,0,0,0,0,0,3,6,6,4,6,6,1.65,6,0,6,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.YZ / BK1,6,6,0,0,0,0,0,3,5,6,5,6,6,1.04,6,0,6,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.YZ / jp33,6,1,5,0,0,0,3,0,6,6,2,6,5,5.67,5,4,1,0,7,1,6,0,0,0,3,0,0
+compare,profile,track.cradle.YZ / jp37,6,4,2,0,0,0,1,3,6,6,3,6,4,1.76,4,0,4,0,10,7,3,0,0,0,1,0,0
+compare,profile,track.cradle.YZ / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,0.78,3,0,3,0,12,5,1,0,6,0,0,0,0
+compare,profile,track.cradle.YZ / oil,6,6,0,0,0,0,0,3,5,6,1,6,6,2.57,6,0,6,0,12,9,1,0,2,0,1,0,0
+compare,profile,track.cradle.YZ / size00,6,4,0,0,2,0,0,4,4,6,4,4,4,3.22,4,0,4,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.Z / BC1,6,4,0,0,2,0,0,3,4,6,3,4,4,3.84,4,0,4,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.Z / BG1,6,6,0,0,0,0,0,2,6,6,4,6,6,2.64,6,0,6,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.Z / BK1,6,6,0,0,0,0,0,3,5,6,5,6,6,1.36,6,0,6,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.Z / jp33,6,1,4,0,0,0,3,0,6,6,2,6,5,5.22,5,3,1,1,8,1,5,0,0,0,4,0,0
+compare,profile,track.cradle.Z / jp37,6,4,2,0,0,0,0,3,6,6,3,6,4,5.39,4,0,4,0,10,7,3,0,0,0,1,0,0
+compare,profile,track.cradle.Z / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,2.05,3,0,3,0,12,5,1,0,6,0,0,0,0
+compare,profile,track.cradle.Z / oil,6,5,1,0,0,0,1,2,5,6,1,6,6,4.49,6,1,5,0,11,7,2,0,2,0,2,0,0
+compare,profile,track.cradle.Z / size00,6,4,0,0,2,0,0,2,4,6,4,4,4,1.18,4,0,4,0,12,7,2,0,3,0,1,0,0
+compare,profile,track.cradle.fixed / BC1,6,4,0,0,2,0,0,3,4,6,3,4,4,2.48,4,0,4,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.fixed / BG1,6,6,0,0,0,0,0,2,6,6,4,6,6,2.16,6,0,6,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.fixed / BK1,6,6,0,0,0,0,0,3,5,6,5,6,6,3.76,6,0,6,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.fixed / jp33,6,1,4,0,0,0,3,0,6,6,2,6,5,3.21,5,3,1,1,8,1,5,0,0,0,4,0,0
+compare,profile,track.cradle.fixed / jp37,6,3,3,0,0,0,1,1,6,6,3,6,4,6.35,4,1,3,0,9,4,4,0,0,0,3,0,0
+compare,profile,track.cradle.fixed / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,2.57,3,0,3,0,12,5,1,0,6,0,1,0,0
+compare,profile,track.cradle.fixed / oil,6,6,0,0,0,0,0,2,5,6,1,6,6,2.02,6,0,6,0,12,8,2,0,2,0,1,0,0
+compare,profile,track.cradle.fixed / size00,6,4,0,0,2,0,0,4,4,6,4,4,4,2.2,4,0,4,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.zero / BC1,6,4,0,0,2,0,0,3,4,6,3,4,4,4.33,4,0,4,0,12,8,0,0,4,0,0,0,0
+compare,profile,track.cradle.zero / BG1,6,6,0,0,0,0,0,4,6,6,4,6,6,2.71,6,0,6,0,12,10,0,0,2,0,0,0,0
+compare,profile,track.cradle.zero / BK1,6,6,0,0,0,0,0,3,5,6,5,6,6,2.64,6,0,6,0,12,9,0,0,3,0,0,0,0
+compare,profile,track.cradle.zero / jp33,6,1,4,0,0,0,3,0,6,6,2,6,5,0.57,5,3,1,1,8,2,5,0,0,0,3,0,0
+compare,profile,track.cradle.zero / jp37,6,4,2,0,0,0,1,1,6,6,3,6,4,2.99,4,0,4,0,10,5,3,0,0,0,4,0,0
+compare,profile,track.cradle.zero / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,2.01,3,0,3,0,12,5,1,0,6,0,1,0,0
+compare,profile,track.cradle.zero / oil,6,5,1,0,0,0,1,1,5,6,1,6,6,2.6,6,1,5,0,11,6,3,0,2,0,3,0,0
+compare,profile,track.cradle.zero / size00,6,4,0,0,2,0,0,4,4,6,4,4,4,1.56,4,0,4,0,12,9,0,0,3,0,0,0,0
+matches,design,direct.cradle.fixed,48,16,22,0,7,0,11,2,47,48,18,40,19,27.6,19,0,16,3,74,20,35,0,15,0,19,0,0
+matches,design,ledge.cradle.fixed,48,15,22,0,1,0,26,6,47,48,34,45,41,1.28,40,15,15,10,74,23,33,0,4,0,38,0,0
+matches,design,relief.cradle.fixed,48,28,6,0,8,0,12,16,39,48,26,40,38,1.56,38,4,28,6,90,48,12,0,21,0,17,0,0
+matches,design,track.standard.fixed,48,33,6,0,7,0,4,18,38,48,22,41,37,3.23,37,2,33,2,90,54,13,0,21,0,7,0,0
+matches,profile,direct.cradle.fixed / BC1,6,3,2,0,1,0,0,1,6,6,3,4,3,1.55,3,0,3,0,10,5,3,0,2,0,0,0,0
+matches,profile,direct.cradle.fixed / BG1,6,1,3,0,2,0,1,0,5,6,1,3,1,59.36,1,0,1,0,9,1,4,0,4,0,2,0,0
+matches,profile,direct.cradle.fixed / BK1,6,1,3,0,2,0,2,0,6,6,1,5,1,48.38,1,0,1,0,9,2,4,0,3,0,2,0,0
+matches,profile,direct.cradle.fixed / jp33,6,2,3,0,0,0,2,0,6,6,3,6,3,31.13,3,0,2,1,9,2,6,0,0,0,2,0,0
+matches,profile,direct.cradle.fixed / jp37,6,3,2,0,0,0,1,0,6,6,3,6,4,0.52,4,0,3,1,10,3,4,0,1,0,3,0,0
+matches,profile,direct.cradle.fixed / jp38,6,2,3,0,1,0,2,0,6,6,2,5,2,49.12,2,0,2,0,9,2,5,0,2,0,4,0,0
+matches,profile,direct.cradle.fixed / oil,6,1,4,0,1,0,0,0,6,6,1,5,1,52.34,1,0,1,0,8,1,5,0,2,0,2,0,0
+matches,profile,direct.cradle.fixed / size00,6,3,2,0,0,0,3,1,6,6,4,6,4,0.87,4,0,3,1,10,4,4,0,1,0,4,0,0
+matches,profile,ledge.cradle.fixed / BC1,6,2,4,0,0,0,4,0,6,6,6,6,6,0.66,6,4,2,0,8,2,4,0,1,0,5,0,0
+matches,profile,ledge.cradle.fixed / BG1,6,3,2,0,0,0,2,1,6,6,4,5,5,0.28,5,1,3,1,10,4,4,0,1,0,4,0,0
+matches,profile,ledge.cradle.fixed / BK1,6,0,5,0,0,0,4,0,6,6,3,5,4,0.76,4,3,0,1,7,0,6,0,0,0,5,0,0
+matches,profile,ledge.cradle.fixed / jp33,6,0,3,0,0,0,4,0,6,6,1,6,3,13.68,3,0,0,3,9,1,5,0,0,0,5,0,0
+matches,profile,ledge.cradle.fixed / jp37,6,4,0,0,0,0,2,1,6,6,3,6,6,1.18,6,0,4,2,12,5,4,0,0,0,5,0,0
+matches,profile,ledge.cradle.fixed / jp38,6,1,3,0,0,0,4,0,6,6,6,6,6,3.65,6,3,1,2,9,1,4,0,0,0,7,0,0
+matches,profile,ledge.cradle.fixed / oil,6,0,5,0,1,0,5,0,5,6,5,5,5,1.28,4,4,0,0,7,0,5,0,2,0,5,0,0
+matches,profile,ledge.cradle.fixed / size00,6,5,0,0,0,0,1,4,6,6,6,6,6,2.94,6,0,5,1,12,10,1,0,0,0,2,0,0
+matches,profile,relief.cradle.fixed / BC1,6,5,1,0,0,0,1,1,5,6,2,6,6,0.47,6,1,5,0,11,6,2,0,2,0,2,0,0
+matches,profile,relief.cradle.fixed / BG1,6,5,0,0,1,0,0,3,5,6,5,5,5,1.64,5,0,5,0,12,8,1,0,3,0,1,0,0
+matches,profile,relief.cradle.fixed / BK1,6,2,1,0,3,0,1,2,3,6,1,3,2,3.71,2,0,2,0,11,4,1,0,6,0,1,0,0
+matches,profile,relief.cradle.fixed / jp33,6,4,1,0,0,0,2,2,6,6,3,6,5,0.42,5,0,4,1,11,6,2,0,0,0,5,0,0
+matches,profile,relief.cradle.fixed / jp37,6,3,1,0,0,0,3,1,6,6,5,6,6,3.07,6,1,3,2,11,5,4,0,0,0,3,0,0
+matches,profile,relief.cradle.fixed / jp38,6,2,2,0,2,0,2,2,4,6,3,4,4,2.54,4,2,2,0,10,4,2,0,4,0,2,0,0
+matches,profile,relief.cradle.fixed / oil,6,5,0,0,0,0,1,4,6,6,3,6,6,0.85,6,0,5,1,12,10,0,0,1,0,1,0,0
+matches,profile,relief.cradle.fixed / size00,6,2,0,0,2,0,2,1,4,6,4,4,4,1.55,4,0,2,2,12,5,0,0,5,0,2,0,0
+matches,profile,track.standard.fixed / BC1,6,4,0,0,2,0,0,2,4,6,2,4,4,4.09,4,0,4,0,12,7,1,0,4,0,1,0,0
+matches,profile,track.standard.fixed / BG1,6,6,0,0,0,0,0,3,5,6,2,6,6,2.37,6,0,6,0,12,9,0,0,3,0,0,0,0
+matches,profile,track.standard.fixed / BK1,6,6,0,0,0,0,0,3,5,6,5,6,6,4.03,6,0,6,0,12,9,0,0,3,0,0,0,0
+matches,profile,track.standard.fixed / jp33,6,2,3,0,0,0,2,0,6,6,2,6,5,0.24,5,2,2,1,9,2,6,0,0,0,3,0,0
+matches,profile,track.standard.fixed / jp37,6,3,2,0,0,0,1,2,6,6,2,6,4,4.19,4,0,3,1,10,6,3,0,0,0,1,0,0
+matches,profile,track.standard.fixed / jp38,6,3,0,0,3,0,0,2,3,6,3,3,3,1.68,3,0,3,0,12,5,1,0,6,0,0,0,0
+matches,profile,track.standard.fixed / oil,6,5,1,0,0,0,1,2,5,6,2,6,5,5.52,5,0,5,0,11,7,2,0,2,0,2,0,0
+matches,profile,track.standard.fixed / size00,6,4,0,0,2,0,0,4,4,6,4,4,4,2.07,4,0,4,0,12,9,0,0,3,0,0,0,0
+confirm,design,combined,20,12,1,0,7,0,1,10,13,20,13,13,13,0.6,13,1,12,0,39,23,2,0,14,0,2,0,0
+confirm,design,fine_YZ,20,12,3,0,5,0,2,7,14,20,9,15,12,2.68,12,0,12,0,37,20,4,0,13,0,3,0,0
+confirm,design,fine_fixed,20,14,1,0,5,0,1,10,14,20,9,15,14,3.15,14,0,14,0,39,25,1,0,13,0,1,0,0
+confirm,design,nominal,20,12,0,0,7,0,1,10,13,20,13,13,13,2.53,13,0,12,1,40,24,1,0,14,0,2,0,0
+confirm,design,nominal_wide,20,11,2,0,7,0,2,6,11,20,8,13,12,2.85,12,1,11,0,38,17,3,0,18,0,3,0,0
+confirm,design,revised,20,9,9,0,2,0,6,5,14,20,4,13,9,5.67,9,0,9,0,31,14,13,0,4,0,8,0,0
+confirm,design,revised_wide,20,13,6,0,1,0,3,9,17,20,10,18,13,4.51,13,0,13,0,34,22,10,0,2,0,6,0,0
+confirm,profile,combined / BE1,4,3,0,0,1,0,0,3,3,4,3,3,3,0.33,3,0,3,0,8,6,0,0,2,0,0,0,0
+confirm,profile,combined / BH1,4,3,0,0,1,0,0,2,3,4,3,3,3,1.62,3,0,3,0,8,5,1,0,2,0,1,0,0
+confirm,profile,combined / BJ1,4,2,0,0,2,0,0,2,2,4,2,2,2,0.43,2,0,2,0,8,5,0,0,3,0,0,0,0
+confirm,profile,combined / oil,4,3,0,0,1,0,0,2,3,4,3,3,3,0.93,3,0,3,0,8,5,0,0,3,0,0,0,0
+confirm,profile,combined / size00,4,1,1,0,2,0,1,1,2,4,2,2,2,0.21,2,1,1,0,7,2,1,0,4,0,1,0,0
+confirm,profile,fine_YZ / BE1,4,1,2,0,1,0,1,0,3,4,1,3,1,64.34,1,0,1,0,6,1,3,0,2,0,2,0,0
+confirm,profile,fine_YZ / BH1,4,4,0,0,0,0,0,2,4,4,3,4,4,1.51,4,0,4,0,8,6,0,0,2,0,0,0,0
+confirm,profile,fine_YZ / BJ1,4,3,1,0,0,0,1,2,3,4,2,4,3,0.92,3,0,3,0,7,5,1,0,1,0,1,0,0
+confirm,profile,fine_YZ / oil,4,2,0,0,2,0,0,1,2,4,1,2,2,6.53,2,0,2,0,8,3,0,0,5,0,0,0,0
+confirm,profile,fine_YZ / size00,4,2,0,0,2,0,0,2,2,4,2,2,2,0.98,2,0,2,0,8,5,0,0,3,0,0,0,0
+confirm,profile,fine_fixed / BE1,4,2,1,0,1,0,1,2,3,4,1,3,2,4.68,2,0,2,0,7,4,1,0,2,0,1,0,0
+confirm,profile,fine_fixed / BH1,4,4,0,0,0,0,0,2,4,4,3,4,4,3.28,4,0,4,0,8,6,0,0,2,0,0,0,0
+confirm,profile,fine_fixed / BJ1,4,4,0,0,0,0,0,3,3,4,2,4,4,2.48,4,0,4,0,8,7,0,0,1,0,0,0,0
+confirm,profile,fine_fixed / oil,4,2,0,0,2,0,0,1,2,4,1,2,2,3.11,2,0,2,0,8,3,0,0,5,0,0,0,0
+confirm,profile,fine_fixed / size00,4,2,0,0,2,0,0,2,2,4,2,2,2,3.05,2,0,2,0,8,5,0,0,3,0,0,0,0
+confirm,profile,nominal / BE1,4,3,0,0,1,0,0,3,3,4,3,3,3,4.11,3,0,3,0,8,6,0,0,2,0,0,0,0
+confirm,profile,nominal / BH1,4,3,0,0,1,0,0,2,3,4,3,3,3,4.48,3,0,3,0,8,5,1,0,2,0,1,0,0
+confirm,profile,nominal / BJ1,4,2,0,0,2,0,0,2,2,4,2,2,2,2.16,2,0,2,0,8,5,0,0,3,0,0,0,0
+confirm,profile,nominal / oil,4,3,0,0,1,0,0,2,3,4,3,3,3,2.08,3,0,3,0,8,5,0,0,3,0,0,0,0
+confirm,profile,nominal / size00,4,1,0,0,2,0,1,1,2,4,2,2,2,1.51,2,0,1,1,8,3,0,0,4,0,1,0,0
+confirm,profile,nominal_wide / BE1,4,2,0,0,2,0,0,1,1,4,1,2,2,0.73,2,0,2,0,8,3,0,0,5,0,0,0,0
+confirm,profile,nominal_wide / BH1,4,3,0,0,1,0,0,2,3,4,3,3,3,3.42,3,0,3,0,8,5,0,0,3,0,0,0,0
+confirm,profile,nominal_wide / BJ1,4,1,1,0,2,0,1,0,2,4,0,2,1,41.4,1,0,1,0,7,1,1,0,5,0,1,0,0
+confirm,profile,nominal_wide / oil,4,4,0,0,0,0,0,2,3,4,3,4,4,3.15,4,0,4,0,8,6,1,0,1,0,1,0,0
+confirm,profile,nominal_wide / size00,4,1,1,0,2,0,1,1,2,4,1,2,2,1.12,2,1,1,0,7,2,1,0,4,0,1,0,0
+confirm,profile,revised / BE1,4,2,2,0,0,0,2,1,4,4,1,4,2,33.01,2,0,2,0,6,3,3,0,0,0,3,0,0
+confirm,profile,revised / BH1,4,3,0,0,1,0,0,2,3,4,2,3,3,3.96,3,0,3,0,8,5,1,0,2,0,0,0,0
+confirm,profile,revised / BJ1,4,2,2,0,0,0,2,2,2,4,1,3,2,4.28,2,0,2,0,6,4,2,0,0,0,2,0,0
+confirm,profile,revised / oil,4,1,3,0,0,0,2,0,4,4,0,2,1,43.77,1,0,1,0,5,1,4,0,0,0,3,0,0
+confirm,profile,revised / size00,4,1,2,0,1,0,0,0,1,4,0,1,1,1.48,1,0,1,0,6,1,3,0,2,0,0,0,0
+confirm,profile,revised_wide / BE1,4,4,0,0,0,0,0,2,4,4,2,4,4,4.12,4,0,4,0,8,6,2,0,0,0,2,0,0
+confirm,profile,revised_wide / BH1,4,3,1,0,0,0,1,3,4,4,2,4,3,4.21,3,0,3,0,7,6,1,0,0,0,1,0,0
+confirm,profile,revised_wide / BJ1,4,1,2,0,1,0,1,1,3,4,1,3,1,86.89,1,0,1,0,6,2,2,0,2,0,1,0,0
+confirm,profile,revised_wide / oil,4,3,1,0,0,0,0,2,3,4,3,4,3,4.59,3,0,3,0,7,5,2,0,0,0,1,0,0
+confirm,profile,revised_wide / size00,4,2,2,0,0,0,1,1,3,4,2,3,2,2.78,2,0,2,0,6,3,3,0,0,0,1,0,0

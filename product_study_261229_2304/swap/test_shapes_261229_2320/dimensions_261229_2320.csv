@@ -1,0 +1,9 @@
+sample,model_id,length_mm,width_mm,thickness_mm,volume_mm3,filename
+1,far10,10.9,7.9,4.0,186.540542,dummy_01_diamond_261229_2320.stl
+2,far5,7.1,7.1,3.2,108.329374,dummy_02_round_261229_2320.stl
+3,zetia,8.1,4.1,2.6,74.336718,dummy_03_bevel_261229_2320.stl
+4,zoloft,10.0,4.2,3.4,112.273823,dummy_04_caplet_261229_2320.stl
+5,adderall,9.0,9.0,3.6,195.824519,dummy_05_round_261229_2320.stl
+6,d3,11.0,4.5,4.5,127.519374,dummy_06_softgel_261229_2320.stl
+7,multi,19.0,8.0,6.0,716.853109,dummy_07_caplet_261229_2320.stl
+8,oil,25.0,8.5,8.5,1051.95497,dummy_08_softgel_261229_2320.stl

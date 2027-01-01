@@ -1,0 +1,6 @@
+WARNING Tue Dec 29 20:31:17 2026: EPA: out of memory for faces on expanding polytope
+
+WARNING Tue Dec 29 20:31:22 2026: EPA: out of memory for faces on expanding polytope
+
+WARNING Tue Dec 29 20:31:34 2026: EPA: out of memory for faces on expanding polytope
+

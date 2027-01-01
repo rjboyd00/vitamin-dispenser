@@ -1,0 +1,5 @@
+design,parent_supply,starts,passed,strict,clean,turns,exit,miss,far,anyfar,wide,bare,mid,near,partial,deep,recurrent,first9,first20,n9,n20,feed,pinch,press,flags,stop,multi,over,both,ordered,peak,raw5,supply_clear,retained_change,lip,stall,pending,anylip,unattempted,seated,planned
+r_sync14,clear,52,0,0,82,253,83,168,109,47,35,0,45,9,5,4,0,38,50,111,168,2,2,4,8,2,0,5,7,0,0.9647,0,52,0,5,2,0,5,7,82,260
+r_b115_h6_f18_p1,clear,52,39,36,229,242,233,1,0,0,0,0,0,0,1,1,0,52,52,346,356,4,1,5,5,8,0,6,15,39,0.3983,43,52,0,1,8,0,1,18,229,260
+r_sync14,restricted,20,0,0,31,84,31,49,33,14,12,0,15,1,0,0,0,19,20,39,56,0,4,4,4,4,0,2,6,0,0.2672,0,20,0,0,4,0,0,16,30,100
+r_b115_h6_f18_p1,restricted,20,16,15,82,86,82,0,0,0,0,0,0,0,0,0,0,20,20,131,135,0,2,2,2,4,0,2,5,16,0.2552,16,20,0,0,4,0,0,14,82,100

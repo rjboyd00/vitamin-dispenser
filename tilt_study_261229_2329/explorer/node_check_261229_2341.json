@@ -1,0 +1,12 @@
+{
+  "node": "v26.12.1",
+  "source_rows": 25041,
+  "screened_rows": 24091,
+  "assignments_tested": 48182,
+  "individual_pocket_checks": 192728,
+  "counts": {
+    "core": 7622,
+    "expanded": 12889
+  },
+  "all_equal": true
+}

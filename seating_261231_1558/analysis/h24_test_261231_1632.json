@@ -1,0 +1,58 @@
+{
+  "metric": "passed",
+  "n": 240,
+  "left": 0,
+  "right": 81,
+  "gained": 81,
+  "lost": 0,
+  "both_yes": 0,
+  "both_no": 159,
+  "difference_pp": 33.75,
+  "control": "stock",
+  "candidate": "crest_spring",
+  "exact_two_sided_p": 8.271806125530277e-25,
+  "alpha": 0.05,
+  "paired_stratified_percentile95_pp": [
+    27.916666666666668,
+    40.0
+  ],
+  "seed": 2612311605,
+  "replicates": 50000,
+  "profiles": [
+    "BE1",
+    "BG1",
+    "BI1",
+    "BJ1",
+    "BK1",
+    "size00"
+  ],
+  "draws_per_profile": 40,
+  "rng": "NumPy default_rng, independent uniform integers per profile and replicate",
+  "files": {
+    "analysis/protocol_261231_1605.md": "da5abbeab070f965bf613261b68ba9f99b040ea0e8c3032f08db27186a88d73e",
+    "analysis/h24_stats_261231_1620.py": "43f06d405c87f186a921c9c4c40f21f1aae30abc6a495b1e905e8d8e4eef1ad6",
+    "source/confirm_261231_1606.py": "6630cf1ec692da2e15bd41bc641f68bbdbb42bd03e73a079ec1a72d9b28d9575",
+    "source/scorecards_261231_1606.py": "8dfd1f2c6cd53e47fc8cfcc636754e168ed553d155f7235e9b45a9d757464193",
+    "source/spring_261231_1604.py": "97aab1d2fc937bf5b8da5e357e8194e6524323148533d494515a8a1324b2f4bf",
+    "source/trials_261231_1602.py": "ddac1ce46cbf6c4bd80fb302ac07c3b3e1dc1eb1e0f5ce60adead93ad6ac7e56",
+    "source/changes_261231_1602.py": "cdfbb2b3d7baf58cb0c37f40c333b52d6c31fd68c63fd3c99b7863f166ce4f00",
+    "source/loader_261231_1601.py": "fb366bccb30c397898aac0cef49f0cc71cea57a3cada9ab4856ef96c529e5eef",
+    "source/orbits_261231_1433.cpp": "5758913fa65db738e1cc52d11435c45f5e17fb3ab4e0b9d05da0dc31e07a092b",
+    "source/monitor_261231_1601.hpp": "b3e257bf1ee4ed607b2db442815d058682b792de00be9d1864dc33532d0faf23",
+    "source/feed_contacts_261230_1531.hpp": "e6c4f66c799673bfd7ed3c347971d6b8f75e5e627bd7d83443a372e0b5aa60a7",
+    "source/measure_261231_1227.hpp": "1810eebd6e319838cb609af4dcb4075926c6bd277df239e7e4569352dfffa295",
+    "input/development_261231_1600.json": "86211738a6e631fc92d615c193426488008d5fe956fda5e607b6e17dfa985976",
+    "input/holdback_261231_1559.json": "dc9d1d83b4b70d36e6731d5135847b8d977a2418676e31e30a1b740f52f05c9e",
+    "results/screen_261231_1602.csv": "5cb8d5d45b3d195a7b473c0e50f1d431ff8c4ab97042a517c0639f37673217e6",
+    "results/springs_261231_1604.csv": "12e4d52dc77d92c52c5a8b701c6722981881eaa3c0f163127ace0033883ac40d",
+    "results/control_261231_1609.csv": "0ff4ed276dfb923959c063cab8da1a130ef5eb987a2885dc977b64dc2fe942d0",
+    "results/confirm_261231_1618.csv": "40c0b8da8fdb870b510222e71ae2672ccc1a81f1dd93e088d7e73620b282ac65",
+    "results/finer_261231_1627.csv": "67cd1113c6977295a9c376af88d2c6febbaceed461178e7af99f598668bcd2b3",
+    "analysis/selection_261231_1618.json": "6512e3b06d608d4c1b7f4a10055467910f5a2e8d99656fed5f0779cd0689a136"
+  },
+  "software": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1"
+  }
+}

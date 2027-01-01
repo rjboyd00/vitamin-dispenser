@@ -1,0 +1,598 @@
+{
+  "configs": [
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.425,
+          0
+        ],
+        [
+          -4.425,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.425,
+          0
+        ],
+        [
+          4.425,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.35,
+      "seat": 13.85,
+      "flare_z": 18.903,
+      "shape": "capsule",
+      "length": 21.49,
+      "diameter": 7.44,
+      "mass": 0.49675,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "BA1",
+      "label": "Beetroot A1",
+      "thickness": 7.44,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 22.95,
+      "guide": true,
+      "lane": 23.55,
+      "drum": "H22",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    },
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.425,
+          0
+        ],
+        [
+          -4.425,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.425,
+          0
+        ],
+        [
+          4.425,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.35,
+      "seat": 13.85,
+      "flare_z": 18.903,
+      "shape": "capsule",
+      "length": 21.69,
+      "diameter": 7.49,
+      "mass": 0.60196,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "BF1",
+      "label": "Beetroot F1",
+      "thickness": 7.49,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 22.95,
+      "guide": true,
+      "lane": 23.55,
+      "drum": "H22",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    },
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.425,
+          0
+        ],
+        [
+          -4.425,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.425,
+          0
+        ],
+        [
+          4.425,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.35,
+      "seat": 13.85,
+      "flare_z": 18.903,
+      "shape": "capsule",
+      "length": 21.22,
+      "diameter": 7.47,
+      "mass": 0.6347999999999999,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "BH1",
+      "label": "Beetroot H1",
+      "thickness": 7.47,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 22.95,
+      "guide": true,
+      "lane": 23.55,
+      "drum": "H22",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    },
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.875,
+          0
+        ],
+        [
+          -4.875,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.875,
+          0
+        ],
+        [
+          4.875,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.8,
+      "seat": 12.95,
+      "flare_z": 18.561,
+      "shape": "capsule",
+      "length": 23.06,
+      "diameter": 8.34,
+      "mass": 0.75014,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "BI1",
+      "label": "Beetroot I1",
+      "thickness": 8.34,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 24.75,
+      "guide": true,
+      "lane": 25.35,
+      "drum": "H24",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    },
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.875,
+          0
+        ],
+        [
+          -4.875,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.875,
+          0
+        ],
+        [
+          4.875,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.8,
+      "seat": 12.95,
+      "flare_z": 18.561,
+      "shape": "capsule",
+      "length": 23.31,
+      "diameter": 8.35,
+      "mass": 0.7197,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "BJ1",
+      "label": "Beetroot J1",
+      "thickness": 8.35,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 24.75,
+      "guide": true,
+      "lane": 25.35,
+      "drum": "H24",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    },
+    {
+      "name": "roof.disk.flare",
+      "left": [
+        [
+          -4.875,
+          0
+        ],
+        [
+          -4.875,
+          37
+        ],
+        [
+          -16,
+          52
+        ]
+      ],
+      "right": [
+        [
+          4.875,
+          0
+        ],
+        [
+          4.875,
+          37
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.8,
+      "seat": 12.95,
+      "flare_z": 18.561,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "pill": "size00",
+      "label": "Earlier 23.4 mm model",
+      "thickness": 8.56,
+      "ccd": 150,
+      "iterations": 50,
+      "fill": 16,
+      "span": 24.75,
+      "guide": true,
+      "lane": 25.35,
+      "drum": "H24",
+      "chute": "track",
+      "tilt": 0.0,
+      "sealed": true,
+      "taper": [
+        28,
+        50
+      ],
+      "cavity": "flare",
+      "motion": "fixed",
+      "agitator": "still",
+      "stop": "free",
+      "tools": [
+        null,
+        null
+      ],
+      "radius": 42.0,
+      "ecc": 25.0,
+      "disk_mass_g": 50.0,
+      "top": 22.0,
+      "deck_gap": 0.35,
+      "cover_gap": 0.5,
+      "exit_half": [
+        8.5,
+        15.6
+      ],
+      "plate": 3.0,
+      "lip": 1.2,
+      "offset": [
+        0.0,
+        -58.0,
+        36.0
+      ],
+      "bank": 1.0,
+      "grade": 0.55,
+      "flat_half": 0.2,
+      "lip_z": 29.0
+    }
+  ],
+  "seeds": [
+    7101,
+    7102,
+    7103,
+    7104
+  ],
+  "turns": 2,
+  "pack_step": 0.00025,
+  "pack_mu": 0.3,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8"
+}

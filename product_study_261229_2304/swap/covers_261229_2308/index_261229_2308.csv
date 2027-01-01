@@ -1,0 +1,17 @@
+variant,drum,lane_mm,front,rear
+guided_far10,rotor_far10,12.55,guided_far10_front_261229_2308.stl,guided_far10_rear_261229_2308.stl
+edge_far10,edge_far10,5.5,edge_far10_front_261229_2308.stl,edge_far10_rear_261229_2308.stl
+guided_far5,rotor_far5,8.75,guided_far5_front_261229_2308.stl,guided_far5_rear_261229_2308.stl
+edge_far5,edge_far5,4.7,edge_far5_front_261229_2308.stl,edge_far5_rear_261229_2308.stl
+guided_zetia,rotor_zetia,9.75,guided_zetia_front_261229_2308.stl,guided_zetia_rear_261229_2308.stl
+edge_zetia,edge_zetia,9.8,edge_zetia_front_261229_2308.stl,edge_zetia_rear_261229_2308.stl
+guided_zoloft,rotor_zoloft,11.65,guided_zoloft_front_261229_2308.stl,guided_zoloft_rear_261229_2308.stl
+edge_zoloft,edge_zoloft,11.7,edge_zoloft_front_261229_2308.stl,edge_zoloft_rear_261229_2308.stl
+guided_adderall,rotor_adderall,10.65,guided_adderall_front_261229_2308.stl,guided_adderall_rear_261229_2308.stl
+edge_adderall,edge_adderall,5.1,edge_adderall_front_261229_2308.stl,edge_adderall_rear_261229_2308.stl
+guided_d3,rotor_d3,12.65,guided_d3_front_261229_2308.stl,guided_d3_rear_261229_2308.stl
+edge_d3,edge_d3,12.8,edge_d3_front_261229_2308.stl,edge_d3_rear_261229_2308.stl
+guided_multi,rotor_multi,20.65,guided_multi_front_261229_2308.stl,guided_multi_rear_261229_2308.stl
+edge_multi,edge_multi,20.7,edge_multi_front_261229_2308.stl,edge_multi_rear_261229_2308.stl
+guided_oil,rotor_oil,26.65,guided_oil_front_261229_2308.stl,guided_oil_rear_261229_2308.stl
+edge_oil,edge_oil,26.8,edge_oil_front_261229_2308.stl,edge_oil_rear_261229_2308.stl

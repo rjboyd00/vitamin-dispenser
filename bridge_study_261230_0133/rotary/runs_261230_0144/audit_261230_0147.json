@@ -1,0 +1,283 @@
+{
+  "fresh": "fresh_261230_0137",
+  "archive": "runs_261230_0144",
+  "counts": {
+    "still.free": {
+      "starts": 48,
+      "first": 30,
+      "both": 18,
+      "turns": 92,
+      "clean": 52,
+      "high": 34,
+      "empty": 35,
+      "stall": 5,
+      "timeout": 0,
+      "park_failed": 0,
+      "pinch": 5,
+      "multiple": 0,
+      "one_exit": 52,
+      "max_overlap": 0.4115,
+      "peak_opposed_N": 1.4141,
+      "pinch_source": {
+        "rotor_frame": 5
+      },
+      "initial_checkpoint_matches": 48,
+      "paired": {
+        "first": {
+          "gained": 0,
+          "lost": 0,
+          "passed_both": 30,
+          "failed_both": 18
+        },
+        "both": {
+          "gained": 0,
+          "lost": 0,
+          "passed_both": 18,
+          "failed_both": 30
+        }
+      },
+      "control_high_first": 13,
+      "rescued_from_high": 0,
+      "first_high": 13,
+      "profiles": {
+        "BA1": {
+          "first": 4,
+          "both": 2
+        },
+        "BF1": {
+          "first": 6,
+          "both": 4
+        },
+        "BH1": {
+          "first": 4,
+          "both": 2
+        },
+        "BI1": {
+          "first": 5,
+          "both": 2
+        },
+        "BJ1": {
+          "first": 5,
+          "both": 3
+        },
+        "size00": {
+          "first": 6,
+          "both": 5
+        }
+      }
+    },
+    "rake.free": {
+      "starts": 48,
+      "first": 34,
+      "both": 24,
+      "turns": 91,
+      "clean": 61,
+      "high": 17,
+      "empty": 17,
+      "stall": 11,
+      "timeout": 0,
+      "park_failed": 0,
+      "pinch": 12,
+      "multiple": 0,
+      "one_exit": 63,
+      "max_overlap": 0.4349,
+      "peak_opposed_N": 1.4942,
+      "pinch_source": {
+        "rotor_frame": 12
+      },
+      "initial_checkpoint_matches": 44,
+      "paired": {
+        "first": {
+          "gained": 5,
+          "lost": 1,
+          "passed_both": 29,
+          "failed_both": 13
+        },
+        "both": {
+          "gained": 9,
+          "lost": 3,
+          "passed_both": 15,
+          "failed_both": 21
+        }
+      },
+      "control_high_first": 13,
+      "rescued_from_high": 3,
+      "first_high": 8,
+      "profiles": {
+        "BA1": {
+          "first": 5,
+          "both": 3
+        },
+        "BF1": {
+          "first": 7,
+          "both": 5
+        },
+        "BH1": {
+          "first": 4,
+          "both": 3
+        },
+        "BI1": {
+          "first": 7,
+          "both": 4
+        },
+        "BJ1": {
+          "first": 5,
+          "both": 4
+        },
+        "size00": {
+          "first": 6,
+          "both": 5
+        }
+      }
+    },
+    "eccentric": {
+      "starts": 48,
+      "first": 32,
+      "both": 18,
+      "turns": 93,
+      "clean": 57,
+      "high": 29,
+      "empty": 30,
+      "stall": 4,
+      "timeout": 0,
+      "park_failed": 2,
+      "pinch": 2,
+      "multiple": 0,
+      "one_exit": 57,
+      "max_overlap": 0.4289,
+      "peak_opposed_N": 1.394,
+      "pinch_source": {
+        "agitator_pill": 1,
+        "rotor_frame": 1
+      },
+      "contact_turns": 93,
+      "peak_cam_Nmm": 0.55,
+      "peak_cam_N": 0.99646,
+      "cam_overlap_mm": 0.359908,
+      "backout": 47,
+      "saturated_turns": 90,
+      "min_park_mm": 1.4999999999999987,
+      "initial_checkpoint_matches": 48,
+      "paired": {
+        "first": {
+          "gained": 2,
+          "lost": 0,
+          "passed_both": 30,
+          "failed_both": 16
+        },
+        "both": {
+          "gained": 3,
+          "lost": 3,
+          "passed_both": 15,
+          "failed_both": 27
+        }
+      },
+      "control_high_first": 13,
+      "rescued_from_high": 1,
+      "first_high": 12,
+      "backout_reached_park": 47,
+      "cam_opposed_proxy": 1,
+      "profiles": {
+        "BA1": {
+          "first": 4,
+          "both": 2
+        },
+        "BF1": {
+          "first": 6,
+          "both": 3
+        },
+        "BH1": {
+          "first": 4,
+          "both": 3
+        },
+        "BI1": {
+          "first": 6,
+          "both": 1
+        },
+        "BJ1": {
+          "first": 5,
+          "both": 3
+        },
+        "size00": {
+          "first": 7,
+          "both": 6
+        }
+      }
+    },
+    "staggered": {
+      "starts": 48,
+      "first": 29,
+      "both": 19,
+      "turns": 90,
+      "clean": 52,
+      "high": 27,
+      "empty": 24,
+      "stall": 8,
+      "timeout": 0,
+      "park_failed": 5,
+      "pinch": 6,
+      "multiple": 0,
+      "one_exit": 53,
+      "max_overlap": 0.422,
+      "peak_opposed_N": 1.2325,
+      "pinch_source": {
+        "rotor_frame": 4,
+        "agitator_pill": 1,
+        "agitator_frame": 1
+      },
+      "contact_turns": 90,
+      "peak_cam_Nmm": 0.55,
+      "peak_cam_N": 0.9565,
+      "cam_overlap_mm": 0.212783,
+      "backout": 41,
+      "saturated_turns": 84,
+      "min_park_mm": 0.639739554637607,
+      "initial_checkpoint_matches": 48,
+      "paired": {
+        "first": {
+          "gained": 2,
+          "lost": 3,
+          "passed_both": 27,
+          "failed_both": 16
+        },
+        "both": {
+          "gained": 5,
+          "lost": 4,
+          "passed_both": 14,
+          "failed_both": 25
+        }
+      },
+      "control_high_first": 13,
+      "rescued_from_high": 1,
+      "first_high": 14,
+      "backout_reached_park": 41,
+      "cam_opposed_proxy": 2,
+      "profiles": {
+        "BA1": {
+          "first": 5,
+          "both": 4
+        },
+        "BF1": {
+          "first": 4,
+          "both": 3
+        },
+        "BH1": {
+          "first": 4,
+          "both": 4
+        },
+        "BI1": {
+          "first": 6,
+          "both": 1
+        },
+        "BJ1": {
+          "first": 5,
+          "both": 2
+        },
+        "size00": {
+          "first": 5,
+          "both": 5
+        }
+      }
+    }
+  }
+}

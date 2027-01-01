@@ -1,0 +1,337 @@
+profile,seed,candidate,design,selected,old_group,old_modes,old_bad_turns,old_pass,new_pass,change,new_issues,old_clean,new_clean,signature
+BE1,155501,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,1,recovered,,2,8,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 feeder | 7 stall,8,5,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,Opposed wings only,s0v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,3 feeder,7,7,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,6 feeder,7,7,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,Opposed wings only,s0v1_c2_g80_t2,0,Late arrival,Late arrival,2,0,0,both failed,2 feeder,7,7,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,Opposed wings only,s0v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,4 stall,1,3,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,Opposed wings only,s0v1_c2_g80_t2,0,Drum stall,Drum stall,3,0,0,both failed,1 stall+drum,2,0,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,2 8,0,1,recovered,,6,8,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,Opposed wings only,s0v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,3 stall,8,2,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,8,0,1,recovered,,7,8,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 feeder | 4 empty | 6 feeder | 8 stall,8,4,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder | 6 stall+drum,8,4,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,6 7 8,0,0,both failed,2 feeder,5,7,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,8 stall,8,7,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,Opposed wings only,s0v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 2 stall+feeder+drum,5,0,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,Opposed wings only,s0v1_c2_g80_t2,0,Mixed,Late arrival + Feeder warning,3 7,0,0,both failed,6 stall,6,5,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,4 5,0,1,recovered,,6,8,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 feeder | 3 feeder,8,6,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 7 feeder,0,6,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,Opposed wings only,s0v1_c2_g80_t2,0,Mixed,Shelf bridge + Drum stall,7 8,0,1,recovered,,6,8,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,3,0,1,recovered,,7,8,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,Opposed wings only,s0v1_c2_g80_t2,0,Unseated tip,Unseated tip,5 6,0,0,both failed,7 empty | 8 empty+feeder,6,6,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,4 feeder | 8 stall+drum,8,6,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,5,0,0,both failed,6 feeder,7,7,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,7 8,0,1,recovered,,6,8,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,2 4,0,0,both failed,1 feeder | 6 feeder,6,6,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 stall+drum,8,0,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,Opposed wings only,s0v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,0,both failed,1 empty,5,7,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,8 empty,8,7,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,Opposed wings only,s0v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3,0,1,recovered,,7,8,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 empty,8,7,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,Opposed wings only,s0v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,4 feeder | 8 empty,7,6,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,Opposed wings only,s0v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,0,both failed,6 stall,5,5,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,Opposed wings only,s0v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 feeder | 3 feeder | 4 feeder | 5 feeder | 6 feeder | 7 empty | 8 empty,8,1,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,Opposed wings only,s0v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,5 stall,7,4,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,0,both failed,1 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,2,2,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,7 feeder,7,7,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Late arrival,Late arrival,2,0,0,both failed,3 empty | 5 empty | 6 empty | 8 empty,7,4,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,8 empty,8,7,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,1 empty | 3 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,1,1,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Drum stall,Drum stall,3,0,0,both failed,1 feeder | 3 feeder,2,6,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,2 8,0,0,both failed,1 empty,6,7,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder,8,7,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,1 stall+drum,8,0,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,8,0,0,both failed,5 feeder | 7 empty | 8 empty,7,5,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,6 7 8,0,1,recovered,,5,8,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,Opposed stairs only,s1v0_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 2 empty,5,6,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,0,both failed,8 empty,7,7,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Mixed,Late arrival + Feeder warning,3 7,0,0,both failed,7 empty | 8 empty,6,6,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,1 empty,8,7,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,4 5,0,0,both failed,3 feeder,6,7,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 2 empty | 3 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,0,0,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Mixed,Shelf bridge + Drum stall,7 8,0,0,both failed,8 feeder,6,7,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,3,0,1,recovered,,7,8,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Unseated tip,Unseated tip,5 6,0,1,recovered,,6,8,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,8 stall,8,7,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,4 empty | 5 empty | 6 empty | 7 empty | 8 empty,8,3,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,5,0,0,both failed,4 feeder | 5 feeder,7,6,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,7 8,0,1,recovered,,6,8,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,2 4,0,0,both failed,2 empty,6,7,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,2 empty | 5 feeder,8,6,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,Opposed stairs only,s1v0_c2_g80_t2,0,Shelf bridge,Shelf bridge,3,0,0,both failed,3 empty | 4 empty,7,6,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Passed,,,1,0,lost pass,2 feeder,8,7,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,Opposed stairs only,s1v0_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,1,recovered,,7,8,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,1,recovered,,2,8,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 feeder,8,7,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,2 feeder | 8 feeder,7,6,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,4 feeder,7,7,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Late arrival,Late arrival,2,0,0,both failed,1 empty | 7 feeder,7,6,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,1 empty,1,7,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Drum stall,Drum stall,3,0,1,recovered,,2,8,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder,8,7,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,2 8,0,1,recovered,,6,8,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,6 feeder,8,7,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,8,0,0,both failed,5 empty | 6 feeder,7,6,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,6 7 8,0,0,both failed,1 empty | 7 feeder,5,6,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,6 feeder | 7 feeder,8,6,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,"Both opposed, aligned",s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 2 feeder | 5 feeder,5,5,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,0,both failed,4 feeder | 6 empty | 7 empty,7,5,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Mixed,Late arrival + Feeder warning,3 7,0,1,recovered,,6,8,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,4 5,0,1,recovered,,6,8,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,8 feeder,8,7,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty,0,7,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Drum stall,7 8,0,0,both failed,3 feeder,6,7,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,3,0,1,recovered,,7,8,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,5 6,0,1,recovered,,6,8,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder | 6 feeder,8,6,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,5,0,1,recovered,,7,8,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,7 8,0,0,both failed,3 feeder,6,7,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,2 4,0,0,both failed,5 feeder,6,7,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 empty,8,7,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,"Both opposed, aligned",s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3,0,0,both failed,6 empty,7,7,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,0,both failed,6 feeder,5,7,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,"Both opposed, aligned",s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,1 empty+feeder,7,7,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,0,both failed,4 feeder | 5 feeder | 6 empty | 7 empty | 8 empty,7,3,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,1,recovered,,2,8,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 empty | 6 empty | 7 empty | 8 empty,8,4,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,3 feeder,7,7,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Late arrival,Late arrival,2,0,0,both failed,1 stall+drum,7,0,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,4 empty | 5 empty | 6 empty | 7 empty | 8 empty,1,3,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,3,0,1,recovered,,2,8,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,2 8,0,0,both failed,1 empty | 7 feeder,6,6,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,5 feeder,7,7,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,3 feeder,8,7,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,8,0,1,recovered,,7,8,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 feeder,8,7,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,6 7 8,0,1,recovered,,5,8,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 7 empty,5,6,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Mixed,Late arrival + Feeder warning,3 7,0,0,both failed,1 stall+drum,6,0,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,4 5,0,0,both failed,4 stall,6,3,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 empty | 7 feeder,8,6,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 5 feeder | 7 feeder,0,5,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Drum stall,7 8,0,1,recovered,,6,8,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,3,0,0,both failed,startup,7,0,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,5 6,0,0,both failed,3 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,6,2,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,8 empty,8,7,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,6 feeder,8,7,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,5,0,1,recovered,,7,8,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,7 8,0,0,both failed,5 feeder,6,7,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,2 4,0,0,both failed,5 feeder,6,7,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,4 feeder | 6 feeder,8,6,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3,0,0,both failed,2 feeder,7,7,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 empty,8,7,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,1 feeder,7,7,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,0,both failed,6 feeder | 7 stall,5,5,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,"Half pitch, standard pulse",n5_x50_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,1 feeder,7,7,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,0,both failed,3 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,2,2,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Unseated tip,Unseated tip,4,0,0,both failed,8 empty,7,7,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,6,0,1,recovered,,7,8,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Late arrival,Late arrival,2,0,0,both failed,2 empty | 3 empty | 7 empty | 8 empty,7,4,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,3 feeder,8,7,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,2 empty | 3 empty | 4 empty | 5 empty | 7 empty | 8 empty,1,2,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Drum stall,Drum stall,3,0,1,recovered,,2,8,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,8 stall,8,7,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,2 8,0,0,both failed,2 stall+drum,6,1,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,8 feeder,8,7,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,2 feeder,8,7,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,8,0,0,both failed,6 feeder,7,7,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,5 stall+drum,8,4,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,6 7 8,0,0,both failed,6 stall,5,5,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 2 empty,5,6,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Mixed,Late arrival + Feeder warning,3 7,0,0,both failed,3 empty | 4 empty | 5 empty | 6 empty,6,4,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,5 empty | 6 empty | 7 empty | 8 empty,8,4,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,4 5,0,0,both failed,4 empty | 5 empty | 6 empty | 7 empty | 8 empty,6,3,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,3 feeder,8,7,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 2 empty | 3 empty | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,0,0,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Mixed,Shelf bridge + Drum stall,7 8,0,0,both failed,4 empty | 5 empty | 6 empty | 7 empty | 8 empty,6,3,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,3,0,0,both failed,6 empty | 7 empty | 8 empty,7,5,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Unseated tip,Unseated tip,5 6,0,0,both failed,8 empty,6,7,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,6 stall+drum,8,5,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,1 feeder,8,7,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,5,0,1,recovered,,7,8,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,7 8,0,0,both failed,4 empty,6,7,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,2 4,0,1,recovered,,6,8,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Drum stall,Drum stall,6,0,0,both failed,7 stall,5,6,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,0,lost pass,4 empty | 5 empty | 6 empty | 7 empty | 8 empty,8,3,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Shelf bridge,Shelf bridge,3,0,0,both failed,2 empty | 3 empty | 4 empty | 7 empty,7,4,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Unseated tip,Unseated tip,4,0,0,both failed,6 feeder | 8 empty,7,6,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Passed,,,1,1,kept pass,,8,8,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,"Sync, one cycle, trigger 1",s0v0_c1_g80_t1,0,Feeder warning,Feeder warning,6,0,0,both failed,2 empty,7,7,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,1,0,0,both failed,6 empty | 7 empty | 8 empty,7,5,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,1,recovered,,2,8,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,6,0,0,both failed,3 feeder,7,7,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Late arrival,Late arrival,2,0,0,both failed,1 stall+drum,7,0,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,1,recovered,,1,8,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Drum stall,Drum stall,3,0,0,both failed,1 feeder,2,7,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,8 feeder,8,7,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,2 8,0,1,recovered,,6,8,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,1 empty,8,7,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,8,0,0,both failed,1 feeder | 2 feeder,7,6,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,6 7 8,0,0,both failed,1 feeder,5,7,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty,5,7,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Mixed,Late arrival + Feeder warning,3 7,0,1,recovered,,6,8,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,4 5,0,0,both failed,4 feeder,6,7,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,1 empty | 5 empty | 6 empty,8,5,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 4 feeder,0,6,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Mixed,Shelf bridge + Drum stall,7 8,0,1,recovered,,6,8,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,3,0,0,both failed,startup,7,0,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Unseated tip,Unseated tip,5 6,0,1,recovered,,6,8,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,5,0,1,recovered,,7,8,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,7 8,0,0,both failed,6 feeder,6,7,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,2 4,0,0,both failed,1 empty,6,7,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,1 stall+drum,8,0,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Drum stall,Drum stall,6,0,0,both failed,1 empty,5,7,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,1,kept pass,,8,8,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Shelf bridge,Shelf bridge,3,0,0,both failed,2 empty | 3 feeder | 5 feeder,7,5,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,4 feeder,8,7,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Drum stall,Drum stall,6,0,1,recovered,,5,8,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Passed,,,1,0,lost pass,1 empty,8,7,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,Selected half pitch,n5_x50_b115_s1v1_c2_g100_t1,1,Feeder warning,Feeder warning,6,0,1,recovered,,7,8,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671
+BE1,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,a69c1236b07bfdc9c38a1462823e1f61d2a0186e56febe99e177c06497c19c3c
+BG1,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3 4 5 6 7 8,0,0,both failed,1 empty | 8 stall,2,6,037602cbc48fa05ef29712acd1af52b43557d312f0921f61b1a30a9a1d38eb93
+BI1,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,a5e995f1ab22c6fe3fcee0a72a4acd18050ff11bee266d4c2cfc693494e48c6a
+BJ1,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,3 empty | 4 empty | 5 empty,8,5,ef6c358b185fed9c49842b1a8c155d0e87ad3150ead23d644120690e79f3a61e
+BK1,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,1,recovered,,7,8,d881b5588e24dbad31127b9b2e2943a246bb17cab3382f6ecd7e8724f38b8a34
+size00,155501,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,0,both failed,6 empty | 7 empty,7,6,8e04399b6af5b0772beb05ae6412a466db9d07fbc5839e26671d9f9d587f8184
+BE1,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Late arrival,Late arrival,2,0,0,both failed,4 empty,7,7,f1aefeb03c15605165a117f902d23be09e63013583adbfd53a94f9f8b714af21
+BG1,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,1c5c68a424510e9b65b7595f4d7e8962e7ece042248aa92e606d8acdde3ffbf4
+BI1,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival,2 3 4 5 6 7 8,0,0,both failed,7 empty | 8 empty,1,6,76344f356bbf7ee84e79e4bac71c54ebbe14521eecfda7c8a62e0371659eeea9
+BJ1,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,3,0,0,both failed,8 feeder,2,7,94d3b7fab5e6a8bded499fec06ccdbc65afd2ffe9ea37c5a041c842012a66abb
+BK1,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,f5c2e04e17816412331cce33723ada5dbace06134b298af82e612e5694f7c00b
+size00,155502,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,8 empty,8,7,4136aab360e5f394c77f3128aca7b797d917f0ac0e65ecbd61041e4740598ad4
+BE1,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,2 8,0,0,both failed,6 feeder | 8 empty,6,6,54f6a333bc345b7ef62e88e32ec373c38490217d9efcfd04e58da6e9b8ec6bee
+BG1,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,6 feeder,7,7,25af65aa228b92588606c36871b8b803959aa0244e72c58a595180e7a8981f0a
+BI1,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder | 6 empty+feeder,8,6,41cfca55ad4d1fa6796e0cc57db045ba4d25a69c076cce5d515ad42f1c2311de
+BJ1,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,1efba6cab37316b68a0a6ff6a4a9dcb71604c4d206d17336efafabeef904d3ae
+BK1,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 empty | 6 empty | 7 empty | 8 empty,8,4,ae07e6a38000392e3680e4cb02d1373b4028466a702e095788c6a2bb7588c6fe
+size00,155503,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,8,0,0,both failed,6 empty,7,7,dc2860ded75ce752fe86c0d40bb61300224054764fce2059cd2a9f78a025f847
+BE1,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,3 feeder | 4 empty | 5 empty | 6 empty | 7 empty | 8 empty,8,2,e1542e9a7afabd5799a0ec860546894d9ad3698f7005b265ef39ee68f5ac9259
+BG1,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,37075c35c99a5e34ba337211272cf34e1693e9224bb2c64a67057c7a101df462
+BI1,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,3 feeder | 6 empty+feeder | 7 empty+feeder | 8 empty+feeder,8,4,b54f2127280ae185ca7bb5d4c0abdfff277cf2a79b7ebe0efa11ae93342f86dc
+BJ1,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,6 7 8,0,1,recovered,,5,8,f4ec610de7b09055e7274c4b20e0f8db35aaa7716766a101a3dc0104834628d6
+BK1,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,1 stall+drum,8,0,8e252b7c0622db71aa99f6afb6707692353acb9433892410df4d8c4242ad5ea8
+size00,155504,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Late arrival + Unseated tip,1 2 7,0,0,both failed,1 empty | 7 empty,5,6,7e3757c68bf63e7aa506e56470b93344cdfe7b0544597fcfae0c6026f52ceaf5
+BE1,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,1,0,1,recovered,,7,8,dd846172828b0b9f1d54f3e798b1dc2736d90f0dadae3fd63c93c4a679d63fed
+BG1,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Mixed,Late arrival + Feeder warning,3 7,0,0,both failed,5 empty | 6 empty | 7 empty | 8 empty,6,4,625828da099d7e89ae9d2fb461958f46127ed87e7b4309d406b238886495da80
+BI1,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 feeder,8,7,27c2bc13bc43a93bb53d74960bd6387c68941c228722ea05d47f2018e6806793
+BJ1,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,4 5,0,0,both failed,4 feeder | 5 feeder | 6 empty+feeder | 7 feeder,6,4,88e98f5d3d90d9836bcaedfc17fe56429a6761ce9db4d18e83640e1bff1d07b0
+BK1,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,4 feeder | 7 empty | 8 empty,8,5,4cf169577c3d09676d54a22899a99fe2ad1ecc7818207c21692a3c7a29acb8dc
+size00,155505,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,1 2 3 4 5 6 7 8,0,0,both failed,1 empty | 7 feeder | 8 feeder,0,5,c5fa7059181f917ce2c3dcc6cc853fbe4211e43b73697e131bbe63bfb8877e4e
+BE1,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Mixed,Shelf bridge + Drum stall,7 8,0,0,both failed,startup,6,0,51ffd4329a7a9558809fffbfa31c14f9ae5079433fa9e7f8cb0e1082cd3865f5
+BG1,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,3,0,1,recovered,,7,8,6e8eae722981182b171705f1ee4b39aa4c6a2d248e5e1eb45c650599ce8da2da
+BI1,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,5 6,0,1,recovered,,6,8,157d6873b3eea0b52239cfca233b6cd9c27f83baa0d2c0fda92ade02d1350df2
+BJ1,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b39d8c813a5e79f2f8cb048ffcb8c7599034d3f7a1c493ac32ac4ae4028ddae3
+BK1,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b1aea4491e5b250172eca51482cd19d60e83875cedbfe7278f66e6622561962c
+size00,155506,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,5,0,0,both failed,2 feeder | 6 feeder,7,6,52050fcb929859e2966b3ebee5117fc95641e97b19583993ce424d6ee53cda81
+BE1,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,7 8,0,0,both failed,6 feeder,6,7,93d94989911fc68b866604949d09021bc6ffdc1ddff1984356ede4f729ab3a40
+BG1,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,2 4,0,1,recovered,,6,8,b2ec3bc09b83720f3fa2452637cdc4ff6850b47e42eefd43cf0d4068a1d3b362
+BI1,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,1,kept pass,,8,8,b23dd93e91573fad9dea05429a1700915196be0948dfe3aa320e741eb67b1bdd
+BJ1,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,536dba582ad12dcf266d695af0a0d0a28ec3ca779f5ccafdf203b0ca0d5c773e
+BK1,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,5 empty | 6 empty | 7 empty | 8 empty,8,4,d17b4df4a81d52c0c484f9d3fe67059fb894c85d6f36028d8b4232c7e8d626c1
+size00,155507,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Shelf bridge,Shelf bridge,3,0,1,recovered,,7,8,1094141e754f1a8698e4f7c5dca454b6a6c8ebcd633fcd7f054e28fc6fd555bd
+BE1,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,2 empty,8,7,f57186b5c41b53129fccdd83faed14beebf12b3294552afc3358de81d057e8d8
+BG1,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Unseated tip,Unseated tip,4,0,0,both failed,8 empty,7,7,101c66286e96e898e1eeb9c033193338ff32fb421605b93867030cafdcae04f2
+BI1,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Drum stall,Drum stall,6,0,1,recovered,,5,8,e353739ef23ad6ce0130ca31d8e33b529861d8d998dc5320c4dcb85945899666
+BJ1,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,7,0,1,recovered,,7,8,5c01278c3c640d9d79a53872cc96833d005bd4314a40e7eaa8f4cad617aa35b7
+BK1,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Passed,,,1,0,lost pass,7 empty | 8 empty,8,6,9ccb5c0a8b6c07ee6e61bdfdd7eff104a968984d58fab50d13f67a3d14edd5ce
+size00,155508,"Eight teeth, 75%",n8_x75_b115_s1v1_c2_g80_t2,0,Feeder warning,Feeder warning,6,0,1,recovered,,7,8,2849057e13d669f1afc005760d48d5293aeaec08f9ed66e6b8398944eb0ee671

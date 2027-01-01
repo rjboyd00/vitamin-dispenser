@@ -1,0 +1,96 @@
+"""Test the vertical escapement, including a single radial pocket.
+Millimetres, grams, seconds. 1 force unit = 1 microNewton.
+"""
+import numpy as np, mujoco as mj, csv, sys, pathlib
+from math import cos,sin,pi
+TAG='261230_0203'
+class Stand:
+    def __init__(self,seed,span=3.5,offset=0.,mu=.3,dt=.0002,diam=9.3,nominal=23.30,width=8.53):
+        rng=np.random.default_rng(seed)
+        self.dt=dt
+        self.lengths=rng.uniform(nominal-.4,nominal+.4,4)
+        self.widths=rng.uniform(width-.15,width+.15,4)
+        z=nominal+offset
+        xml=f'''<mujoco><option gravity="0 0 -9810" timestep="{dt}" integrator="implicitfast" iterations="60" tolerance="1e-10"/>
+        <default><geom friction="{mu} 0.005 0.001" solref="0.0007 1" solimp=".98 .995 .02" contype="1" conaffinity="2"/></default><worldbody>'''
+        for j in range(16):
+            a=j*pi/8
+            xml+=f'<geom type="box" size="1.0 2.1 58" pos="{(diam/2+1)*cos(a)} {(diam/2+1)*sin(a)} 58" quat="{cos(a/2)} 0 0 {sin(a/2)}"/>'
+        xml+=f'''<body name="floor"><joint type="slide" axis="0 1 0"/>
+        <geom type="box" size="5.5 5.5 .6" pos="0 -11 -.6" mass="4"/></body>
+        <body name="fork"><joint type="slide" axis="0 1 0"/>'''
+        for x in [-span,span]:
+            xml+=f'<geom type="capsule" fromto="{x} -17 {z} {x} -6 {z}" size=".5" mass="2"/>'
+        xml+='</body>'
+        for j in range(48):
+            if min(j,48-j)<2 or abs(j-24)<5: continue
+            a=j*pi/24
+            xml+=f'<geom type="box" size="8 2.36 .7" pos="0 {-34.2*sin(a)} {-36+34.2*cos(a)}" quat="{cos(a/2)} {sin(a/2)} 0 0"/>'
+        xml+='''<body name="drum" pos="0 0 -36"><joint name="turn" type="hinge" axis="1 0 0"/>
+        <inertial pos="0 0 0" mass="24" diaginertia="13068 6700 6700"/>
+        <geom type="box" size="6.4 6.4 1" pos="0 0 6"/>'''
+        for sign in [-1,1]:
+            xml+=f'<geom type="box" size="6.4 .75 12.65" pos="0 {sign*5.65} 19.65"/>'
+            xml+=f'<geom type="box" size=".75 4.9 12.65" pos="{sign*5.65} 0 19.65"/>'
+        xml+='</body>'
+        h=1
+        for n,(l,d) in enumerate(zip(self.lengths,self.widths)):
+            r=(diam-d)/2
+            x,y=r*rng.uniform(-.52,.52,2)
+            a,b=rng.uniform(-.17,.17,2)*r/(l-d)
+            xml+=f'''<body name="piece{n}" pos="{x} {y} {h+l/2}" quat="1 {a} {b} 0"><freejoint/>
+            <geom type="capsule" size="{d/2} {(l-d)/2}" mass=".75" contype="2" conaffinity="3"/></body>'''
+            h+=l+1
+        self.xml=xml+'''</worldbody><actuator>''' + ''.join(f'<position joint="j{i}" kp="60000" kv="950" forcerange="-250000 250000"/>' for i in range(2))+'''<position joint="turn" kp="80000000" kv="2000000" forcerange="-30000000 30000000"/></actuator></mujoco>'''
+        for j in range(2): self.xml=self.xml.replace('<joint type="slide"',f'<joint name="j{j}" type="slide"',1)
+        self.model=mj.MjModel.from_xml_string(self.xml)
+        self.data=mj.MjData(self.model)
+        self.data.qpos[0]=11
+        mj.mj_forward(self.model,self.data)
+        assert self.data.ncon==0
+    def run(self,mode,seed,trace=None):
+        m,d=self.model,self.data
+        exited=set()
+        for c in range(3):
+            pinched=False; turn_lag=0.; worst=0; crossings=[]; blocked=False; intrusion=False; maxstep=0
+            for i in range(round(1.50/self.dt)):
+                t=i*self.dt
+                floor=np.interp(t,[0,.15,.21,.29,.35],[11,11,0,0,11])
+                fork=np.interp(t,[0,.05,.11,.41,.47],[0,0,11,11,0]) if mode!='none' else 0.
+                angle=np.interp(t,[0,.47,.87,1.00,1.40],[0,0,pi,pi,0])
+                d.ctrl[:]=floor,fork,angle
+                mj.mj_step(m,d)
+                if d.ncon: worst=min(worst,d.contact.dist.min())
+                y,p=d.qpos[:2]
+                if .145<t<.15 and abs(p-fork)>.15: blocked=True
+                if .402<t<.41 and abs(y-11)>.15: blocked=True
+                if .43<t<.46 or .97<t<1. or 1.49<t<1.5: turn_lag=max(turn_lag,abs(d.qpos[2]-angle))
+                if .05<t<.15 and d.ncon and ((d.contact.geom==int(m.body("fork").geomadr[0])).any() or (d.contact.geom==int(m.body("fork").geomadr[0])+1).any()): pinched=True
+                q=d.qpos[3:].reshape(-1,7)
+                top=q[:,2]+self.widths/2+(self.lengths-self.widths)/2*np.abs(1-2*(q[:,4]**2+q[:,5]**2))
+                bot=2*q[:,2]-top
+                if .21<t<.29 and mode!='none' and c+1 not in exited and bot[c+1]<0: intrusion=True
+                for k,Z in enumerate(top):
+                    if Z < -80 and k not in exited:
+                        exited.add(k);crossings.append((k,round(t,5)))
+                    if Z>-80: maxstep=max(maxstep,np.linalg.norm(d.qvel[3+6*k:6+6*k])*self.dt)
+                if trace is not None and i%round(.005/self.dt)==0:
+                    trace.writerow([c+1,round(t,4),round(y,3),round(p,3),round(d.qpos[2],4),*np.round(q[:,1],3),*np.round(bot,3),*np.round(top,3)])
+            yield [mode,seed,c+1,len(crossings),str(crossings),int(blocked),int(intrusion),round(-worst,4),round(maxstep,3),int(d.warning.number.sum()),self.dt,int(pinched),round(turn_lag,4),*np.round(self.lengths,3),*np.round(self.widths,3)]
+if __name__=='__main__':
+    modes={'fork':{},'none':{},'fine':dict(dt=.0001),'short':dict(width=7.65,nominal=21.7,offset=1.6),'narrow':dict(span=2.85),'wide':dict(span=3.85),'high':dict(mu=.58),'retuned':dict(width=7.65,nominal=21.7,diam=8.4,span=3.35)}
+    with open(f'cycles_{TAG}.csv','w') as out:
+        w=csv.writer(out)
+        w.writerow('mode seed cycle exits times blocked intrusion penetration_mm step_mm warnings dt early_contact turn_lag L1 L2 L3 L4 D1 D2 D3 D4'.split())
+        for mode,params in modes.items():
+            for seed in range(4):
+                stand=Stand(seed,**params)
+                if seed==0:
+                    pathlib.Path(f'{mode}_{TAG}.xml').write_text(stand.xml)
+                    with open(f'trace_{mode}_{TAG}.csv','w') as f:
+                        trace=csv.writer(f)
+                        trace.writerow('cycle time floor fork angle y1 y2 y3 y4 bottom1 bottom2 bottom3 bottom4 top1 top2 top3 top4'.split())
+                        w.writerows(stand.run(mode,seed,trace))
+                else: w.writerows(stand.run(mode,seed))
+            out.flush()
+            print(mode,flush=True)

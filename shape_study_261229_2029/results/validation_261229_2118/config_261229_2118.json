@@ -1,0 +1,615 @@
+{
+  "configs": [
+    [
+      {
+        "name": "reference",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.96,
+        "seat": 13.28,
+        "flare_z": 19.1,
+        "flare": 1.85,
+        "shape": "capsule",
+        "length": 23.4,
+        "diameter": 8.56,
+        "mass": 0.8,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 25,
+        "pill": "long",
+        "iterations": 50,
+        "span": 24.6,
+        "flat": false,
+        "guide": false,
+        "lane": 25.4,
+        "ccd": 150
+      },
+      {
+        "name": "offset",
+        "left": [
+          [
+            -7.6899999999999995,
+            0
+          ],
+          [
+            -7.6899999999999995,
+            22.4
+          ],
+          [
+            -19,
+            31
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.6899999999999995,
+            0
+          ],
+          [
+            5.6899999999999995,
+            31
+          ],
+          [
+            0.5,
+            36
+          ],
+          [
+            0.5,
+            38
+          ],
+          [
+            17,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.84,
+        "seat": 13.08,
+        "flare_z": 19.4,
+        "flare": 1.1,
+        "shape": "capsule",
+        "length": 23.4,
+        "diameter": 8.56,
+        "mass": 0.8,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 25,
+        "pill": "long",
+        "iterations": 50,
+        "span": 24.6,
+        "flat": false,
+        "guide": true,
+        "lane": 24.65,
+        "ccd": 150
+      }
+    ],
+    [
+      {
+        "name": "reference",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.96,
+        "seat": 13.28,
+        "flare_z": 19.1,
+        "flare": 1.85,
+        "shape": "capsule",
+        "length": 11.0,
+        "diameter": 7.8,
+        "mass": 0.46,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 69,
+        "pill": "short",
+        "iterations": 50,
+        "span": 24.6,
+        "flat": false,
+        "guide": false,
+        "lane": 25.4,
+        "ccd": 150
+      },
+      {
+        "name": "rails",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.45,
+        "seat": 13.65,
+        "flare_z": 19.6,
+        "flare": 1.25,
+        "shape": "capsule",
+        "length": 11.0,
+        "diameter": 7.8,
+        "mass": 0.46,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 69,
+        "pill": "short",
+        "iterations": 50,
+        "span": 12.5,
+        "flat": false,
+        "guide": true,
+        "lane": 12.9,
+        "ccd": 150
+      }
+    ],
+    [
+      {
+        "name": "reference",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.96,
+        "seat": 13.28,
+        "flare_z": 19.1,
+        "flare": 1.85,
+        "shape": "ellipsoid",
+        "length": 18.0,
+        "diameter": 10.0,
+        "mass": 0.7,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "thickness": 7.0,
+        "fill": 50,
+        "pill": "oval",
+        "iterations": 50,
+        "span": 24.6,
+        "flat": false,
+        "guide": false,
+        "lane": 25.4,
+        "ccd": 150
+      },
+      {
+        "name": "pocket",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 5.55,
+        "seat": 13.95,
+        "flare_z": 19.4,
+        "flare": 1.15,
+        "shape": "ellipsoid",
+        "length": 18.0,
+        "diameter": 10.0,
+        "mass": 0.7,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "thickness": 7.0,
+        "fill": 50,
+        "pill": "oval",
+        "iterations": 50,
+        "span": 19.6,
+        "flat": true,
+        "guide": false,
+        "lane": 25.4,
+        "ccd": 150
+      }
+    ],
+    [
+      {
+        "name": "reference",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.96,
+        "seat": 13.28,
+        "flare_z": 19.1,
+        "flare": 1.85,
+        "shape": "round",
+        "length": 6.5,
+        "diameter": 11.2,
+        "mass": 0.75,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 47,
+        "pill": "disc",
+        "iterations": 50,
+        "span": 24.6,
+        "flat": false,
+        "guide": false,
+        "lane": 25.4,
+        "ccd": 150
+      },
+      {
+        "name": "rails",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 6.12,
+        "seat": 14.35,
+        "flare_z": 19.3,
+        "flare": 1.05,
+        "shape": "round",
+        "length": 6.5,
+        "diameter": 11.2,
+        "mass": 0.75,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "fill": 47,
+        "pill": "disc",
+        "iterations": 50,
+        "span": 12.6,
+        "flat": true,
+        "guide": true,
+        "lane": 13.0,
+        "ccd": 150
+      }
+    ]
+  ],
+  "seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1306,
+    1307,
+    1308,
+    1309,
+    1310,
+    1311,
+    1312,
+    1313,
+    1314,
+    1315,
+    1316
+  ],
+  "turns": 2,
+  "pack_step": 0.00025,
+  "capture": false,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8",
+  "ccd": 150
+}

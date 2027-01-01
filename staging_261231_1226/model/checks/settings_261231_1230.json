@@ -1,0 +1,6 @@
+[
+ ["vee15_fixed","Fixed V · 15 mm gap","Two stationary wings direct capsules toward the 15 mm center opening above the inclined stairs.","","Fixed wings",16],
+ ["front13_fixed","Fixed ledge · 13 mm gap","One stationary shelf slopes toward a 13 mm opening at the back wall.","","Fixed ledge",16],
+ ["vee15_link","Moving V · full stroke","Both wings follow the same orbit as the rails, maintaining a 15 mm gap between them.","","100% of stair travel",16],
+ ["vee15_r35","Moving V · reduced stroke","Both wings follow 35% of the rails’ motion. The 15 mm gap stays constant.","","35% of stair travel",16]
+]

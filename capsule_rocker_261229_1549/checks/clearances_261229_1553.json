@@ -1,0 +1,78 @@
+{
+  "method": "101 poses from closed to open. Centered stack held fixed. Top piece translates with the slide after contact. Reload checked separately at home. Round pin envelope. Nominal geometry only.",
+  "parts": "Both full spherocylinder envelopes and beveled through-bored dummies",
+  "limits": "No dynamics, gravity, friction, compliance, off-axis conditions, print effects, elastic path or force analysis. No physical validation.",
+  "pair_tests_including_bounds": 39652,
+  "intersection_threshold_mm3": 1e-05,
+  "positive_interferences_over_threshold": 0,
+  "variants": [
+    {
+      "size": "00",
+      "count": 3,
+      "bore": [
+        24.6,
+        9.66
+      ],
+      "gate": 9.61,
+      "body_length": 47.65,
+      "stroke": 18,
+      "overtravel": 2.4,
+      "follower_clearance_per_side": [
+        0.48,
+        0.52
+      ],
+      "nominal_next_center_below_sill_mm": 2.22
+    },
+    {
+      "size": "00",
+      "count": 7,
+      "bore": [
+        24.6,
+        9.66
+      ],
+      "gate": 9.61,
+      "body_length": 77.65,
+      "stroke": 18,
+      "overtravel": 2.4,
+      "follower_clearance_per_side": [
+        0.48,
+        0.52
+      ],
+      "nominal_next_center_below_sill_mm": 2.22
+    },
+    {
+      "size": "000",
+      "count": 3,
+      "bore": [
+        27.3,
+        11.01
+      ],
+      "gate": 10.96,
+      "body_length": 47.65,
+      "stroke": 18,
+      "overtravel": 2.4,
+      "follower_clearance_per_side": [
+        0.48,
+        0.52
+      ],
+      "nominal_next_center_below_sill_mm": 1.545
+    },
+    {
+      "size": "000",
+      "count": 7,
+      "bore": [
+        27.3,
+        11.01
+      ],
+      "gate": 10.96,
+      "body_length": 87.65,
+      "stroke": 18,
+      "overtravel": 2.4,
+      "follower_clearance_per_side": [
+        0.48,
+        0.52
+      ],
+      "nominal_next_center_below_sill_mm": 1.545
+    }
+  ]
+}

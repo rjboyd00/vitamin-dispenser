@@ -1,0 +1,168 @@
+{
+  "configs": [
+    [
+      {
+        "name": "bare",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.125,
+        "seat": 14.35,
+        "flare_z": 19.093,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.25,
+        "guide": false,
+        "lane": 30.4,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      },
+      {
+        "name": "edge",
+        "left": [
+          [
+            -8.2,
+            0
+          ],
+          [
+            -8.2,
+            22
+          ],
+          [
+            -18.0,
+            28
+          ],
+          [
+            -21.5,
+            52
+          ]
+        ],
+        "right": [
+          [
+            5.7,
+            0
+          ],
+          [
+            5.7,
+            31.5
+          ],
+          [
+            -6,
+            35
+          ],
+          [
+            -6,
+            37.3
+          ],
+          [
+            15,
+            52
+          ]
+        ],
+        "paddle": null,
+        "paddle_y": 0,
+        "r": 4.125,
+        "seat": 14.35,
+        "flare_z": 19.093,
+        "flare": 0.85,
+        "shape": "round",
+        "length": 7.1,
+        "diameter": 7.1,
+        "mass": 0.13,
+        "mu": 0.3,
+        "step": 0.00025,
+        "torque": 0.012,
+        "omega": 4.2,
+        "initial": -65,
+        "dwell": 0.56,
+        "shake": 1.9,
+        "side": 1,
+        "axis": 1,
+        "freq": 18,
+        "cutoff": 0.38,
+        "pill": "far5",
+        "label": "Farxiga 5 mg",
+        "thickness": 3.2,
+        "ccd": 150,
+        "iterations": 50,
+        "fill": 30,
+        "span": 4.25,
+        "guide": true,
+        "lane": 4.7,
+        "flat": true,
+        "body_width": 29.6,
+        "gap": 30.4
+      }
+    ]
+  ],
+  "seeds": [
+    2401
+  ],
+  "turns": 1,
+  "pack_step": 0.00025,
+  "capture": true,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "python": "3.12.8",
+  "ccd": 150
+}

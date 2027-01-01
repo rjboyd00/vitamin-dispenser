@@ -1,0 +1,381 @@
+{
+  "H24": {
+    "lane": 25.35,
+    "lip_z": 24.0,
+    "grade": 0.52,
+    "seat": 12.95,
+    "toe_grade": 0.22,
+    "toe_len": 9.0,
+    "gap_z": 14.2272,
+    "bank": 1.2,
+    "flat_half": 1.8,
+    "span": 24.75,
+    "flanks": [
+      [
+        [
+          -3.3549999999999995,
+          12.95
+        ],
+        [
+          -4.8,
+          14.395
+        ],
+        [
+          -4.8,
+          18.561
+        ],
+        [
+          -6.35,
+          23
+        ]
+      ],
+      [
+        [
+          3.3549999999999995,
+          12.95
+        ],
+        [
+          4.8,
+          14.395
+        ],
+        [
+          4.8,
+          18.561
+        ],
+        [
+          6.35,
+          23
+        ]
+      ]
+    ],
+    "body_width": 29.6,
+    "diameter": 8.56,
+    "length": 23.4,
+    "right": [
+      [
+        4.875,
+        0
+      ],
+      [
+        4.875,
+        37
+      ],
+      [
+        16,
+        52
+      ]
+    ],
+    "probes": 237,
+    "max_probe_error_mm": 4.647193538431793e-06,
+    "mouth": 11.470399261102033,
+    "mouth_z": 21.23929107097804,
+    "entry_grade_deg": 27.474431626277134,
+    "toe_deg": 12.407418527400745,
+    "bank_deg": 50.19442890773481,
+    "lip_fin_half_span": 16.0,
+    "bank_into_fixed_roof_mm": 2.8127999999999993,
+    "exit_side_width_mm": 27.312,
+    "nominal_facet_clearance_mm": 0.4566747978606429,
+    "side_web_clearance_mm": 0.5336553847794505,
+    "drum_ends_mm": 0.3999999999999986,
+    "guide_to_pocket_each_mm": 0.3000000000000007,
+    "guide_underside_clearance_mm": 0.6,
+    "fin_underside_clearance_mm": null,
+    "floor_flat": 6.709999999999999,
+    "lip_above_drum_mm": 2.0,
+    "rear": -73.2,
+    "roof_path": [
+      [
+        -40,
+        24.0
+      ],
+      [
+        -30,
+        14.2272
+      ],
+      [
+        -12.675,
+        14.2272
+      ]
+    ]
+  },
+  "H22": {
+    "lane": 23.55,
+    "lip_z": 24.0,
+    "grade": 0.52,
+    "seat": 13.85,
+    "toe_grade": 0.22,
+    "toe_len": 9.0,
+    "gap_z": 13.1661,
+    "bank": 1.2,
+    "flat_half": 1.8,
+    "span": 22.95,
+    "flanks": [
+      [
+        [
+          -3.058,
+          13.85
+        ],
+        [
+          -4.35,
+          15.142
+        ],
+        [
+          -4.35,
+          18.903
+        ],
+        [
+          -5.8999999999999995,
+          23
+        ]
+      ],
+      [
+        [
+          3.058,
+          13.85
+        ],
+        [
+          4.35,
+          15.142
+        ],
+        [
+          4.35,
+          18.903
+        ],
+        [
+          5.8999999999999995,
+          23
+        ]
+      ]
+    ],
+    "body_width": 29.6,
+    "diameter": 7.44,
+    "length": 21.49,
+    "right": [
+      [
+        4.425,
+        0
+      ],
+      [
+        4.425,
+        37
+      ],
+      [
+        16,
+        52
+      ]
+    ],
+    "probes": 237,
+    "max_probe_error_mm": 2.5814322270889534e-06,
+    "mouth": 10.557096289472797,
+    "mouth_z": 21.357362418700017,
+    "entry_grade_deg": 27.474431626277134,
+    "toe_deg": 12.407418527400745,
+    "bank_deg": 50.19442890773481,
+    "lip_fin_half_span": 16.0,
+    "bank_into_fixed_roof_mm": 3.873899999999999,
+    "exit_side_width_mm": 25.5435,
+    "nominal_facet_clearance_mm": 0.4559928794537491,
+    "side_web_clearance_mm": 0.4406021532400075,
+    "drum_ends_mm": 0.3999999999999986,
+    "guide_to_pocket_each_mm": 0.3000000000000007,
+    "guide_underside_clearance_mm": 0.6,
+    "fin_underside_clearance_mm": null,
+    "floor_flat": 6.116,
+    "lip_above_drum_mm": 2.0,
+    "rear": -73.2,
+    "roof_path": [
+      [
+        -40,
+        24.0
+      ],
+      [
+        -30,
+        13.1661
+      ],
+      [
+        -11.775,
+        13.1661
+      ]
+    ]
+  },
+  "sources": [
+    "benchmark_261230_1110.json",
+    "channel_g140_l04_261230_0210.step",
+    "dimensions_g140_l04_261230_0208.json"
+  ],
+  "step_bounds_mm": [
+    [
+      -16.0,
+      16.0,
+      -73.2,
+      -12.675,
+      23.0,
+      69.813
+    ],
+    [
+      -16.0,
+      16.0,
+      -40.0,
+      -12.675,
+      38.2272,
+      62.509
+    ],
+    [
+      -22.0,
+      22.0,
+      -14.8,
+      14.8,
+      -22.0,
+      22.0
+    ],
+    [
+      -4.28,
+      4.28,
+      -11.7,
+      11.7,
+      12.95,
+      21.51
+    ],
+    [
+      -4.28,
+      4.28,
+      -64.863149,
+      -43.136851,
+      40.072052,
+      55.478526
+    ]
+  ],
+  "ids": {
+    "0": "neck",
+    "1": "bottle_shoulder",
+    "2": "bottle_wall",
+    "3": "neck",
+    "4": "bottle_shoulder",
+    "5": "bottle_wall",
+    "6": "neck",
+    "7": "bottle_shoulder",
+    "8": "bottle_wall",
+    "9": "neck",
+    "10": "bottle_shoulder",
+    "11": "bottle_wall",
+    "12": "neck",
+    "13": "bottle_shoulder",
+    "14": "bottle_wall",
+    "15": "neck",
+    "16": "bottle_shoulder",
+    "17": "bottle_wall",
+    "18": "neck",
+    "19": "bottle_shoulder",
+    "20": "bottle_wall",
+    "21": "neck",
+    "22": "bottle_shoulder",
+    "23": "bottle_wall",
+    "24": "neck",
+    "25": "bottle_shoulder",
+    "26": "bottle_wall",
+    "27": "neck",
+    "28": "bottle_shoulder",
+    "29": "bottle_wall",
+    "30": "neck",
+    "31": "bottle_shoulder",
+    "32": "bottle_wall",
+    "33": "neck",
+    "34": "bottle_shoulder",
+    "35": "bottle_wall",
+    "36": "neck",
+    "37": "bottle_shoulder",
+    "38": "bottle_wall",
+    "39": "neck",
+    "40": "bottle_shoulder",
+    "41": "bottle_wall",
+    "42": "neck",
+    "43": "bottle_shoulder",
+    "44": "bottle_wall",
+    "45": "neck",
+    "46": "bottle_shoulder",
+    "47": "bottle_wall",
+    "48": "neck_land",
+    "49": "neck_land",
+    "50": "lid",
+    "51": "shoulder_seal",
+    "52": "shoulder_seal",
+    "53": "roof",
+    "54": "rear_wall",
+    "55": "throat_end",
+    "56": "end_plate_front",
+    "57": "end_plate_back",
+    "58": "lip_bridge",
+    "59": "approach",
+    "60": "approach_bank_left",
+    "61": "approach_bank_right",
+    "62": "exit",
+    "63": "exit_bank_left",
+    "64": "exit_bank_right",
+    "65": "cover",
+    "66": "cover",
+    "67": "cover",
+    "68": "rail_left",
+    "69": "throat_left",
+    "70": "throat_flare_left",
+    "71": "throat_land_left",
+    "72": "bore_left",
+    "73": "bore_left",
+    "74": "bore_left",
+    "75": "bore_left",
+    "76": "bore_left",
+    "77": "bore_left",
+    "78": "bore_left",
+    "79": "bore_left",
+    "80": "bore_left",
+    "81": "bore_left",
+    "82": "bore_left",
+    "83": "bore_left",
+    "84": "bore_left",
+    "85": "bore_left",
+    "86": "bore_left",
+    "87": "bore_left",
+    "88": "bore_left",
+    "89": "bore_left",
+    "90": "bore_left",
+    "91": "bore_left",
+    "92": "bore_left",
+    "93": "outlet_left",
+    "94": "rail_right",
+    "95": "throat_right",
+    "96": "throat_flare_right",
+    "97": "throat_land_right",
+    "98": "bore_right",
+    "99": "bore_right",
+    "100": "bore_right",
+    "101": "bore_right",
+    "102": "bore_right",
+    "103": "bore_right",
+    "104": "bore_right",
+    "105": "bore_right",
+    "106": "bore_right",
+    "107": "bore_right",
+    "108": "bore_right",
+    "109": "bore_right",
+    "110": "bore_right",
+    "111": "bore_right",
+    "112": "bore_right",
+    "113": "bore_right",
+    "114": "bore_right",
+    "115": "bore_right",
+    "116": "bore_right",
+    "117": "bore_right",
+    "118": "bore_right",
+    "119": "outlet_right",
+    "120": "catch_floor",
+    "121": "cradle",
+    "122": "chamfer_left",
+    "123": "slot_wall_left",
+    "124": "flare_left",
+    "125": "end_disc_left",
+    "126": "chamfer_right",
+    "127": "slot_wall_right",
+    "128": "flare_right",
+    "129": "end_disc_right"
+  }
+}

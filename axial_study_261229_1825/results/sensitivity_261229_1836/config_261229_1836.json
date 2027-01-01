@@ -1,0 +1,4350 @@
+{
+  "configs": [
+    {
+      "name": "nominal__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "nominal__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "nominal__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "nominal__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "nominal__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "nominal__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "dt025__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "dt025__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "dt025__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "dt025__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "dt025__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "dt025__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.00025,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "stiff__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null,
+      "contact": 0.001
+    },
+    {
+      "name": "stiff__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null,
+      "contact": 0.001
+    },
+    {
+      "name": "stiff__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "contact": 0.001
+    },
+    {
+      "name": "stiff__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "contact": 0.001
+    },
+    {
+      "name": "stiff__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "contact": 0.001
+    },
+    {
+      "name": "stiff__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "contact": 0.001
+    },
+    {
+      "name": "soft__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null,
+      "contact": 0.0025
+    },
+    {
+      "name": "soft__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null,
+      "contact": 0.0025
+    },
+    {
+      "name": "soft__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "contact": 0.0025
+    },
+    {
+      "name": "soft__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "contact": 0.0025
+    },
+    {
+      "name": "soft__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "contact": 0.0025
+    },
+    {
+      "name": "soft__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "contact": 0.0025
+    },
+    {
+      "name": "smooth__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "smooth__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "smooth__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "smooth__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "smooth__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "smooth__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.15,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "rough__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "rough__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "rough__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "rough__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "rough__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "rough__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.45,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "roll__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null,
+      "rolling": 0.03
+    },
+    {
+      "name": "roll__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null,
+      "rolling": 0.03
+    },
+    {
+      "name": "roll__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "rolling": 0.03
+    },
+    {
+      "name": "roll__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      },
+      "rolling": 0.03
+    },
+    {
+      "name": "roll__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "rolling": 0.03
+    },
+    {
+      "name": "roll__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      },
+      "rolling": 0.03
+    },
+    {
+      "name": "lowshake__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "lowshake__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "lowshake__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "lowshake__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "lowshake__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "lowshake__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.4,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "static__plain",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": null
+    },
+    {
+      "name": "static__plain_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": null
+    },
+    {
+      "name": "static__nudge",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "static__nudge_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": 6.35,
+        "end": 3.5,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.12,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "static__sweep",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    },
+    {
+      "name": "static__sweep_slide",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 0.0,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false,
+      "blade": {
+        "home": -12.606666666666667,
+        "end": 0,
+        "start": 0.075,
+        "dur": 0.16,
+        "limit": 0.055,
+        "bottom": 22.7
+      }
+    }
+  ],
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820
+  ],
+  "cycles": 1,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "replay": false
+}

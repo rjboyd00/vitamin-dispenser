@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capsule dispenser · Simulation library</title>
+<style>
+:root{--ink:#112f40;--slate:#476578;--line:#d0dee2;--bg:#eef4f5;--sea:#00675d;--light:#e0f4ee;--white:#fff;--warm:#984315;--blue:#1557ab;--danger:#a83428;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
+button,input,select{color:inherit;font:inherit;min-width:0}button,select,input[type=search]{border:1px solid #bfced5;border-radius:8px;background:white;min-height:37px;padding:7px 11px;font-size:14px;max-width:100%}
+button,summary,select,input[type=checkbox]{cursor:pointer}button{font-weight:600}button:disabled{cursor:default;opacity:.42}
+button:not(:disabled):hover,select:hover{border-color:var(--sea);background:var(--light);color:var(--sea)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f6ad34;outline-offset:2px}
+[hidden]{display:none!important}input[type=checkbox]{accent-color:var(--sea);width:17px;height:17px;vertical-align:middle}
+a{color:var(--sea);font-weight:600;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,2.4vw,34px);letter-spacing:-.04em;line-height:1.1}
+h2{font-size:22px;line-height:1.22;letter-spacing:-.025em}h3{font-size:17px}small,.quiet{color:var(--slate);font-size:13px}
+header{background:#102e41;color:var(--white)}.wrapper{max-width:1770px;margin:auto;padding:0 clamp(14px,2.3vw,42px)}
+.top,.tools,.sub,.between,.head,.playrow,.filterline{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.between,.head,.filterline,.top{justify-content:space-between}.top{padding-block:19px}.brand{display:flex;align-items:center;gap:16px}.brand svg{width:50px;height:50px}
+.overline{font-size:11px;text-transform:uppercase;letter-spacing:1.6px;font-weight:750;color:#85e2ca;margin-bottom:5px}
+header .tools{gap:17px}header a{color:#c4e9ee;font-size:14px}header button{background:#21485c;color:white;border-color:#628295}
+nav{display:flex;gap:7px;align-items:center;overflow:auto;padding:14px 2px;scrollbar-width:thin}
+nav button{white-space:nowrap;border:1px solid transparent;background:transparent}nav button[aria-pressed=true]{background:var(--sea);color:white}
+nav span{font:12px var(--mono);margin-left:6px}nav button:last-child{margin-left:auto}
+aside,.player,.guide,.empty{background:white;border-radius:13px;border:1px solid var(--line);box-shadow:0 4px 13px #173b4e04}
+main{display:grid;grid-template-columns:minmax(260px,304px) minmax(0,1fr);gap:18px;align-items:start}
+aside{padding:15px;display:flex;flex-direction:column;max-height:calc(100dvh - 182px);min-height:530px}
+.filterline{margin-bottom:11px}.filterline button{padding:3px 7px;min-height:27px;border:none;color:var(--sea);font-size:13px}
+.filters{display:grid;gap:8px;grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}.filters select{width:100%;font-size:13px;padding-inline:6px}
+.resultBar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:14px 0 9px;border-bottom:1px solid var(--line);font-size:13px;color:var(--slate)}
+.pager{display:flex;gap:4px}.pager button{padding:0;min-height:28px;width:29px;font-size:17px}
+#results{overflow:auto;min-height:100px;scrollbar-width:thin;padding:4px 0}
+.entry{display:block;text-align:left;width:100%;padding:10px 9px;border:1px solid transparent;border-bottom-color:#e7eef0;border-radius:7px;background:transparent}
+.entry[aria-current=true]{border-color:#77c6b5;background:var(--light)}
+.entry b,.entry small{display:block}.entry .between{gap:5px;flex-wrap:nowrap}.entry b{font-size:14px;line-height:1.25;overflow-wrap:anywhere}
+.entry small{margin-top:4px;font-weight:400;font-size:12px}.entry .score{font:600 12px var(--mono);white-space:nowrap}
+.entry .yes{color:var(--sea)}.entry .warn{color:var(--danger)}
+#desk{min-width:0}.head{padding:0 1px 13px}.head .quiet{display:block;margin-top:4px}
+#compare{max-width:min(100%,340px)}.pick{display:flex;align-items:center;gap:8px;max-width:100%;font-size:13px;font-weight:650}
+.players{display:grid;gap:11px;grid-template-columns:minmax(0,1fr)}.players.paired{grid-template-columns:repeat(2,minmax(0,1fr))}
+.player{min-width:0;overflow:hidden}.player .between{padding:10px 13px}.title{display:flex;gap:8px;align-items:center;min-width:0}
+.player .title h3{overflow-wrap:anywhere}.letter{display:inline-flex;background:var(--sea);color:white;width:25px;height:25px;border-radius:6px;align-items:center;justify-content:center;font-weight:750;flex:none}
+#laneB .letter{background:#37588d}.link{font-size:13px;white-space:nowrap}
+.screen{background:var(--ink);display:grid;place-items:center;position:relative}
+video{width:100%;aspect-ratio:8 / 5;display:block;object-fit:contain;max-height:min(64dvh,640px)}
+.players.paired video{max-height:none}.movieError{position:absolute;inset:10% 6% auto;color:white;background:#17384bf0;border-radius:9px;padding:16px}
+.trace{padding:12px}.line{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:13px}
+.outcome{font-weight:650}.turns{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:9px 0 11px}
+.turns button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:1px solid transparent;line-height:1.1;padding:4px 0;font-size:15px;min-height:42px;border-radius:7px;background:#edf3f6;color:var(--slate)}
+.turns button span{font-size:10px;letter-spacing:.2px}.turns button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+.turns button.pass{background:#d5f1e8;color:#075d50}.turns button.issue{background:#ffebd7;color:#863b0a}.turns button.fail{background:#f9dfdf;color:#992e25}
+.diagnostic{min-height:41px;font-size:13px;color:var(--slate);line-height:1.4}.diagnostic strong{color:var(--ink)}
+.controls{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:white;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.controls button,.controls select{padding-inline:10px}.controls .playrow{gap:5px}
+.primary{background:var(--sea);color:white;border-color:var(--sea);min-width:90px}
+#autoLabel{display:flex;align-items:center;gap:3px;font-size:14px;margin-left:auto}
+#timing{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:0 0 10px;font-size:13px;color:var(--slate)}
+#timing button{background:transparent;padding:4px 8px;font-size:13px;min-height:30px}#timing button:hover{background:white}
+#notice{padding:8px 0;color:var(--warm)}.empty{padding:38px}.empty p{margin:9px 0 12px}
+.guide{margin:12px 0 0;padding:13px 15px}.guide summary{font-weight:700;color:var(--sea)}.notes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:17px 0 6px}
+.notes h3{font-size:15px;margin-bottom:5px}.notes p{font-size:14px;color:var(--slate)}
+footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px;color:var(--slate);padding:18px 0 28px}
+kbd{display:inline-block;border-radius:4px;border:1px solid var(--line);padding:0 4px;background:var(--bg);font:13px var(--mono)}
+@media (min-width:1100px){main:has(#desk.full){grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1150px){main{grid-template-columns:minmax(236px,255px) minmax(0,1fr);gap:12px}.turns{gap:4px}.trace{padding:10px}.turns button span{font-size:9px}}
+@media (max-width:980px){main{grid-template-columns:minmax(0,1fr)}aside{max-height:none;min-height:0;padding:12px}#results{max-height:205px}.filters{grid-template-columns:repeat(4,minmax(0,1fr))}.filters .wide{grid-column:auto}#browse{display:block}aside.collapsed #drawer{display:none}.filterline{margin-bottom:0}#drawer{margin-top:10px}#drawer{min-height:auto}.top{padding-block:14px}nav{padding:10px 0}}
+@media (min-width:981px){#drawer{min-height:0;display:flex;flex-direction:column}#browse{display:none}}
+@media (max-width:710px){.players.paired{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:1fr 1fr}.filters .wide{grid-column:1/-1}.notes{grid-template-columns:1fr}.brand svg{width:36px;height:36px}.brand{gap:9px}header .tools{gap:12px}.pick{width:100%}#compare{flex:1}#autoLabel{margin:0}.sub{gap:6px}.controls{gap:8px}.controls button,.controls select{padding-inline:8px}header button{min-height:30px;padding:4px 9px}header .tools a,header .tools button{font-size:13px}.head{padding-bottom:9px}.controls{padding:10px}.players.paired .trace{padding-bottom:4px}.guide{padding:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrapper top">
+<div class="brand"><svg viewBox="0 0 54 54" fill="none" aria-hidden="true"><g stroke="#88e7cc" stroke-width="3.5" stroke-linejoin="round"><path d="M3 40l12-4v6l12-4v6l12-4v6l12-4"/><path d="M3 32l12-4v6l12-4v6l12-4v6l12-4" opacity=".54"/></g><g transform="rotate(-22 26 16)"><rect x="9" y="8" width="34" height="16" rx="8" stroke="#f9fbfb" stroke-width="3"/><path d="M26 8h9a8 8 0 010 16h-9z" fill="#ffd06a"/></g></svg>
+<div><div class="overline">STUDY_STATUS &nbsp; / &nbsp; RUN_COUNT capsule runs</div><h1>Capsule dispenser</h1></div></div>
+<div class="tools"><button id="showcase">Watch the 59 s overview</button>EXPORT_LINKS</div>
+</div></header>
+<div class="wrapper">
+<nav id="stages" aria-label="Study stage"></nav>
+<main>
+<aside id="sidebar" class="collapsed">
+<div class="filterline"><h3>Browse videos</h3><button id="browse" aria-expanded="false" aria-controls="drawer">Show library</button><button id="reset">Reset</button></div>
+<div id="drawer">
+<div class="filters">
+<input id="query" type="search" class="wide" aria-label="Search by name, seed, profile, or result" placeholder="Search name, seed, or result">
+<select id="arm" class="wide" aria-label="Design or archive study"></select>
+<select id="profile" aria-label="Capsule profile"></select>
+<select id="flag" aria-label="Outcome or observation"></select>
+</div>
+<div class="resultBar"><span id="resultCount" role="status"></span><div class="pager"><button id="pagePrev" aria-label="Previous page">‹</button><button id="pageNext" aria-label="Next page">›</button></div></div>
+<div id="results" aria-label="Matching videos"></div>
+</div>
+</aside>
+<section id="desk" aria-label="Video player">
+<div id="empty" class="empty" hidden><h2>No matching videos</h2><p>Change the search or clear the filters for this stage.</p><button id="clear">Clear filters</button></div>
+<div id="work">
+<div class="head"><div><h2 id="heading"></h2><span class="quiet" id="sub"></span></div>
+<label class="pick" id="picker">Compare with <select id="compare" aria-label="Compare another run from the same pile"></select></label></div>
+<div class="players" id="players"></div>
+<div class="controls">
+<div class="playrow"><button id="prev" title="Previous matching video" aria-label="Previous matching video">‹ Prev</button><button class="primary" id="play">Play</button><button id="next" title="Next matching video" aria-label="Next matching video">Next ›</button></div>
+<select id="rate" aria-label="Playback speed"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<button id="restart" title="Return both videos to time zero">Restart</button>
+<label id="autoLabel"><input type="checkbox" id="auto">Auto-play next</label>
+</div>
+<div id="timing"><strong id="timingLabel">Turn 1</strong>
+<button id="before">−0.25 s</button><button id="close">At closure</button><button id="after">+0.20 s</button>
+<button id="backFrame" title="Step one recorded frame back">−1 frame</button><button id="nextFrame" title="Step one recorded frame forward">+1 frame</button>
+<span id="hint"></span></div>
+<div id="notice" role="alert" hidden></div>
+</div>
+<details class="guide" id="guide"><summary>How to read the videos and scores</summary>
+<div class="notes">
+<div><h3>Follow a single capsule</h3><p>The two rows are meant to walk the capsules toward the drum. At closure, gold marks a seated capsule and green marks the next one. Gray means there is no seat assignment yet or the pocket did not fully load. The center view cuts across the drum. Objects can overlap in the side view.</p></div>
+<div><h3>Compare two designs</h3><p>Stock, crest, ease, and dip are different transfer shapes. Each can change several surfaces together. Bare has no side supports. Rigid supports follow a prescribed motion. Spring supports can yield under load. The comparison menu only offers runs that began with the same pile. A finer step repeats selected starts at higher time resolution.</p></div>
+<div><h3>What qualifies as a pass?</h3><p>One capsule must settle for at least 20 milliseconds and be the only one to exit. The turn must finish without a pending exit, a sustained force warning, or modeled overlap above 0.25 mm. Other capsules must avoid drum contact and maintain at least 0.25 mm of calculated clearance through the first 45° of closure.</p></div>
+<div><h3>One exit can still miss a check</h3><p>Eight singles counts exits alone. Eight passes requires every turn to pass all checks. A negative clearance bound allows possible contact. The contact flag records modeled contact. A force warning marks at least 0.5 newtons for 10 milliseconds. Actual damage remains untested. A dash marks a turn never reached.</p></div>
+<div><h3>Compare the right groups</h3><p>Screen runs guided design choices. Holdout runs use separate starting piles. Finer runs revisit some of those same piles. Replays check older trajectories and lack the new seating score. Archive films span earlier mechanisms and demonstrations. Individual clips cannot establish reliability.</p></div>
+<div><h3>Playback tips</h3><p>Select any turn to pause at its closure in both videos. Each turn’s label summarizes its eventual outcome. The shared controls operate both clips. Native controls can inspect one clip separately. Use <kbd>1</kbd>–<kbd>8</kbd> to select turns, <kbd>Space</kbd> to play or pause, and <kbd>[</kbd> or <kbd>]</kbd> to step recorded frames.</p></div>
+</div></details>
+</section>
+</main>
+<footer><span>These simulations still need physical validation.</span><span>Keep this page beside the media folder to play offline.</span></footer>
+<noscript>This library needs JavaScript. Each recording also opens directly from the media folder.</noscript>
+</div>
+<script type="application/json" id="catalog">DATA_ROWS</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const rows=JSON.parse($('catalog').textContent), pairs=new Map(), amount=n=>n.toLocaleString('en-US');
+const stages=['All runs','Holdout','Screen','Finer step','Replay','Archive'];
+const keyFor=r=>r.arm==='Archive'?r.group:r.arm;
+const inStage=(r,s)=>s==='All runs'?r.stage!=='Archive':r.stage===s;
+const firstStage=rows.some(r=>r.stage==='Holdout')?'Holdout':'Screen';
+rows.forEach((r,id)=>{
+  r.id=id;
+  r.search=[r.title,r.stage,r.group,r.profile,r.seed,r.file,...r.flags].join(' ').toLowerCase();
+  if(r.identity&&r.stage!=='Replay'){
+    if(!pairs.has(r.identity))pairs.set(r.identity,[]);
+    pairs.get(r.identity).push(r);
+  }
+});
+const pageSize=36;
+let stage=firstStage,page=0,found=[],choice=null,pair=null,preference='auto',cue=0;
+let playingTogether=false,anchors=new Map(),currentEpoch=0;
+function el(tag,text,cls){
+  const x=document.createElement(tag);
+  if(text!==undefined)x.textContent=text;
+  if(cls)x.className=cls;
+  return x;
+}
+function options(select,heading,items){
+  select.replaceChildren(new Option(heading,''));
+  for(const s of items)select.add(new Option(s,s));
+}
+function unique(list){return [...new Set(list.filter(Boolean))].sort((a,b)=>a.localeCompare(b))}
+function summary(r){
+  if(r.stage==='Archive')return r.group;
+  if(r.stage==='Replay')return r.flags.includes('Eight singles')?'Eight singles':'Earlier run';
+  if(r.flags.includes('Stall'))return 'Stall · T'+r.turns.length;
+  return r.score+' / 8';
+}
+function timeLabel(r){return r.ms+' µs step'}
+function listEntry(r){
+  const entry=el('button',undefined,'entry');
+  entry.dataset.id=r.id;
+  entry.setAttribute('aria-current',String(choice===r));
+  const headline=el('div',undefined,'between');
+  headline.append(el('b',r.title));
+  if(r.stage!=='Archive'){
+    const cls=r.flags.includes('Stall')?'warn':r.score===8?'yes':'';
+    headline.append(el('span',summary(r),'score '+cls));
+  }
+  entry.append(headline);
+  entry.append(el('small',r.stage==='Archive'?r.group+' · '+r.file.slice(-15,-4).replace('_',' / '):r.stage+' · '+r.profile+' · '+r.seed));
+  entry.title=r.file.split('/').pop()+'   '+r.flags.join(' / ');
+  entry.onclick=()=>{
+    select(r,false);
+    drawer(false);
+  };
+  return entry;
+}
+function drawList(resetScroll=false){
+  const first=page*pageSize,last=Math.min(first+pageSize,found.length);
+  const count=found.length?amount(first+1)+'–'+amount(last)+' of '+amount(found.length):'0 matches';
+  $('resultCount').textContent=count;
+  $('pagePrev').disabled=!page;
+  $('pageNext').disabled=last===found.length;
+  const old=$('results').scrollTop;
+  $('results').replaceChildren(...found.slice(first,last).map(listEntry));
+  $('results').scrollTop=resetScroll?0:old;
+}
+function filter(selectFirst=false,chosen=null){
+  const terms=$('query').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const arm=$('arm').value,profile=$('profile').value,flag=$('flag').value;
+  found=rows.filter(r=>inStage(r,stage)&&(!arm||keyFor(r)===arm)&&(!profile||r.profile===profile)
+      &&(!flag||r.flags.includes(flag))&&terms.every(word=>r.search.includes(word)));
+  const target=chosen||(!selectFirst&&found.includes(choice)?choice:found[0]);
+  $('empty').hidden=!!target;
+  $('work').hidden=!target;
+  if(!target){
+    stop();choice=pair=null;
+    laneA.clear();laneB.clear();page=0;drawList(true);return;
+  }
+  page=Math.floor(found.indexOf(target)/pageSize);
+  if(target!==choice||selectFirst)select(target,false);
+  else {refreshNavigation();drawList(true);}
+}
+function setStage(s,chosen=null){
+  stage=s;
+  for(const b of $('stages').children)b.setAttribute('aria-pressed',String(b.dataset.stage===stage));
+  const subset=rows.filter(r=>inStage(r,s)),archived=s==='Archive';
+  $('query').value='';
+  $('query').placeholder=archived?'Search films or filenames':'Search name, seed, or result';
+  options($('arm'),archived?'All earlier studies':'All designs',unique(subset.map(keyFor)));
+  options($('profile'),'All profiles',unique(subset.map(r=>r.profile)));
+  options($('flag'),'All outcomes',unique(subset.flatMap(r=>r.flags)));
+  $('profile').hidden=archived;$('flag').hidden=archived;
+  filter(true,chosen);
+}
+function drawer(show){
+  $('sidebar').classList.toggle('collapsed',!show);
+  $('browse').setAttribute('aria-expanded',String(show));
+  $('browse').textContent=show?'Hide library':'Show library';
+}
+class Lane{
+  constructor(letter){
+    const section=this.section=el('article',undefined,'player');
+    section.id='lane'+letter;
+    const top=el('div',undefined,'between'),title=el('div',undefined,'title');
+    this.heading=el('h3');
+    title.append(el('span',letter,'letter'),this.heading);
+    this.link=el('a','Open MP4 ↗','link');
+    this.link.target='_blank';this.link.rel='noopener';
+    top.append(title,this.link);
+    this.box=el('div',undefined,'screen');
+    this.movie=el('video');
+    this.movie.controls=true;this.movie.preload='auto';
+    this.movie.playsInline=true;this.movie.muted=true;
+    this.movie.id='movie'+letter;
+    this.error=el('p','This video could not load. Check the media folder or open the MP4 directly.','movieError');
+    this.error.hidden=true;
+    this.box.append(this.movie,this.error);
+    this.trace=el('div',undefined,'trace');
+    const line=el('div',undefined,'line');
+    this.outcome=el('span',undefined,'outcome');
+    this.badge=el('span',undefined,'quiet');
+    line.append(this.outcome,this.badge);
+    this.turns=el('div',undefined,'turns');
+    this.diag=el('div',undefined,'diagnostic');
+    this.trace.append(line,this.turns,this.diag);
+    section.append(top,this.box,this.trace);
+    $('players').append(section);
+    this.movie.addEventListener('loadedmetadata',()=>{
+      this.movie.playbackRate=Number($('rate').value);
+      if(this.pending!=null)this.seek(this.pending);
+    });
+    this.movie.addEventListener('error',()=>{
+      if(this.record&&this.movie.getAttribute('src')===this.record.file){
+        this.error.hidden=false;stop();
+      }
+    });
+    this.movie.addEventListener('ended',()=>finished(this));
+    for(const event of ['play','pause'])this.movie.addEventListener(event,updatePlayButton);
+    this.movie.addEventListener('timeupdate',()=>advanceClock(this));
+  }
+  clear(){
+    this.movie.pause();this.record=null;this.section.hidden=true;this.pending=null;
+    this.movie.removeAttribute('src');this.movie.load();
+  }
+  load(r){
+    if(!r){this.clear();return;}
+    this.record=r;this.section.hidden=false;this.error.hidden=true;
+    this.heading.textContent=r.title;this.link.href=r.file;this.link.title=r.file;
+    this.movie.setAttribute('aria-label',r.title+' '+r.seed);
+    this.pending=null;
+    if(this.movie.getAttribute('src')!==r.file){
+      this.movie.setAttribute('src',r.file);
+      this.movie.load();
+    }
+    this.movie.playbackRate=Number($('rate').value);
+    this.trace.hidden=!r.turns.length;
+    if(!r.turns.length)return;
+    const replay=r.stage==='Replay';
+    this.outcome.textContent=replay?'Replay · unscored':r.score+' / 8 turns passed';
+    this.badge.textContent=(r.flags.includes('Stall')?'Stopped on '+r.turns.length:r.flags.includes('Eight singles')?'Eight singles':r.turns.length+' turns')+' · '+timeLabel(r);
+    this.turns.replaceChildren();
+    for(let i=0;i<8;i++){
+      const t=r.turns[i],label=t?t[1]:'—';
+      const status=t?label==='Pass'?'pass':label==='One exit'?replay?'':'issue':'fail':'';
+      const b=el('button',String(i+1),status);
+      b.append(el('span',label==='One exit'?'1 out':label==='Multiple'?'2+ out':label));
+      b.disabled=!t;
+      b.title=t?'Turn '+(i+1)+' · '+label+' · '+t[0].toFixed(2)+' s'+(t[2]?' · '+t[2]:''):'Turn not reached';
+      b.setAttribute('aria-label',b.title);
+      b.onclick=()=>jump(i,0);
+      this.turns.append(b);
+    }
+  }
+  seek(to){
+    if(!this.record)return;
+    if(this.movie.readyState<1){this.pending=to;return;}
+    this.pending=null;
+    const last=Math.max(0,this.movie.duration-0.002);
+    this.movie.currentTime=Math.max(0,Math.min(to,last));
+  }
+  highlight(i){
+    if(!this.record||!this.record.turns.length)return;
+    const t=this.record.turns[i];
+    for(const [j,b] of Array.from(this.turns.children).entries())b.setAttribute('aria-pressed',String(!!t&&j===i));
+    this.diag.replaceChildren();
+    const prefix='Turn '+(i+1)+' · ';
+    if(!t){this.diag.textContent=prefix+'Not reached. The run stopped earlier.';return;}
+    this.diag.append(el('strong',prefix+t[1]+' · '+t[0].toFixed(2)+' s'));
+    if(t[2])this.diag.append(el('div',t[2]));
+    if(t[1]==='Pass')this.diag.append(el('div','Stable seat, controlled closure, and one matching exit.'));
+  }
+}
+const laneA=new Lane('A'),laneB=new Lane('B');
+function active(){return [laneA,laneB].filter(l=>l.record)}
+function alternatives(r){
+  return (pairs.get(r.identity)||[]).filter(m=>m!==r).sort((x,y)=>(x.stage!==r.stage)-(y.stage!==r.stage));
+}
+function chooseMatch(r,others){
+  if(preference==='solo')return null;
+  const last=others.find(m=>m.arm===preference.arm&&m.stage===preference.stage);
+  if(last)return last;
+  const wanted=r.arm.includes('bare')?'spring':'bare';
+  const family=r.arm.split(' · ')[0];
+  return others.find(m=>m.stage===r.stage&&m.arm===family+' · '+wanted)
+    ||others.find(m=>m.stage===r.stage&&m.arm.startsWith(family))||others[0]||null;
+}
+function refreshNavigation(){
+  const at=found.indexOf(choice),r=choice;
+  $('sub').textContent=r.stage==='Archive'?'Earlier video · '+r.file.split('/').pop():r.stage+' · '+r.stock+' capsules'+(pair?' · Identical starting pile':'')+' · '+(found.indexOf(r)+1)+' of '+amount(found.length);
+  $('prev').disabled=at<=0;
+  $('next').disabled=at<0||at>=found.length-1;
+  $('auto').disabled=$('next').disabled;
+}
+function select(r,autoplay=false,withMatch=true){
+  stop();
+  choice=r;cue=0;
+  $('notice').hidden=true;
+  const others=alternatives(r);
+  if(withMatch)pair=chooseMatch(r,others);
+  $('compare').replaceChildren(new Option('Single video',''));
+  for(const m of others){
+    const label=m.arm+(r.stage===m.stage?'':' · '+m.stage+' ('+timeLabel(m)+')');
+    $('compare').add(new Option(label,String(m.id)));
+  }
+  $('picker').hidden=!others.length;
+  $('compare').value=pair?String(pair.id):'';
+  $('heading').textContent=r.stage==='Archive'?r.group:r.profile+' · Pile '+r.seed;
+
+  $('timing').hidden=!r.turns.length;
+  $('players').classList.toggle('paired',!!pair);
+  laneA.load(r);laneB.load(pair);
+  anchors.clear();
+  for(const l of active()){l.seek(0);l.highlight(0);}
+  setCue(0);
+  refreshNavigation();
+  page=Math.floor(found.indexOf(choice)/pageSize);
+  drawList();
+  const selected=$('results').querySelector('[aria-current=true]');
+  if(selected){
+    const list=$('results'),a=selected.getBoundingClientRect(),b=list.getBoundingClientRect();
+    if(a.top<b.top||a.bottom>b.bottom)list.scrollTop+=a.top-b.top;
+  }
+  updatePlayButton();
+  if(autoplay)play();
+}
+function move(delta,playNext=false){
+  const next=found[found.indexOf(choice)+delta];
+  if(next)select(next,playNext);
+}
+function updatePlayButton(){
+  const state=active().some(l=>!l.movie.paused&&!l.movie.ended);
+  $('play').textContent=(state?'Pause':'Play')+(pair?' both':'');
+}
+function stop(){
+  currentEpoch++;playingTogether=false;
+  for(const l of active())l.movie.pause();
+  updatePlayButton();
+}
+function play(){
+  if(!choice)return;
+  if(active().every(l=>l.movie.ended))restart();
+  $('notice').hidden=true;
+  const epoch=++currentEpoch;
+  playingTogether=true;
+  const ready=active().filter(l=>!l.movie.ended);
+  anchors=new Map(ready.map(l=>[l,l.movie.currentTime]));
+  Promise.all(ready.map(l=>l.movie.play())).then(updatePlayButton).catch(()=>{
+    if(epoch!==currentEpoch)return;
+    stop();$('notice').textContent='Playback was interrupted. Press Play again or open the MP4 directly.';$('notice').hidden=false;
+  });
+}
+function toggle(){
+  if(active().some(l=>!l.movie.paused&&!l.movie.ended))stop();
+  else play();
+}
+function finished(l){
+  if(!l.record)return;
+  updatePlayButton();
+  if(playingTogether&&active().some(x=>!x.movie.ended&&!x.movie.paused))return;
+  if(!playingTogether&&l!==laneA)return;
+  playingTogether=false;
+  if($('auto').checked&&!$('next').disabled)move(1,true);
+}
+function setCue(i){
+  cue=i;$('timingLabel').textContent='Turn '+(i+1);
+  $('hint').textContent=pair?'Select a turn to align both closures.':'Select a turn to inspect closure.';
+  for(const l of active())l.highlight(i);
+}
+function advanceClock(l){
+  if(!choice||!choice.turns.length||l.movie.paused||l.movie.seeking)return;
+  if(l===laneA&&playingTogether&&pair&&!laneB.movie.paused&&!laneB.movie.ended&&!laneB.movie.seeking&&anchors.has(laneB)&&anchors.has(laneA)){
+    const desired=anchors.get(laneB)+laneA.movie.currentTime-anchors.get(laneA);
+    if(Math.abs(laneB.movie.currentTime-desired)>.12&&desired<laneB.movie.duration-.01)laneB.seek(desired);
+  }
+  if(l!==laneA&&!laneA.movie.ended)return;
+  let at=0;
+  while(at+1<l.record.turns.length&&l.movie.currentTime>=l.record.turns[at+1][0]-.3)at++;
+  if(at!==cue)setCue(at);
+}
+function jump(i,offset){
+  if(!active().some(l=>l.record.turns[i]))return;
+  stop();setCue(i);
+  for(const l of active()){
+    const turn=l.record.turns[i];
+    l.seek(turn?Math.max(0,Math.ceil((turn[0]+offset)*50)/50+.001):Infinity);
+  }
+}
+function step(delta){
+  if(!choice||!choice.turns.length)return;
+  stop();
+  for(const l of active())l.seek((l.pending??l.movie.currentTime)+delta/50);
+}
+function restart(){
+  stop();setCue(0);for(const l of active())l.seek(0);
+}
+for(const name of stages){
+  const count=rows.filter(r=>inStage(r,name)).length;
+  if(!count)continue;
+  const button=el('button',name);
+  button.append(el('span',amount(count)));button.dataset.stage=name;
+  button.onclick=()=>setStage(name);
+  $('stages').append(button);
+}
+$('compare').onchange=()=>{
+  const id=$('compare').value;
+  pair=id===''?null:rows[Number(id)];
+  preference=pair?{arm:pair.arm,stage:pair.stage}:'solo';
+  const oldCue=cue;
+  select(choice,false,false);jump(oldCue,0);
+};
+$('query').oninput=()=>filter();
+for(const id of ['arm','flag','profile'])$(id).onchange=()=>filter();
+$('reset').onclick=$('clear').onclick=()=>setStage(stage);
+$('pageNext').onclick=()=>{page++;drawList(true)};
+$('pagePrev').onclick=()=>{page--;drawList(true)};
+$('prev').onclick=()=>move(-1);
+$('next').onclick=()=>move(1);
+$('play').onclick=toggle;
+$('restart').onclick=restart;
+$('rate').onchange=()=>{for(const l of active())l.movie.playbackRate=Number($('rate').value)};
+$('before').onclick=()=>jump(cue,-.25);
+$('close').onclick=()=>jump(cue,0);
+$('after').onclick=()=>jump(cue,.2);
+$('backFrame').onclick=()=>step(-1);
+$('nextFrame').onclick=()=>step(1);
+$('browse').onclick=()=>drawer($('sidebar').classList.contains('collapsed'));
+const film=rows.find(r=>r.file.endsWith('one_capsule_261231_1451.mp4'));
+$('showcase').hidden=!film;
+$('showcase').onclick=()=>{setStage('Archive',film);drawer(false);play()};
+document.addEventListener('keydown',event=>{
+  if(event.metaKey||event.altKey||event.ctrlKey||event.target.closest('input,select,button,a,video,summary,textarea')||!choice)return;
+  if(event.key===' ')toggle();
+  else if(event.key==='['||event.key===']')step(event.key==='['?-1:1);
+  else if(/^[1-8]$/.test(event.key))jump(Number(event.key)-1,0);
+  else return;
+  event.preventDefault();
+});
+setStage(firstStage);
+</script>
+</body>
+</html>

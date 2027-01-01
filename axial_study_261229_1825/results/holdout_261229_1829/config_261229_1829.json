@@ -1,0 +1,666 @@
+{
+  "configs": [
+    {
+      "name": "full_fixed",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 24.6,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true
+    },
+    {
+      "name": "full_sync",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 24.6,
+      "amplitude": 0.2,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false
+    },
+    {
+      "name": "mid_fixed",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true
+    },
+    {
+      "name": "mid_zero",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false
+    },
+    {
+      "name": "mid_sync",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false
+    },
+    {
+      "name": "mid_late",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 23.4,
+      "amplitude": 0.6,
+      "hz": 12,
+      "window": [
+        0.335,
+        0.535
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false
+    },
+    {
+      "name": "short_fixed",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 22,
+      "amplitude": 0.0,
+      "hz": 18,
+      "window": [
+        0.0,
+        0.44
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": true
+    },
+    {
+      "name": "short_late",
+      "left": [
+        [
+          -8.2,
+          0
+        ],
+        [
+          -8.2,
+          22
+        ],
+        [
+          -18.0,
+          28
+        ],
+        [
+          -21.5,
+          52
+        ]
+      ],
+      "right": [
+        [
+          5.7,
+          0
+        ],
+        [
+          5.7,
+          31.5
+        ],
+        [
+          -6,
+          35
+        ],
+        [
+          -6,
+          37.3
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "paddle": null,
+      "paddle_y": 0,
+      "r": 4.96,
+      "seat": 13.28,
+      "flare_z": 19.1,
+      "flare": 1.85,
+      "shape": "capsule",
+      "length": 23.4,
+      "diameter": 8.56,
+      "mass": 0.8,
+      "mu": 0.3,
+      "step": 0.0005,
+      "torque": 0.012,
+      "omega": 4.2,
+      "initial": -65,
+      "dwell": 0.56,
+      "shake": 1.9,
+      "side": 1,
+      "axis": 1,
+      "freq": 18,
+      "cutoff": 0.38,
+      "width": 22,
+      "amplitude": 1.25,
+      "hz": 12,
+      "window": [
+        0.335,
+        0.535
+      ],
+      "phase": 0.0,
+      "force_limit": 4.0,
+      "locked": false
+    }
+  ],
+  "seeds": [
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637,
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664
+  ],
+  "cycles": 5,
+  "engine": "4.2.0",
+  "numpy": "2.6.0",
+  "replay": false
+}
