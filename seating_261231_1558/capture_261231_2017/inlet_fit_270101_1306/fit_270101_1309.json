@@ -1,0 +1,270 @@
+{
+  "stationary_union_mm3": {
+    "ramp_to_front_frame": 208.80000000000067,
+    "ramp_to_overhead": 0.3099365728533455
+  },
+  "gate_swept_distance_mm": {
+    "inlet": 1.35,
+    "rear": 26.275,
+    "drum": 3.35,
+    "left_guide": 1.1451,
+    "right_guide": 1.1451,
+    "left_land": 4.43149,
+    "right_land": 4.43149,
+    "stock_V": 0.27327,
+    "cover": 0.25
+  },
+  "gate_to_wide_ramp_mm": 0.4595913878139365,
+  "unrelieved_cover_gate_clash_mm3": 923.4348480000001,
+  "hoods": {
+    "round9": {
+      "under_mm": 28.55,
+      "entrance_mm": -12.35,
+      "installation_min_mm": 0.32500000000000107,
+      "ceiling_to_stop_blade_mm": 1.25
+    },
+    "triangle15": {
+      "under_mm": 29.349999999999998,
+      "entrance_mm": -12.35,
+      "installation_min_mm": 0.32500000000000107,
+      "ceiling_to_stop_blade_mm": 1.25
+    },
+    "oval7962": {
+      "under_mm": 29.61,
+      "entrance_mm": -12.35,
+      "installation_min_mm": 0.32500000000000107,
+      "ceiling_to_stop_blade_mm": 1.25
+    }
+  },
+  "jaws": {
+    "flat": {
+      "sweep_gaps_mm": {
+        "inlet": 0.6749999999999989,
+        "rear": 0.6750000000000007,
+        "drum": 0.9094958477920236,
+        "left_guide": 0.4499999999999993,
+        "right_guide": 0.4499999999999993,
+        "left_land": 0.25,
+        "right_land": 0.25,
+        "stock_V": 0.6750000000000007,
+        "cover": 17.740046359578656
+      },
+      "under_stop_mm": 1.4499999999999993,
+      "raised_beam_mm": {
+        "0": 1.512077013859465,
+        "-3.5": 0.3500000000000014,
+        "3.5": 0.3500000000000014
+      },
+      "nominal_open_mm": 10.1,
+      "nominal_closed_mm": 3.3,
+      "unmodified_upper_play_mm": 1.1000000000000014,
+      "revised_upper_play_mm": 0.4499999999999993,
+      "lower_play_mm": 0.25
+    },
+    "bevel": {
+      "sweep_gaps_mm": {
+        "inlet": 0.6749999999999989,
+        "rear": 0.6750000000000007,
+        "drum": 0.9094958477920236,
+        "left_guide": 0.25,
+        "right_guide": 0.25,
+        "left_land": 0.25,
+        "right_land": 0.25,
+        "stock_V": 0.6750000000000007,
+        "cover": 17.540192839304815
+      },
+      "under_stop_mm": 1.25,
+      "raised_beam_mm": {
+        "0": 1.512077013859465,
+        "-3.5": 0.3500000000000014,
+        "3.5": 0.3500000000000014
+      },
+      "nominal_open_mm": 10.1,
+      "nominal_closed_mm": 3.3,
+      "unmodified_upper_play_mm": 0.9000000000000021,
+      "revised_upper_play_mm": 0.25,
+      "lower_play_mm": 0.25
+    },
+    "radius": {
+      "sweep_gaps_mm": {
+        "inlet": 0.6749999999999989,
+        "rear": 0.6750000000000007,
+        "drum": 0.9094958477920236,
+        "left_guide": 0.25,
+        "right_guide": 0.25,
+        "left_land": 0.25,
+        "right_land": 0.25,
+        "stock_V": 0.6750000000000007,
+        "cover": 17.540192839304815
+      },
+      "under_stop_mm": 1.25,
+      "raised_beam_mm": {
+        "0": 1.512077013859465,
+        "-3.5": 0.3500000000000014,
+        "3.5": 0.3500000000000014
+      },
+      "nominal_open_mm": 10.1,
+      "nominal_closed_mm": 3.3,
+      "unmodified_upper_play_mm": 0.9000000000000021,
+      "revised_upper_play_mm": 0.25,
+      "lower_play_mm": 0.25
+    }
+  },
+  "crossbeam": {
+    "-10.0": {
+      "chamber_holes_mm": {
+        "inlet": 2.5250000000000004,
+        "rear": 22.525,
+        "drum": 3.75,
+        "left_guide": 0.1499999999999973,
+        "right_guide": 0.1499999999999973,
+        "left_land": 3.1499999999999986,
+        "right_land": 3.1499999999999986,
+        "stock_V": 2.5249999999999986,
+        "cover": 15.901662992973653
+      },
+      "clearance_to_fork_mm": 1.5500000000000007,
+      "minimum_to_hood_mm": 2.5000000000000036
+    },
+    "-6.75": {
+      "chamber_holes_mm": {
+        "inlet": 5.775,
+        "rear": 19.275,
+        "drum": 3.75,
+        "left_guide": 0.14999999999999689,
+        "right_guide": 0.14999999999999758,
+        "left_land": 3.1499999999999986,
+        "right_land": 3.1499999999999986,
+        "stock_V": 5.774999999999999,
+        "cover": 16.74987824926558
+      },
+      "clearance_to_fork_mm": 1.5500000000000007,
+      "minimum_to_hood_mm": 2.5000000000000036
+    }
+  },
+  "all_phase_stair_y_bound_mm": {
+    "end": -22.025000000000002,
+    "ramp": 0.3500000000000014,
+    "gate": 6.025000000000002,
+    "fork": 10.025000000000002
+  },
+  "solids": {
+    "stop_blade": {
+      "watertight": true,
+      "volume_mm3": 1352.9880000000003,
+      "extents_mm": [
+        8.399999618530273,
+        2.3999996185302734,
+        69.6500015258789
+      ]
+    },
+    "slotted_cover": {
+      "watertight": true,
+      "volume_mm3": 11859.21160700006,
+      "extents_mm": [
+        32.0,
+        8.999999046325684,
+        46.27280044555664
+      ]
+    },
+    "hood_round9": {
+      "watertight": true,
+      "volume_mm3": 8256.649125000176,
+      "extents_mm": [
+        42.0,
+        31.725000381469727,
+        65.19999694824219
+      ]
+    },
+    "hood_triangle15": {
+      "watertight": true,
+      "volume_mm3": 5704.204125000167,
+      "extents_mm": [
+        42.0,
+        31.725000381469727,
+        65.19999694824219
+      ]
+    },
+    "hood_oval7962": {
+      "watertight": true,
+      "volume_mm3": 6010.497525000164,
+      "extents_mm": [
+        42.0,
+        31.725000381469727,
+        65.19999694824219
+      ]
+    },
+    "guide_L": {
+      "watertight": true,
+      "volume_mm3": 8236.066734832206,
+      "extents_mm": [
+        26.125,
+        25.350000381469727,
+        12.550000190734863
+      ]
+    },
+    "flat_L": {
+      "watertight": true,
+      "volume_mm3": 854.2199999999991,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.149999976158142
+      ]
+    },
+    "bevel_L": {
+      "watertight": true,
+      "volume_mm3": 996.4800000000037,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.350000023841858
+      ]
+    },
+    "radius_L": {
+      "watertight": true,
+      "volume_mm3": 996.4533858391732,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.350000023841858
+      ]
+    },
+    "guide_R": {
+      "watertight": true,
+      "volume_mm3": 8236.06673483222,
+      "extents_mm": [
+        26.125,
+        25.350000381469727,
+        12.550000190734863
+      ]
+    },
+    "flat_R": {
+      "watertight": true,
+      "volume_mm3": 854.2199999999991,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.149999976158142
+      ]
+    },
+    "bevel_R": {
+      "watertight": true,
+      "volume_mm3": 996.4800000000043,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.350000023841858
+      ]
+    },
+    "radius_R": {
+      "watertight": true,
+      "volume_mm3": 996.4533858391753,
+      "extents_mm": [
+        30.949999809265137,
+        24.0,
+        1.350000023841858
+      ]
+    }
+  }
+}

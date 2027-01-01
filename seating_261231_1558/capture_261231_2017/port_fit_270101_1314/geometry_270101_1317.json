@@ -1,0 +1,138 @@
+{
+  "rows": 864,
+  "calibration_match": "in progress",
+  "rays_xz_mm": [
+    [
+      0.0,
+      22.65
+    ],
+    [
+      -3.5,
+      22.35
+    ],
+    [
+      3.5,
+      22.35
+    ]
+  ],
+  "maximum_transverse_mm": 0.2861320696020918,
+  "minimum_interport_web_mm": 2.5128336140500593,
+  "outer_guide_spacing_mm": 0.875,
+  "port_radius_mm": 0.5,
+  "spot_radius_mm": 0.15,
+  "axis_offset_mm": 0.295,
+  "plate_checks": [
+    {
+      "plate": "inlet",
+      "x": 0.0,
+      "z": 22.65,
+      "roof_min_mm": 0.8500000000000014,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.9949874371066205,
+      "full_bore_y_span_mm": 4.0
+    },
+    {
+      "plate": "downstream",
+      "x": 0.0,
+      "z": 22.65,
+      "roof_min_mm": null,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.9949874371066205,
+      "full_bore_y_span_mm": 4.0
+    },
+    {
+      "plate": "inlet",
+      "x": -3.5,
+      "z": 22.35,
+      "roof_min_mm": 1.1499999999999986,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.8660254037844386,
+      "full_bore_y_span_mm": 4.0
+    },
+    {
+      "plate": "downstream",
+      "x": -3.5,
+      "z": 22.35,
+      "roof_min_mm": null,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.8660254037844386,
+      "full_bore_y_span_mm": 4.0
+    },
+    {
+      "plate": "inlet",
+      "x": 3.5,
+      "z": 22.35,
+      "roof_min_mm": 1.1499999999999986,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.8660254037844386,
+      "full_bore_y_span_mm": 4.0
+    },
+    {
+      "plate": "downstream",
+      "x": 3.5,
+      "z": 22.35,
+      "roof_min_mm": null,
+      "lower_relief_y_span_mm": 2.525,
+      "lower_mouth_width_mm": 0.8660254037844386,
+      "full_bore_y_span_mm": 4.0
+    }
+  ],
+  "carrier": {
+    "beam_wall_gaps_mm": {
+      "downstream": [
+        0.34999999999969145,
+        0.34999999999981046,
+        0.34999999999981046
+      ],
+      "inlet": [
+        0.34999999999969145,
+        0.34999999999981046,
+        0.34999999999981046
+      ]
+    },
+    "removed_mm3": {
+      "inlet": 7.435677280387608,
+      "downstream": 7.435677280387608
+    },
+    "solids": 2,
+    "step_roundtrip": true
+  },
+  "platform": {
+    "beam_wall_gaps_mm": {
+      "front": [
+        0.34999999999969145,
+        0.34999999999981046,
+        0.34999999999981046
+      ],
+      "rear": [
+        0.34999999999969145,
+        0.34999999999981046,
+        0.34999999999981046
+      ]
+    },
+    "removed_mm3": {
+      "front": 7.618517187751422,
+      "rear": 7.435677280387608
+    },
+    "solids": 11,
+    "step_roundtrip": true
+  },
+  "remaining": [
+    {
+      "panel": "holdout_270101_1300",
+      "seed": "132989378",
+      "case": "10306",
+      "load": "solo",
+      "rep": "2",
+      "us": "31.25",
+      "dx": "-0.07817248793013307",
+      "dz": "-0.24170576412474443",
+      "offset_mm": 0.25403270317089766,
+      "small_mm": -0.10403270317089766,
+      "large_mm": 0.09596729682910232,
+      "drum_mm": -0.07346501595401703,
+      "fork_mm": 0.5917057641247453,
+      "free_at_1mm": false
+    }
+  ]
+}
