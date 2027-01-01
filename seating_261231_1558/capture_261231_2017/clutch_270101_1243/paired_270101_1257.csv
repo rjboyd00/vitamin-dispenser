@@ -1,0 +1,76 @@
+compare,measure,n,models,gained,lost,delta_pp,lower_pp,upper_pp
+drive,counted_one,276,23,50,36,5.07,-1.45,11.23
+drive,success,276,23,7,5,0.72,-1.45,2.9
+drive,strict_broad,276,23,7,5,0.72,-1.45,2.9
+drive,pinch_flag,276,23,15,8,2.54,0.36,5.07
+drive,overlap_flag,276,23,2,14,-4.35,-7.61,-1.45
+drive,inhibit,276,23,44,53,-3.26,-9.78,2.9
+drive,unresolved,276,23,0,8,-2.9,-5.07,-1.09
+debounce,counted_one,276,23,12,8,1.45,-1.45,4.35
+debounce,success,276,23,5,2,1.09,0.0,2.17
+debounce,strict_broad,276,23,5,2,1.09,0.0,2.17
+debounce,pinch_flag,276,23,1,2,-0.36,-1.09,0.0
+debounce,overlap_flag,276,23,0,1,-0.36,-1.09,0.0
+debounce,inhibit,276,23,17,5,4.35,0.36,8.33
+debounce,unresolved,276,23,0,0,0.0,0.0,0.0
+reverse,counted_one,276,23,0,1,-0.36,-1.09,0.0
+reverse,success,276,23,0,0,0.0,0.0,0.0
+reverse,strict_broad,276,23,0,0,0.0,0.0,0.0
+reverse,pinch_flag,276,23,1,0,0.36,0.0,1.09
+reverse,overlap_flag,276,23,0,0,0.0,0.0,0.0
+reverse,inhibit,276,23,1,0,0.36,0.0,1.09
+reverse,unresolved,276,23,0,0,0.0,0.0,0.0
+support,counted_one,276,23,11,10,0.36,-2.17,3.26
+support,success,276,23,1,2,-0.36,-1.09,0.0
+support,strict_broad,276,23,1,2,-0.36,-1.09,0.0
+support,intact_check,276,23,1,0,0.36,0.0,1.09
+support,below_stairs,276,23,0,61,-22.1,-36.96,-8.7
+support,pinch_flag,276,23,0,8,-2.9,-7.25,0.0
+support,overlap_flag,276,23,2,4,-0.72,-2.54,0.72
+support,inhibit,276,23,10,11,-0.36,-3.26,2.17
+support,unresolved,276,23,0,0,0.0,0.0,0.0
+shelf,counted_one,276,23,8,17,-3.26,-7.61,0.72
+shelf,success,276,23,6,4,0.72,-1.09,2.9
+shelf,strict_broad,276,23,6,4,0.72,-1.09,2.9
+shelf,intact_check,276,23,6,4,0.72,-1.09,2.9
+shelf,below_stairs,276,23,0,0,0.0,0.0,0.0
+shelf,pinch_flag,276,23,8,0,2.9,0.0,7.61
+shelf,overlap_flag,276,23,0,0,0.0,0.0,0.0
+shelf,inhibit,276,23,14,8,2.17,-1.09,5.43
+shelf,unresolved,276,23,0,0,0.0,0.0,0.0
+share all,counted_one,432,36,59,12,10.88,5.32,16.9
+share all,success,432,36,20,20,0.0,-2.78,3.01
+share all,strict_broad,432,36,20,20,0.0,-2.78,3.01
+share all,intact_check,432,36,20,20,0.0,-2.78,3.01
+share all,below_stairs,432,36,0,0,0.0,0.0,0.0
+share all,pinch_flag,432,36,2,3,-0.23,-1.62,0.93
+share all,overlap_flag,432,36,0,0,0.0,0.0,0.0
+share all,inhibit,432,36,14,46,-7.41,-12.5,-3.01
+share all,unresolved,432,36,0,0,0.0,0.0,0.0
+share 2074,counted_one,144,12,16,5,7.64,2.08,13.89
+share 2074,success,144,12,10,10,0.0,-6.25,6.94
+share 2074,strict_broad,144,12,10,10,0.0,-6.25,6.94
+share 2074,intact_check,144,12,10,10,0.0,-6.25,6.94
+share 2074,below_stairs,144,12,0,0,0.0,0.0,0.0
+share 2074,pinch_flag,144,12,0,0,0.0,0.0,0.0
+share 2074,overlap_flag,144,12,0,0,0.0,0.0,0.0
+share 2074,inhibit,144,12,5,16,-7.64,-13.89,-2.08
+share 2074,unresolved,144,12,0,0,0.0,0.0,0.0
+share 9013,counted_one,144,12,19,2,11.81,3.47,22.92
+share 9013,success,144,12,5,6,-0.69,-5.56,4.17
+share 9013,strict_broad,144,12,5,6,-0.69,-5.56,4.17
+share 9013,intact_check,144,12,5,6,-0.69,-5.56,4.17
+share 9013,below_stairs,144,12,0,0,0.0,0.0,0.0
+share 9013,pinch_flag,144,12,2,1,0.69,-1.39,2.78
+share 9013,overlap_flag,144,12,0,0,0.0,0.0,0.0
+share 9013,inhibit,144,12,4,15,-7.64,-18.75,0.69
+share 9013,unresolved,144,12,0,0,0.0,0.0,0.0
+share 7962,counted_one,144,12,24,5,13.19,0.69,27.08
+share 7962,success,144,12,5,4,0.69,-1.39,2.78
+share 7962,strict_broad,144,12,5,4,0.69,-1.39,2.78
+share 7962,intact_check,144,12,5,4,0.69,-1.39,2.78
+share 7962,below_stairs,144,12,0,0,0.0,0.0,0.0
+share 7962,pinch_flag,144,12,0,2,-1.39,-4.17,0.0
+share 7962,overlap_flag,144,12,0,0,0.0,0.0,0.0
+share 7962,inhibit,144,12,5,15,-6.94,-15.97,1.39
+share 7962,unresolved,144,12,0,0,0.0,0.0,0.0

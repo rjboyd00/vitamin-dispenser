@@ -1,0 +1,4 @@
+arm,pose,turn_s,solver,exits,impacts,first_difference_ms,final4,min_z4,overlap
+bare,afd6f2d67eaeb42e,1.1,0,0.79375|1.7880625,0.8180625|1.82475,,"-9.497,-21.314,-56.103",-56.12,0.304
+shaft,afd6f2d67eaeb42e,-0.01,0,,,557,"-0.145,-38.329,2.897",2.879,0.241
+sealed,afd6f2d67eaeb42e,-0.01,0,,,557,"-0.145,-38.329,2.897",2.879,0.241

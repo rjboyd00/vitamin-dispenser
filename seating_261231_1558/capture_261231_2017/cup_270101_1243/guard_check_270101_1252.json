@@ -1,0 +1,81 @@
+{
+  "checks_by_floor": {
+    "-58": {
+      "arm_clear_at_corners_mm": 0.5,
+      "nominal_air_mm": 1.1,
+      "lifted_pull_mm": 0.6999999999999993,
+      "lowered_finger_minimum_mm": 2.1000000000000014,
+      "obstructed_partial_x18_mm3": 41.472000000000065,
+      "obstructed_y23_mm3": 115.94756716370179
+    },
+    "-68": {
+      "arm_clear_at_corners_mm": 0.5,
+      "nominal_air_mm": 1.1,
+      "lifted_pull_mm": 0.6999999999999993,
+      "lowered_finger_minimum_mm": 2.1000000000000014,
+      "obstructed_partial_x18_mm3": 41.472000000000065,
+      "obstructed_y23_mm3": 115.94756716370185
+    }
+  },
+  "tip_ray_centres_xz": [
+    [
+      -18.6,
+      -36.0
+    ],
+    [
+      18.6,
+      -36.0
+    ],
+    [
+      12.0,
+      -34.25
+    ]
+  ],
+  "slide_ray_yz": [
+    31.6,
+    -38.3
+  ],
+  "spot_diameter_mm": 0.3,
+  "port_diameter_mm": 1.5,
+  "guide_side_play_mm": 0.2,
+  "closed_limits_x_mm": [
+    -1.1,
+    1.3
+  ],
+  "closed_limits_y_mm": [
+    -1.1,
+    1.1
+  ],
+  "interfaces_y_mm": [
+    -19.4,
+    19.4
+  ],
+  "frame_gap_mm": 0.2,
+  "slide_travel_mm": 60.0,
+  "slide_sweep_y_mm": [
+    -101.9,
+    33.2
+  ],
+  "solids": {
+    "collar": {
+      "volume_mm3": 10185.447960602009,
+      "faces": 9964,
+      "print_size_mm": [
+        51.30000114440918,
+        69.4000015258789,
+        25.399999618530273
+      ],
+      "watertight": true
+    },
+    "slide": {
+      "volume_mm3": 1216.0445849175062,
+      "faces": 1284,
+      "print_size_mm": [
+        8.899999618530273,
+        75.10000228881836,
+        5.400000095367432
+      ],
+      "watertight": true
+    }
+  }
+}

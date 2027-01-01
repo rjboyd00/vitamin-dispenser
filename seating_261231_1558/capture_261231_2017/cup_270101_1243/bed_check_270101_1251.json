@@ -1,0 +1,84 @@
+{
+  "shaft_clearance_mm": {
+    "low": 1.0,
+    "web": 0.9750000000000014,
+    "combined": 0.9749999999999979
+  },
+  "blade_to_floor_mm": 1.95,
+  "blade_to_spine_mm": 0.4,
+  "moving_x_min_mm": 1.3999997402434152,
+  "moving_z_min_mm": 2.9499993592720646,
+  "spine_yz_profile_mm": [
+    [
+      -77.95,
+      1
+    ],
+    [
+      -28.95,
+      1
+    ],
+    [
+      -28.95,
+      23.4
+    ],
+    [
+      -21.675,
+      23.4
+    ],
+    [
+      -21.675,
+      27.2
+    ],
+    [
+      -28.95,
+      25.35
+    ],
+    [
+      -77.95,
+      18.88
+    ]
+  ],
+  "stock_back_interference_with_setback_spine_mm3": 145.9448979591837,
+  "solids": {
+    "closure_only": {
+      "volume_mm3": 478.40000000000003,
+      "faces": 20,
+      "print_size_mm": [
+        32.0,
+        4.474998474121094,
+        5.0
+      ],
+      "watertight": true
+    },
+    "bed_stock": {
+      "volume_mm3": 5424.8,
+      "faces": 28,
+      "print_size_mm": [
+        32.0,
+        53.999996185302734,
+        8.0
+      ],
+      "watertight": true
+    },
+    "bed_setback": {
+      "volume_mm3": 5728.8,
+      "faces": 36,
+      "print_size_mm": [
+        32.0,
+        58.749996185302734,
+        8.0
+      ],
+      "watertight": true
+    },
+    "bed_spine": {
+      "volume_mm3": 7839.901250000003,
+      "faces": 64,
+      "print_size_mm": [
+        32.0,
+        58.749996185302734,
+        34.20000076293945
+      ],
+      "watertight": true
+    }
+  }
+}
