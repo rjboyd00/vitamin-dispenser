@@ -1,0 +1,9 @@
+arm,load,n,turn,no_seen,beam,both,jaw,veto,after_check,blocked,leader_tilt_above75,follower_on_ray,leader_floor_contact,immediate_center_only,two_centers
+sweepV75,all,801,407,64,153,177,0,0,3,330,168,140,256,249,54
+sweepV75,solo,267,149,48,60,10,0,0,0,70,57,0,67,68,0
+sweepV75,last2,267,147,14,58,48,0,0,3,106,65,28,89,85,12
+sweepV75,pile,267,111,2,35,119,0,0,0,154,46,112,100,96,42
+shallow,all,801,422,67,152,157,3,0,1,312,158,124,246,219,44
+shallow,solo,267,153,48,54,11,1,0,1,66,55,0,61,64,0
+shallow,last2,267,164,15,53,34,1,0,0,88,51,23,71,69,7
+shallow,pile,267,105,4,45,112,1,0,0,158,52,101,114,86,37

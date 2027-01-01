@@ -1,0 +1,13 @@
+seed,pose,us,first,seen,turn,lower,lower_s,overlap_flag,pinch_flag,trip,strict_broad,onset_ms,close_ms,tilt_110,blocked_110,jaw_110,tilt_148,blocked_148,jaw_148
+470902784,7dd20d9d5223bc7e,62.5,110,90,-1,0,,False,False,False,False,0,75,87.727,1,0,90.0,1,1
+470902784,7dd20d9d5223bc7e,62.5,110,90,-1,0,,False,False,False,False,0,120,90.0,1,1,90.0,1,1
+470902784,7dd20d9d5223bc7e,62.5,110,90,124,1,1.978,False,False,False,True,40,75,2.794,0,1,49.384,0,1
+470902784,7dd20d9d5223bc7e,62.5,110,90,162,1,2.357688,False,False,False,True,40,120,55.452,1,1,2.88,0,1
+470902784,7dd20d9d5223bc7e,31.25,160,234,-1,0,,False,False,False,False,0,75,80.495,0,0,30.732,0,0
+470902784,7dd20d9d5223bc7e,31.25,160,234,-1,0,,False,False,False,False,0,120,80.495,0,0,30.732,0,0
+470902784,7dd20d9d5223bc7e,31.25,160,234,-1,0,,False,False,False,False,40,75,80.495,0,0,30.732,0,0
+470902784,7dd20d9d5223bc7e,31.25,160,234,-1,0,,False,False,False,False,40,120,80.495,0,0,30.732,0,0
+470902784,7dd20d9d5223bc7e,15.625,160,141,-1,0,,False,False,False,False,0,75,69.082,0,0,70.132,1,0
+470902784,7dd20d9d5223bc7e,15.625,160,141,-1,0,,False,False,False,False,0,120,69.082,0,0,77.886,1,0
+470902784,7dd20d9d5223bc7e,15.625,160,141,-1,0,,False,False,False,False,40,75,69.082,0,0,59.064,1,0
+470902784,7dd20d9d5223bc7e,15.625,160,141,-1,0,,False,False,False,False,40,120,69.082,0,0,56.734,1,0

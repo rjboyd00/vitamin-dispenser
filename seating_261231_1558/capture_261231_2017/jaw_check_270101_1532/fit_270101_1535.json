@@ -1,0 +1,114 @@
+{
+  "left": {
+    "shaft_gap_excluding_target": [
+      1.5,
+      "downstream"
+    ],
+    "guide_keepout_gap": [
+      1.0499999999999972,
+      "downstream"
+    ],
+    "full_swept_clearance": [
+      0.25,
+      "10"
+    ],
+    "end_plate_clearance": [
+      0.6750000000000007,
+      "downstream"
+    ],
+    "guide_surface_gap": [
+      0.25,
+      "10"
+    ],
+    "saddle_reference_gap": [
+      0.5999999999999979,
+      "upper"
+    ],
+    "flat_platform_overlap_mm3": 250.80000000000135,
+    "base_margin_mm": 0.25,
+    "overshoot_0_1_clearance": [
+      0.25,
+      "10"
+    ]
+  },
+  "right": {
+    "shaft_gap_excluding_target": [
+      1.5,
+      "downstream"
+    ],
+    "guide_keepout_gap": [
+      1.0499999999999972,
+      "downstream"
+    ],
+    "full_swept_clearance": [
+      0.25,
+      "33"
+    ],
+    "end_plate_clearance": [
+      0.6750000000000007,
+      "downstream"
+    ],
+    "guide_surface_gap": [
+      0.25,
+      "33"
+    ],
+    "saddle_reference_gap": [
+      0.5999999999999979,
+      "upper"
+    ],
+    "flat_platform_overlap_mm3": 250.80000000000135,
+    "base_margin_mm": 0.25,
+    "overshoot_0_1_clearance": [
+      0.25,
+      "33"
+    ]
+  },
+  "middle": {
+    "plate": [
+      0.34999999999969145,
+      "downstream"
+    ],
+    "guide": [
+      4.725256403513563,
+      "10"
+    ],
+    "saddle": [
+      0.5,
+      "rotor"
+    ],
+    "margin_to_rotor_sweep": 0.49999999999999856,
+    "nominal_runout": 0.20499999999999857
+  },
+  "left_ray": {
+    "plate": [
+      0.34999999999981046,
+      "downstream"
+    ],
+    "guide": [
+      1.225,
+      "10"
+    ],
+    "saddle": [
+      0.4723893521440403,
+      "rotor"
+    ],
+    "margin_to_rotor_sweep": 0.4723893521440402,
+    "nominal_runout": 0.17738935214404022
+  },
+  "right_ray": {
+    "plate": [
+      0.34999999999981046,
+      "downstream"
+    ],
+    "guide": [
+      1.225,
+      "33"
+    ],
+    "saddle": [
+      0.47238935214403843,
+      "rotor"
+    ],
+    "margin_to_rotor_sweep": 0.4723893521440402,
+    "nominal_runout": 0.17738935214404022
+  }
+}

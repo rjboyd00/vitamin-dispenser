@@ -1,0 +1,18 @@
+[
+  {
+    "stem": "all",
+    "source_bytes": 733522,
+    "source_sha256": "6e0e213e797b538e30dce7398177acd6d0b67dd49aabb10bb380759f30e3e813",
+    "retained": 551,
+    "calculated": 250,
+    "rows": 801
+  },
+  {
+    "stem": "extra",
+    "source_bytes": 249413,
+    "source_sha256": "4be7fde70d23924d582edd3e2464f0532ae47e0061ad2b69ff87dffa05d07e28",
+    "retained": 328,
+    "calculated": 248,
+    "rows": 576
+  }
+]
