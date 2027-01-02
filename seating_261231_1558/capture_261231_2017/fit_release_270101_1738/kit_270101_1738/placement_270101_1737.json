@@ -1,0 +1,50 @@
+[
+  {
+    "dots": 1,
+    "pose": "flat",
+    "inner_lower_bound_mm": 1.0132935809968586,
+    "outer_mm": 0.34999995231628134,
+    "side_mm": 1.0704272135591113,
+    "separation_mm": null
+  },
+  {
+    "dots": 1,
+    "pose": "along",
+    "inner_lower_bound_mm": 0.1332937240480021,
+    "outer_mm": 0.22570885961877707,
+    "side_mm": 0.6134627643185286,
+    "separation_mm": 0.10000009536742738
+  },
+  {
+    "dots": 1,
+    "pose": "across",
+    "inner_lower_bound_mm": 0.9932935809968555,
+    "outer_mm": 0.24507620774164707,
+    "side_mm": 0.25288438940491265,
+    "separation_mm": 0.10000009536743182
+  },
+  {
+    "dots": 2,
+    "pose": "flat",
+    "inner_lower_bound_mm": 0.24999995231628702,
+    "outer_mm": 0.34999995231628134,
+    "side_mm": 1.0704272135591113,
+    "separation_mm": null
+  },
+  {
+    "dots": 2,
+    "pose": "along",
+    "inner_lower_bound_mm": -0.6299999046325695,
+    "outer_mm": 0.22570885961877707,
+    "side_mm": 0.6134627643185286,
+    "separation_mm": 0.10000009536742738
+  },
+  {
+    "dots": 2,
+    "pose": "across",
+    "inner_lower_bound_mm": 0.2299999523162839,
+    "outer_mm": 0.24507620774164707,
+    "side_mm": 0.25288438940491265,
+    "separation_mm": 0.10000009536743182
+  }
+]
