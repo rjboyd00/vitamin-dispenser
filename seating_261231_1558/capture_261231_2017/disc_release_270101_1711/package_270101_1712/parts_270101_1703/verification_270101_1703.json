@@ -1,0 +1,264 @@
+{
+  "mesh": {
+    "bearing_coupon": {
+      "triangles": 9204,
+      "watertight": true,
+      "volume_mm3": 6831.62415654847,
+      "source_volume_mm3": 6831.257324352687,
+      "bounds_mm": [
+        82.0,
+        26.0,
+        7.0
+      ],
+      "connected_components": 1
+    },
+    "rotor_2566": {
+      "triangles": 9804,
+      "watertight": true,
+      "volume_mm3": 24551.128466722188,
+      "source_volume_mm3": 24552.16479617267,
+      "bounds_mm": [
+        82.73453521728516,
+        83.19905853271484,
+        27.799999237060547
+      ],
+      "connected_components": 1
+    },
+    "deck_2566": {
+      "triangles": 16322,
+      "watertight": true,
+      "volume_mm3": 45265.413776536145,
+      "source_volume_mm3": 45266.07703815903,
+      "bounds_mm": [
+        120.0,
+        92.0,
+        19.0
+      ],
+      "connected_components": 1
+    },
+    "stand_print_two": {
+      "triangles": 6164,
+      "watertight": true,
+      "volume_mm3": 71508.81396286069,
+      "source_volume_mm3": 71508.80619360227,
+      "bounds_mm": [
+        91.90987873077393,
+        130.21800994873047,
+        14.000000000000009
+      ],
+      "connected_components": 1
+    },
+    "catch": {
+      "triangles": 28,
+      "watertight": true,
+      "volume_mm3": 25472.0,
+      "source_volume_mm3": 25472.00000000001,
+      "bounds_mm": [
+        72.0,
+        48.0,
+        42.0
+      ],
+      "connected_components": 1
+    },
+    "blank_2566_print_two": {
+      "triangles": 96,
+      "watertight": true,
+      "volume_mm3": 138.0923141335919,
+      "source_volume_mm3": 138.09231435162823,
+      "bounds_mm": [
+        9.399999618530273,
+        6.0,
+        3.4000000953674316
+      ],
+      "connected_components": 1
+    },
+    "rotor_10429": {
+      "triangles": 9804,
+      "watertight": true,
+      "volume_mm3": 23531.505557561657,
+      "source_volume_mm3": 23532.494330036992,
+      "bounds_mm": [
+        82.41893005371094,
+        83.19992065429688,
+        27.799999237060547
+      ],
+      "connected_components": 1
+    },
+    "deck_10429": {
+      "triangles": 16340,
+      "watertight": true,
+      "volume_mm3": 45138.43248143831,
+      "source_volume_mm3": 45139.364361386986,
+      "bounds_mm": [
+        120.0,
+        92.0,
+        19.0
+      ],
+      "connected_components": 1
+    },
+    "blank_10429_print_two": {
+      "triangles": 36,
+      "watertight": true,
+      "volume_mm3": 107.74836999380234,
+      "source_volume_mm3": 107.74837405124798,
+      "bounds_mm": [
+        12.699999809265137,
+        6.099999904632568,
+        3.200000047683716
+      ],
+      "connected_components": 1
+    }
+  },
+  "model": {
+    "2566": {
+      "slot_inner_mm": 34.53619532252551,
+      "half_deg": 8.5660322464822,
+      "rotor_top_mm": 2.4000000000000004,
+      "printed_plate_mm": 2.1000000000000005,
+      "running_gap_mm": 0.3,
+      "axial_float_mm": 0.1999999999999993,
+      "bearing_center_spacing_mm": 20.8,
+      "radial_gap_mm": 0.3999999999999986,
+      "chord_mid_mm": [
+        33.14114472915741,
+        19.134048830631375,
+        3.9
+      ],
+      "chord_axis": [
+        -0.49999999999999983,
+        0.8660254037844387,
+        0.0
+      ],
+      "part_pairs": 210,
+      "static_collisions_mm3": {},
+      "max_full_sweep_intersection_mm3": 0.0,
+      "max_d1_chord_intersection_mm3": 0.0,
+      "max_vertical_61mm_path_intersection_excluding_tray_mm3": 0.0,
+      "initial_signed_horizontal_fit_mm": {
+        "solo": [
+          {
+            "center_radial_start_mm": 38.098097661262756,
+            "min_inner_mm": 0.5619023387372479,
+            "min_outer_mm": 0.8558184426883457,
+            "min_flank_mm": 0.8420177509334774,
+            "height_mm": 3.4349999999999996
+          }
+        ],
+        "edge": [
+          {
+            "center_radial_start_mm": 36.348097661262756,
+            "min_inner_mm": 0.11190233873724509,
+            "min_outer_mm": 3.9320338951625047,
+            "min_flank_mm": 0.6271795825255859,
+            "height_mm": 6.035
+          },
+          {
+            "center_radial_start_mm": 39.848097661262756,
+            "min_inner_mm": 3.611902338737245,
+            "min_outer_mm": 0.43943302855583255,
+            "min_flank_mm": 1.1485015509336103,
+            "height_mm": 6.035
+          }
+        ],
+        "rider": [
+          {
+            "center_radial_start_mm": 38.098097661262756,
+            "min_inner_mm": 0.5619023387372479,
+            "min_outer_mm": 0.8558184426883457,
+            "min_flank_mm": 0.8420177509334774,
+            "height_mm": 3.4349999999999996
+          },
+          {
+            "center_radial_start_mm": 38.098097661262756,
+            "min_inner_mm": 0.5619023387372479,
+            "min_outer_mm": 0.8558184426883457,
+            "min_flank_mm": 0.8420177509334774,
+            "height_mm": 6.8950000000000005
+          }
+        ]
+      },
+      "STEP_solids_reimported": 21,
+      "max_reimport_volume_delta_mm3": 5.519541446119547e-08,
+      "station_extents_mm": [
+        120.0000002,
+        108.0,
+        111.03722193644211
+      ]
+    },
+    "10429": {
+      "slot_inner_mm": 34.217195232818895,
+      "half_deg": 11.120313706597827,
+      "rotor_top_mm": 2.2,
+      "printed_plate_mm": 1.9000000000000001,
+      "running_gap_mm": 0.3,
+      "axial_float_mm": 0.1999999999999993,
+      "bearing_center_spacing_mm": 20.8,
+      "radial_gap_mm": 0.3999999999999986,
+      "chord_mid_mm": [
+        33.00301363840969,
+        19.05429880820472,
+        3.7
+      ],
+      "chord_axis": [
+        -0.49999999999999983,
+        0.8660254037844387,
+        0.0
+      ],
+      "part_pairs": 210,
+      "static_collisions_mm3": {},
+      "max_full_sweep_intersection_mm3": 0.0,
+      "max_d1_chord_intersection_mm3": 0.0,
+      "max_vertical_61mm_path_intersection_excluding_tray_mm3": 0.0,
+      "initial_signed_horizontal_fit_mm": {
+        "solo": [
+          {
+            "center_radial_start_mm": 37.938597616409446,
+            "min_inner_mm": 0.6714023835905536,
+            "min_outer_mm": 0.5224442223275929,
+            "min_flank_mm": 1.6746907103127544,
+            "height_mm": 3.2350000000000003
+          }
+        ],
+        "edge": [
+          {
+            "center_radial_start_mm": 36.28859761640945,
+            "min_inner_mm": 0.47140238359055076,
+            "min_outer_mm": 3.983382511414689,
+            "min_flank_mm": 0.5984768749776039,
+            "height_mm": 6.135
+          },
+          {
+            "center_radial_start_mm": 39.588597616409444,
+            "min_inner_mm": 3.771402383590548,
+            "min_outer_mm": 0.7179027962276052,
+            "min_flank_mm": 1.2349474227564556,
+            "height_mm": 6.135
+          }
+        ],
+        "rider": [
+          {
+            "center_radial_start_mm": 37.938597616409446,
+            "min_inner_mm": 0.6714023835905536,
+            "min_outer_mm": 0.5224442223275929,
+            "min_flank_mm": 1.6746907103127544,
+            "height_mm": 3.2350000000000003
+          },
+          {
+            "center_radial_start_mm": 37.938597616409446,
+            "min_inner_mm": 0.6714023835905536,
+            "min_outer_mm": 0.5224442223275929,
+            "min_flank_mm": 1.6746907103127544,
+            "height_mm": 6.495000000000001
+          }
+        ]
+      },
+      "STEP_solids_reimported": 21,
+      "max_reimport_volume_delta_mm3": 5.150650395080447e-08,
+      "station_extents_mm": [
+        120.0000002,
+        108.0,
+        111.03722193644211
+      ]
+    }
+  }
+}

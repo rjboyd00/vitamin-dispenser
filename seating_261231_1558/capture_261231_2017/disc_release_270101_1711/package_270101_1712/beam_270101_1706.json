@@ -1,0 +1,190 @@
+{
+  "2566": {
+    "shift_range_mm": [
+      -0.11190233873724509,
+      0.44027656178062813
+    ],
+    "nominal_edge": [
+      -0.2554316593379511,
+      0.0842799733219266
+    ],
+    "shifted_edge": [
+      -0.1355334360462308,
+      -0.03561824996979368
+    ],
+    "grids": [
+      {
+        "mode": "solo",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.5619023387372479,
+          0.8567584981100964
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.7029283223338831,
+        "max_margin_mm": -0.26477917449594157,
+        "misses": 16281,
+        "hits": 0
+      },
+      {
+        "mode": "solo",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.5619023387372479,
+          0.8567584981100964
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.8968223277688239,
+        "max_margin_mm": -0.2899490268005538,
+        "misses": 16281,
+        "hits": 0
+      },
+      {
+        "mode": "edge",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.11190233873724509,
+          0.44027656178062813
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.09352042394679216,
+        "max_margin_mm": 0.4773295839627849,
+        "misses": 3784,
+        "hits": 12497
+      },
+      {
+        "mode": "edge",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.11190233873724509,
+          0.44027656178062813
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": 0.9350388128424996,
+        "max_margin_mm": 1.719163946692852,
+        "misses": 0,
+        "hits": 16281
+      },
+      {
+        "mode": "rider",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.5619023387372479,
+          0.8567584981100964
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": 0.16636523712147566,
+        "max_margin_mm": 0.6044969984307085,
+        "misses": 0,
+        "hits": 16281
+      },
+      {
+        "mode": "rider",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.5619023387372479,
+          0.8567584981100964
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.05139660533735402,
+        "max_margin_mm": 0.5793213131715209,
+        "misses": 266,
+        "hits": 16015
+      }
+    ]
+  },
+  "10429": {
+    "shift_range_mm": [
+      -0.47140238359055076,
+      0.7247615797377591
+    ],
+    "nominal_edge": [
+      -0.24328649072673159,
+      0.0964663311581262
+    ],
+    "shifted_edge": [
+      -0.12337373006148766,
+      -0.023446429507117728
+    ],
+    "grids": [
+      {
+        "mode": "solo",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.6714023835905536,
+          0.5285976317043222
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.70421926019129,
+        "max_margin_mm": -0.2648301304737528,
+        "misses": 16281,
+        "hits": 0
+      },
+      {
+        "mode": "solo",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.6714023835905536,
+          0.5285976317043222
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.9007424655375704,
+        "max_margin_mm": -0.2991470855978058,
+        "misses": 16281,
+        "hits": 0
+      },
+      {
+        "mode": "edge",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.47140238359055076,
+          0.7247615797377591
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.07985750867273822,
+        "max_margin_mm": 0.8418976982372754,
+        "misses": 1321,
+        "hits": 14960
+      },
+      {
+        "mode": "edge",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.47140238359055076,
+          0.7247615797377591
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": 0.6636617011535151,
+        "max_margin_mm": 1.6250050887521752,
+        "misses": 0,
+        "hits": 16281
+      },
+      {
+        "mode": "rider",
+        "offset_mm": 0.0,
+        "allowable_common_shift_mm": [
+          -0.6714023835905536,
+          0.5285976317043222
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": 0.16514825463173244,
+        "max_margin_mm": 0.6045836985476987,
+        "misses": 0,
+        "hits": 16281
+      },
+      {
+        "mode": "rider",
+        "offset_mm": 1.5,
+        "allowable_common_shift_mm": [
+          -0.6714023835905536,
+          0.5285976317043222
+        ],
+        "n_grid": 16281,
+        "min_margin_mm": -0.05193006481947293,
+        "max_margin_mm": 0.5703025105999668,
+        "misses": 241,
+        "hits": 16040
+      }
+    ]
+  }
+}
