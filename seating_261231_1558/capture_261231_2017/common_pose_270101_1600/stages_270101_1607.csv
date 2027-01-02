@@ -1,0 +1,10 @@
+subset,n,floor_solver,floor_trigger,floor_open,floor_guide,floor_no_trigger,floor_trigger_no_open,floor_one,floor_none,floor_multiple,floor_open_no_exit,floor_no_open_exit,floor_confirmed,floor_missed,floor_spurious,floor_foreign,floor_uncommanded,floor_numerical,floor_blade_warning,floor_opposed_warning,floor_overlap,floor_overload,drum_solver,drum_neck,drum_approach,drum_seen,drum_no_signal,drum_seen_no_turn,drum_turn,drum_turn_no_exit,drum_no_turn_exit,drum_one,drum_multiple,drum_none,drum_counted_one,drum_extra,drum_unresolved,drum_overlap,drum_pinch,drum_stall,drum_unsafe
+all,267,0,225,210,31,42,15,210,57,0,0,0,210,0,0,0,0,10,0,0,10,0,0,267,254,253,14,100,153,4,0,149,0,118,149,0,0,8,2,2,0
+last2,89,0,76,70,12,13,6,70,19,0,0,0,70,0,0,0,0,1,0,0,1,0,0,89,84,84,5,28,56,1,0,55,0,34,55,0,0,1,2,1,0
+pile,89,0,82,78,7,7,4,78,11,0,0,0,78,0,0,0,0,9,0,0,9,0,0,89,89,89,0,48,41,1,0,40,0,49,40,0,0,7,0,1,0
+solo,89,0,67,62,12,22,5,62,27,0,0,0,62,0,0,0,0,0,0,0,0,0,0,89,81,80,9,24,56,2,0,54,0,35,54,0,0,0,0,0,0
+caplet,135,0,114,107,17,21,7,107,28,0,0,0,107,0,0,0,0,4,0,0,4,0,0,135,128,127,8,45,82,1,0,81,0,54,81,0,0,5,2,0,0
+hexagon,3,0,3,3,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,2,2,1,0,2,0,0,2,0,1,2,0,0,0,0,0,0
+octagon,15,0,13,13,1,2,0,13,2,0,0,0,13,0,0,0,0,1,0,0,1,0,0,15,14,14,1,5,9,1,0,8,0,7,8,0,0,0,0,0,0
+oval,105,0,91,83,10,14,8,83,22,0,0,0,83,0,0,0,0,3,0,0,3,0,0,105,101,101,4,44,57,2,0,55,0,50,55,0,0,2,0,2,0
+triangle,9,0,4,4,3,5,0,4,5,0,0,0,4,0,0,0,0,2,0,0,2,0,0,9,9,9,0,6,3,0,0,3,0,6,3,0,0,1,0,0,0

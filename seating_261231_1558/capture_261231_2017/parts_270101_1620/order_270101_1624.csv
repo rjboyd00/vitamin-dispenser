@@ -1,0 +1,24 @@
+stage,qty,part,unit_usd,subtotal_usd,use,us_listing,evidence,checked
+bench,1,Pico H RP2040 SC0917,5.00,5.00,"Preinstalled pins, USB logging",https://www.pishop.us/product/raspberry-pi-pico-h-pre-soldered-headers/,PiShop US in stock,2027-01-01
+bench,1,SparkFun SEN-14727 TAL221 100 g,14.50,14.50,Weigh cup experiment. SparkFun direct showed backorder.,https://www.digikey.com/en/products/detail/sparkfun-electronics/14727/9555601,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,1,SparkFun SEN-13879 HX711,4.95,4.95,Separate analog and logic supplies,https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html,SparkFun in stock,2027-01-01
+bench,2,Vishay TSAL6200,0.50,1.00,"940 nm infrared source, 5 mm body",https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/TSAL6200/1681339,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,Vishay TEFT4300,0.70,1.40,"Phototransistor, 3 mm body",https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/TEFT4300/1681175,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,onsemi 2N3904BU,0.29,0.58,Emitter low-side NPN switch,https://www.digikey.com/en/products/detail/onsemi/2N3904BU/1413,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,Stackpole CF14JT180R,0.10,0.20,180 ohm LED series 0.25 W,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT180R/1741307,"DigiKey indexed snapshot 5 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,Stackpole CF14JT2K20,0.10,0.20,2.2 kilohm transistor base series 0.25 W,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT2K20/1830358,"DigiKey indexed snapshot 1 month old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,Stackpole CF14JT10K0,0.10,0.20,10 kilohm receiver pull-up 0.25 W,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT10K0/CF14JT10K0CT-ND/1830374,"DigiKey indexed snapshot 4 months old, stock shown. Recheck before ordering.",2027-01-01
+bench,2,Stackpole CF14JT100K,0.10,0.20,100 kilohm base to emitter pull-down 0.25 W,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT100K/1741263,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+supplies,1,PRT-00116,1.95,1.95,0.1 inch header strip for HX711,https://www.sparkfun.com/break-away-headers-straight.html,SparkFun in stock,2027-01-01
+supplies,1,Adafruit 239,5.95,5.95,830-point breadboard,https://www.adafruit.com/product/239,Adafruit in stock,2027-01-01
+supplies,1,Adafruit 758,3.95,3.95,40 male-to-male jumpers 150 mm,https://www.adafruit.com/product/758,Adafruit in stock,2027-01-01
+supplies,1,Adafruit 592,2.95,2.95,USB-A to Micro-B data cable if host has USB-A,https://www.adafruit.com/product/592,Adafruit in stock,2027-01-01
+future common,1,Pololu 5155,29.95,29.95,Stair motor with incremental encoder,https://www.pololu.com/product/5155,"Listed on US Pololu bulk order form with stock, confirm at checkout",2027-01-01
+future common,1,Pololu 4763,3.00,3.00,30 cm encoder and motor cable,https://www.pololu.com/product/4763,"Listed on US Pololu bulk order form with stock, confirm at checkout",2027-01-01
+future common,1,Pololu 2130,10.95,10.95,"Dual brushed motor driver, 1.2 A continuous per channel",https://www.pololu.com/product/2130,"Listed on US Pololu bulk order form with stock, confirm at checkout",2027-01-01
+future drum,1,Pololu 992,23.95,23.95,100 to 1 drum motor,https://www.pololu.com/product/992,"Listed on US Pololu bulk order form with stock, confirm at checkout",2027-01-01
+future common,1,Adafruit 169 SG92R,5.95,5.95,"Candidate sprung holdback drive, test with separate power",https://www.adafruit.com/product/169,Adafruit in stock,2027-01-01
+future power,1,Mean Well GST25U05-P1J,14.30,14.30,Regulated 5 V 4 A candidate for actuator rail,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25U05-P1J/7703672,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+future power,1,Same Sky PJ-010AH,0.95,0.95,Candidate matching power jack for dedicated power board,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-010AH/1644503,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+future drum,1,Adafruit 6357 AS5600,5.95,5.95,Output angle sensor. Adafruit direct out of stock.,https://www.digikey.com/en/products/detail/adafruit-industries-llc/6357/26832926,"DigiKey indexed snapshot 3 months old, stock shown. Recheck before ordering.",2027-01-01
+future floor,1,Adafruit 169 SG92R,5.95,5.95,"One example actuator for an isolated slide coupon, pending measured stroke and force",https://www.adafruit.com/product/169,Adafruit in stock,2027-01-01

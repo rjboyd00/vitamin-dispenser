@@ -1,0 +1,10 @@
+{
+  "dry": 267,
+  "pairs": 267,
+  "native_first_rechecks": 15,
+  "archived_commands": 6,
+  "archived_time_series": 2,
+  "max_launch_delta": 0.0,
+  "floor_fault_inputs": 89,
+  "drum_fault_inputs": 267
+}

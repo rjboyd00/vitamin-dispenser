@@ -1,0 +1,78 @@
+{
+  "lid_to_swept_plate_mm": 0.34999999999999787,
+  "lid_to_old_window_overlap_mm3": 1.6614285714285921,
+  "frame_to_new_window_mm": 0.35000000000000053,
+  "lid_to_new_window_mm": 0.34999999999999787,
+  "nose_to_endcap_mm": 0.1750000000000007,
+  "plate_overrun_mm": 1.0500000000000012,
+  "remaining_support_mm": 15.044999999999998,
+  "span_side_mm": 0.3200000000000003,
+  "max_linearized_tip_offset_mm": 0.9285865175520349,
+  "pitch_allowance_deg_about_guide_mid": 0.858667015760609,
+  "parts": {
+    "base": {
+      "volume_mm3": 1539.3484337346413,
+      "bounds_mm": [
+        [
+          -7.0,
+          -14.8,
+          10.0
+        ],
+        [
+          7.0,
+          19.2,
+          22.0
+        ]
+      ],
+      "mesh_triangles": 320
+    },
+    "stop": {
+      "volume_mm3": 678.2423490000001,
+      "bounds_mm": [
+        [
+          -7.0,
+          -12.2,
+          18.7
+        ],
+        [
+          7.0,
+          19.2,
+          21.8
+        ]
+      ],
+      "mesh_triangles": 68
+    },
+    "plate": {
+      "volume_mm3": 1382.0133012500005,
+      "bounds_mm": [
+        [
+          -4.58,
+          -12.2,
+          12.95
+        ],
+        [
+          4.58,
+          20.7,
+          18.35
+        ]
+      ],
+      "mesh_triangles": 44
+    },
+    "pull": {
+      "volume_mm3": 2027.33055125,
+      "bounds_mm": [
+        [
+          -6.8,
+          -12.2,
+          12.95
+        ],
+        [
+          6.8,
+          26.0,
+          20.6
+        ]
+      ],
+      "mesh_triangles": 60
+    }
+  }
+}

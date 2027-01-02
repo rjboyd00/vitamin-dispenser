@@ -1,0 +1,12 @@
+{
+ "station": {
+  "all_pairs": 37950,
+  "narrow": 87,
+  "overlap": []
+ },
+ "rotary": {
+  "all_pairs": 38503,
+  "narrow": 130,
+  "overlap": []
+ }
+}
